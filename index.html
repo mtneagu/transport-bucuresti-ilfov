@@ -9,7 +9,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <style>
-* {
+- {
 box-sizing: border-box;
 }
 
@@ -552,6 +552,8 @@ opt.textContent = fac;
 facilitySelectEl.appendChild(opt);
 }
 
+
+
 const validValues = new Set(
 Array.from(facilitySelectEl.options).map((o) => o.value)
 );
@@ -750,11 +752,7 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function hasValidNum(val) {
-return val !== null && val !== undefined && val !== "" && Number.isFinite(Number(val));
-}
-
-function buildPopupHtml({ isIf, isPpl, isPch476, routeInfo, plate, meta, headsign, dir, routeId, timestamp, passengerInfo }) {
+function buildPopupHtml({ isIf, isPpl, isPch476, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
 if (isIf) {
@@ -769,24 +767,6 @@ if (meta.fleet) lines.push(`<span>Nr. parc: <strong>${meta.fleet}</strong></span
 if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
-
-const pInfo = passengerInfo || {};
-const hasOnBoard = hasValidNum(pInfo.on_board);
-const hasIn = hasValidNum(pInfo.in);
-const hasOut = hasValidNum(pInfo.out);
-
-if (hasOnBoard || hasIn || hasOut) {
-const paxParts = [];
-if (hasOnBoard) paxParts.push(`La bord: <strong>${Number(pInfo.on_board)}</strong>`);
-if (hasIn) paxParts.push(`Urcați: +${Number(pInfo.in)}`);
-if (hasOut) paxParts.push(`Coborâți: -${Number(pInfo.out)}`);
-lines.push(`<span>Călători: ${paxParts.join(" • ")}</span>`);
-if (pInfo.timestamp) {
-lines.push(`<small>Date călători: ${pInfo.timestamp}</small>`);
-}
-} else {
-lines.push(`<span>Călători la bord: indisponibil</span>`);
-}
 
 if (isPch476) {
 lines.push(`<span>Traseu: ${PCH_476_LINE_LONG}</span>`);
@@ -871,7 +851,6 @@ const v = item && item.vehicle ? item.vehicle : {};
 const pos = v.position || {};
 const info = v.vehicle || {};
 const trip = v.trip || {};
-const passengerInfo = v.passenger_info || {};
 
 const lat = Number(pos.latitude);
 const lng = Number(pos.longitude);
@@ -905,8 +884,7 @@ meta,
 headsign,
 dir,
 routeId,
-timestamp,
-passengerInfo
+timestamp
 }));
 
 if (listIds.has(item)) {
