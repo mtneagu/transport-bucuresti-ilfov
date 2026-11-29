@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>București–Ilfov Bus Tracker</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        }
+
+        #map {
+            width: 100%;
+            height: 100vh;
+            z-index: 1;
+        }
+
+        .hud-panel {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 340px;
+            max-height: calc(100vh - 32px);
+            background: rgba(18, 22, 28, 0.92);
+            color: #f3f5f8;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 14px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .hud-header h2 {
+            margin: 0;
+            font-size: 16px;
+        }
+
+        .hud-header p {
+            margin: 3px 0 0;
+            font-size: 12px;
+            color: #a8b2c1;
+        }
+
+        .hud-controls {
+            display: flex;
+            gap: 8px;
+        }
+
+        .hud-controls input,
+        .hud-controls button {
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 13px;
+            padding: 7px 10px;
+        }
+
+        .hud-controls input {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            outline: none;
+        }
+
+        .hud-controls button {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .bus-list {
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .bus-item {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 8px 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .bus-item:hover {
+            background: rgba(255, 255, 255, 0.13);
+        }
+
+        .bus-badge {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 700;
+            font-size: 12px;
+            padding: 3px 7px;
+            border-radius: 6px;
+            min-width: 36px;
+            text-align: center;
+        }
+
+        .bus-meta {
+            margin-left: 10px;
+            min-width: 0;
+        }
+
+        .bus-fleet {
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .bus-route {
+            font-size: 11px;
+            color: #b4becb;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .bus-marker {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #2563eb;
+            color: #fff;
+            font-weight: 800;
+            font-size: 11px;
+            border: 2px solid #fff;
+            border-radius: 999px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+
+    <aside class="hud-panel">
+        <div class="hud-header">
+            <h2>București–Ilfov Bus Tracker</h2>
+            <p id="statusText">Se încarcă rutele și datele live...</p>
+        </div>
+
+        <div class="hud-controls">
+            <input type="text" id="filterInput" placeholder="Linie, traseu sau plăcuță..." />
+            <button id="resetBtn" type="button">Centru</button>
+        </div>
+
+        <div class="bus-list" id="busList"></div>
+    </aside>
+
+    <script>
+        const API_URL = "https://mo-bi.ro/python_api/";
+        const ROUTES_URL = "./gtfs/routes.txt";
+        const TRIPS_URL = "./gtfs/trips.txt";
+
+        const map = L.map("map").setView([44.4268, 26.1025], 12);
+
+        L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+            maxZoom: 20
+        }).addTo(map);
+
+        let routesMap = {};
+        let tripsMap = {};
+        let allVehicles = [];
+        const markersLayer = L.layerGroup().addTo(map);
+
+        const busListEl = document.getElementById("busList");
+        const filterInputEl = document.getElementById("filterInput");
+        const resetBtnEl = document.getElementById("resetBtn");
+        const statusTextEl = document.getElementById("statusText");
+
+        function parseCSV(text) {
+            const rows = [];
+            let row = [];
+            let cell = "";
+            let inQuotes = false;
+
+            for (let i = 0; i < text.length; i++) {
+                const ch = text[i];
+                const next = text[i + 1];
+
+                if (inQuotes) {
+                    if (ch === '"' && next === '"') {
+                        cell += '"';
+                        i++;
+                    } else if (ch === '"') {
+                        inQuotes = false;
+                    } else {
+                        cell += ch;
+                    }
+                } else {
+                    if (ch === '"') {
+                        inQuotes = true;
+                    } else if (ch === ",") {
+                        row.push(cell);
+                        cell = "";
+                    } else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+                        if (ch === "\r") i++;
+                        row.push(cell);
+                        if (row.some(c => c.trim() !== "")) rows.push(row);
+                        row = [];
+                        cell = "";
+                    } else {
+                        cell += ch;
+                    }
+                }
+            }
+            if (cell.length > 0 || row.length > 0) {
+                row.push(cell);
+                if (row.some(c => c.trim() !== "")) rows.push(row);
+            }
+            return rows;
+        }
+
+        function parseRoutesText(csvText) {
+            const rows = parseCSV(csvText);
+            if (rows.length < 2) return;
+
+            const headers = rows[0].map(h => h.trim());
+            const idxId = headers.indexOf("route_id");
+            const idxShort = headers.indexOf("route_short_name");
+            const idxLong = headers.indexOf("route_long_name");
+            const idxType = headers.indexOf("route_type");
+            const idxColor = headers.indexOf("route_color");
+
+            const mapObj = {};
+            for (let i = 1; i < rows.length; i++) {
+                const r = rows[i];
+                const id = (r[idxId] || "").trim();
+                if (!id) continue;
+
+                const shortName = (r[idxShort] || "").trim();
+                const longName = (r[idxLong] || "").trim();
+                const rawColor = (r[idxColor] || "").trim().replace(/^#/, "");
+
+                mapObj[id] = {
+                    shortName: shortName || longName || id,
+                    longName,
+                    type: (r[idxType] || "").trim(),
+                    color: /^[0-9a-fA-F]{6}$/.test(rawColor) ? `#${rawColor}` : "#2563eb"
+                };
+            }
+            routesMap = mapObj;
+        }
+
+        function parseTripsText(csvText) {
+            const rows = parseCSV(csvText);
+            if (rows.length < 2) return;
+
+            const headers = rows[0].map(h => h.trim());
+            const idxTripId = headers.indexOf("trip_id");
+            const idxHeadsign = headers.indexOf("trip_headsign");
+            if (idxTripId === -1 || idxHeadsign === -1) return;
+
+            const mapObj = {};
+            for (let i = 1; i < rows.length; i++) {
+                const r = rows[i];
+                const tid = (r[idxTripId] || "").trim();
+                const hs = (r[idxHeadsign] || "").trim();
+                if (tid && hs) mapObj[tid] = hs;
+            }
+            tripsMap = mapObj;
+        }
+
+        async function loadStaticGTFS() {
+            try {
+                const rRes = await fetch(ROUTES_URL);
+                if (rRes.ok) parseRoutesText(await rRes.text());
+            } catch (err) {
+                console.warn("Eroare la încărcarea routes.txt:", err);
+            }
+
+            try {
+                const tRes = await fetch(TRIPS_URL);
+                if (tRes.ok) parseTripsText(await tRes.text());
+            } catch (err) {
+                console.warn("Eroare la încărcarea trips.txt:", err);
+            }
+        }
+
+        function getRouteInfo(routeId) {
+            const key = String(routeId ?? "");
+            if (routesMap[key]) return routesMap[key];
+            return {
+                shortName: key || "-",
+                longName: "",
+                type: "",
+                color: "#2563eb"
+            };
+        }
+
+        function createBusIcon(label, bgColor) {
+            const width = Math.max(36, String(label).length * 9 + 14);
+            return L.divIcon({
+                className: "",
+                html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${label}</div>`,
+                iconSize: [width, 24],
+                iconAnchor: [width / 2, 12]
+            });
+        }
+
+        function updateMapAndList() {
+            const query = filterInputEl.value.trim().toLowerCase();
+            busListEl.innerHTML = "";
+            markersLayer.clearLayers();
+
+            const filtered = allVehicles.filter((item) => {
+                const v = item && item.vehicle ? item.vehicle : {};
+                const info = v.vehicle || {};
+                const trip = v.trip || {};
+                const plate = String(info.license_plate || "").toLowerCase();
+                const routeId = String(trip.route_id ?? "");
+                const routeInfo = getRouteInfo(routeId);
+                const headsign = String(tripsMap[String(trip.trip_id || "")] || "").toLowerCase();
+
+                return (
+                    plate.includes(query) ||
+                    routeId.toLowerCase().includes(query) ||
+                    routeInfo.shortName.toLowerCase().includes(query) ||
+                    routeInfo.longName.toLowerCase().includes(query) ||
+                    headsign.includes(query)
+                );
+            });
+
+            filtered.slice(0, 250).forEach((item) => {
+                const v = item && item.vehicle ? item.vehicle : {};
+                const pos = v.position || {};
+                const info = v.vehicle || {};
+                const trip = v.trip || {};
+
+                const lat = Number(pos.latitude);
+                const lng = Number(pos.longitude);
+                if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+
+                const plate = info.license_plate || "Fără plăcuță";
+                const routeId = trip.route_id ?? "-";
+                const dir = trip.direction_id ?? "-";
+                const routeInfo = getRouteInfo(routeId);
+                const headsign = tripsMap[String(trip.trip_id || "")] || "";
+
+                const marker = L.marker([lat, lng], {
+                    icon: createBusIcon(routeInfo.shortName, routeInfo.color)
+                }).addTo(markersLayer);
+
+                marker.bindPopup(`
+                    <strong>Linia ${routeInfo.shortName}</strong> • ${plate}<br>
+                    ${headsign ? `<span>Spre: ${headsign}</span><br>` : (routeInfo.longName ? `<span>${routeInfo.longName}</span><br>` : "")}
+                    <small>Sens: ${dir} • Route ID: ${routeId}</small><br>
+                    <small>Update: ${pos.timestamp || item.timestamp || "-"}</small>
+                `);
+
+                const div = document.createElement("div");
+                div.className = "bus-item";
+                div.innerHTML = `
+                    <span class="bus-badge" style="background:${routeInfo.color};">${routeInfo.shortName}</span>
+                    <div class="bus-meta">
+                        <div class="bus-fleet">${plate}${headsign ? ` → ${headsign}` : ""}</div>
+                        <div class="bus-route">${routeInfo.longName || `Sens ${dir}`} • ${pos.timestamp || ""}</div>
+                    </div>
+                `;
+
+                div.addEventListener("click", () => {
+                    map.setView([lat, lng], 15);
+                    marker.openPopup();
+                });
+
+                busListEl.appendChild(div);
+            });
+        }
+
+        async function loadVehicles() {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), 8000);
+
+            try {
+                const res = await fetch(API_URL, { signal: controller.signal });
+                clearTimeout(timer);
+                if (!res.ok) throw new Error("HTTP " + res.status);
+                const data = await res.json();
+                allVehicles = Array.isArray(data) ? data : [];
+                const mappedCount = Object.keys(routesMap).length;
+                statusTextEl.textContent = `Live: ${allVehicles.length} vehicule • ${mappedCount} rute GTFS`;
+                updateMapAndList();
+            } catch (err) {
+                clearTimeout(timer);
+                console.warn("Eroare fetch API:", err);
+                statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
+            }
+        }
+
+        filterInputEl.addEventListener("input", updateMapAndList);
+        resetBtnEl.addEventListener("click", () => {
+            map.setView([44.4268, 26.1025], 12);
+        });
+
+        (async () => {
+            await loadStaticGTFS();
+            await loadVehicles();
+            setInterval(loadVehicles, 15000);
+        })();
+    </script>
+</body>
+</html>
