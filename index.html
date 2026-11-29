@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>București Bus Tracker</title>
+<title>Harta Vehicule STB București</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -278,7 +278,7 @@ max-height: none;
 
 <div class="hud-top-row">
 <div class="hud-header">
-<h2>București Bus Tracker</h2>
+<h2>Harta Vehicule STB București</h2>
 <p id="statusText">Se încarcă rutele și datele live...</p>
 </div>
 <button id="togglePanelBtn" class="toggle-btn" type="button" aria-expanded="true">
@@ -301,6 +301,12 @@ const TRIPS_URL = "./trips.txt";
 const FLEET_URL = "./fleet.json";
 
 const REGIONAL_SUFFIXES = ["-STV", "-STCM", "-PVL", "-NFD", "-RST", "-ECOTRANS"];
+
+const KIND_LABELS = {
+tram: "Tramvai",
+bus: "Autobuz",
+trolleybus: "Troleibuz"
+};
 
 const map = L.map("map").setView([44.4268, 26.1025], 12);
 
@@ -362,6 +368,13 @@ model: String(val.model ?? "").trim(),
 kind: String(val.kind ?? "").trim(),
 facility: String(val.facility ?? "").trim()
 };
+}
+
+function formatVehicleKind(kind) {
+const raw = String(kind ?? "").trim();
+if (!raw) return "";
+const key = raw.toLowerCase();
+return KIND_LABELS[key] || raw;
 }
 
 async function loadFleetData() {
@@ -581,9 +594,11 @@ const lines = [
 `<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`
 ];
 
+const kindLabel = formatVehicleKind(meta.kind);
+
 if (meta.fleet) lines.push(`<span>Nr. parc: <strong>${meta.fleet}</strong></span>`);
 if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
-if (meta.kind) lines.push(`<span>Tip: ${meta.kind}</span>`);
+if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
 if (headsign) {
@@ -617,6 +632,7 @@ const meta = getVehicleMetaByPlate(info.license_plate);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
+const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = meta.facility.toLowerCase();
 const routeId = String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId);
@@ -627,6 +643,7 @@ plate.includes(query) ||
 fleet.includes(query) ||
 model.includes(query) ||
 kind.includes(query) ||
+kindLabel.includes(query) ||
 facility.includes(query) ||
 routeId.toLowerCase().includes(query) ||
 routeInfo.shortName.toLowerCase().includes(query) ||
@@ -719,32 +736,4 @@ const v = item && item.vehicle ? item.vehicle : {};
 return isNonIfVehicle(v.vehicle || {});
 }).length;
 const mappedCount = Object.keys(routesMap).length;
-const fleetCount = Object.keys(fleetMap).length;
-statusTextEl.textContent = `Live: ${nonIfCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
-updateMapAndList();
-} catch (err) {
-clearTimeout(timer);
-console.warn("Eroare fetch API:", err);
-statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
-}
-}
-
-filterInputEl.addEventListener("input", () => {
-if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
-setPanelCollapsed(false);
-}
-updateMapAndList();
-});
-
-resetBtnEl.addEventListener("click", () => {
-map.setView([44.4268, 26.1025], 12);
-});
-
-(async () => {
-await Promise.all([loadStaticGTFS(), loadFleetData()]);
-await loadVehicles();
-setInterval(loadVehicles, 15000);
-})();
-</script>
-</body>
-</html>
+const fleetCount = Object
