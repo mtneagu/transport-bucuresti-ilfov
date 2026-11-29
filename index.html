@@ -300,7 +300,7 @@ const ROUTES_URL = "./routes.txt";
 const TRIPS_URL = "./trips.txt";
 const FLEET_URL = "./fleet.json";
 
-const REGIONAL_SUFFIXES = ["-STV", "-STCM", "-PVL", "-NFD", "-RST", "-ECOTRANS"];
+const IF_MARKER_COLOR = "#64748b";
 
 const KIND_LABELS = {
 tram: "Tramvai",
@@ -353,6 +353,10 @@ return String(plate || "")
 .trim()
 .toUpperCase()
 .replace(/[^A-Z0-9]/g, "");
+}
+
+function isIfPlate(plate) {
+return normalizePlate(plate).startsWith("IF");
 }
 
 function sanitizeFleetEntry(val) {
@@ -423,10 +427,6 @@ return fleetByNormPlate[normTarget];
 }
 
 return { fleet: "", model: "", kind: "", facility: "" };
-}
-
-function isNonIfVehicle(info) {
-return true;
 }
 
 function parseCSV(text) {
@@ -585,10 +585,14 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
-const lines = [
-`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`
-];
+function buildPopupHtml({ isIf, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+const lines = [];
+
+if (isIf) {
+lines.push(`<strong>${plate}</strong>`);
+} else {
+lines.push(`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`);
+}
 
 const kindLabel = formatVehicleKind(meta.kind);
 
@@ -599,11 +603,15 @@ if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`
 
 if (headsign) {
 lines.push(`<span>Spre: ${headsign}</span>`);
-} else if (routeInfo.longName) {
+} else if (!isIf && routeInfo.longName) {
 lines.push(`<span>${routeInfo.longName}</span>`);
 }
 
+if (isIf) {
+lines.push(`<small>Sens: ${dir}</small>`);
+} else {
 lines.push(`<small>Sens: ${dir} • API Route ID: ${routeId}</small>`);
+}
 lines.push(`<small>Update: ${timestamp || "-"}</small>`);
 
 return lines.join("<br>");
@@ -614,16 +622,12 @@ const query = filterInputEl.value.trim().toLowerCase();
 busListEl.innerHTML = "";
 markersLayer.clearLayers();
 
-const baseVehicles = allVehicles.filter((item) => {
-const v = item && item.vehicle ? item.vehicle : {};
-return isNonIfVehicle(v.vehicle || {});
-});
-
-const filtered = baseVehicles.filter((item) => {
+const filtered = allVehicles.filter((item) => {
 const v = item && item.vehicle ? item.vehicle : {};
 const info = v.vehicle || {};
 const trip = v.trip || {};
 const plate = String(info.license_plate || "").toLowerCase();
+const isIf = isIfPlate(info.license_plate);
 const meta = getVehicleMetaByPlate(info.license_plate);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
@@ -634,6 +638,12 @@ const routeId = String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId);
 const headsign = String(tripsMap[String(trip.trip_id || "")] || "").toLowerCase();
 
+const matchesRoute = !isIf && (
+routeId.toLowerCase().includes(query) ||
+routeInfo.shortName.toLowerCase().includes(query) ||
+routeInfo.longName.toLowerCase().includes(query)
+);
+
 return (
 plate.includes(query) ||
 fleet.includes(query) ||
@@ -641,10 +651,8 @@ model.includes(query) ||
 kind.includes(query) ||
 kindLabel.includes(query) ||
 facility.includes(query) ||
-routeId.toLowerCase().includes(query) ||
-routeInfo.shortName.toLowerCase().includes(query) ||
-routeInfo.longName.toLowerCase().includes(query) ||
-headsign.includes(query)
+headsign.includes(query) ||
+matchesRoute
 );
 });
 
@@ -662,6 +670,7 @@ const lng = Number(pos.longitude);
 if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
+const isIf = isIfPlate(info.license_plate);
 const meta = getVehicleMetaByPlate(info.license_plate);
 const routeId = trip.route_id ?? "-";
 const dir = trip.direction_id ?? "-";
@@ -669,11 +678,15 @@ const routeInfo = getRouteInfo(routeId);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
 const timestamp = pos.timestamp || item.timestamp || "-";
 
+const markerLabel = isIf ? "IF" : routeInfo.shortName;
+const markerColor = isIf ? IF_MARKER_COLOR : routeInfo.color;
+
 const marker = L.marker([lat, lng], {
-icon: createBusIcon(routeInfo.shortName, routeInfo.color)
+icon: createBusIcon(markerLabel, markerColor)
 }).addTo(markersLayer);
 
 marker.bindPopup(buildPopupHtml({
+isIf,
 routeInfo,
 plate,
 meta,
@@ -693,11 +706,15 @@ if (headsign) titleParts.push(`→ ${headsign}`);
 const subParts = [];
 if (meta.model) subParts.push(meta.model);
 if (meta.facility) subParts.push(meta.facility);
+if (!isIf) {
 subParts.push(routeInfo.longName || `Sens ${dir}`);
+} else {
+subParts.push(`Sens ${dir}`);
+}
 if (pos.timestamp) subParts.push(pos.timestamp);
 
 div.innerHTML = `
-<span class="bus-badge" style="background:${routeInfo.color};">${routeInfo.shortName}</span>
+<span class="bus-badge" style="background:${markerColor};">${markerLabel}</span>
 <div class="bus-meta">
 <div class="bus-fleet">${titleParts.join(" • ")}</div>
 <div class="bus-route">${subParts.join(" • ")}</div>
