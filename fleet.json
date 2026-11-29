@@ -14466,5 +14466,83 @@
     "model": "ZTE Granton GTZ6129BEVR",
     "kind": "bus",
     "facility": "STV3 Popesti"
+  },
+  "IF-24-PCH": {
+    "fleet": "9524",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-25-PCH": {
+    "fleet": "9525",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-31-PCH": {
+    "fleet": "9531",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-32-PCH": {
+    "fleet": "9532",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-34-PCH": {
+    "fleet": "9534",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-35-PCH": {
+    "fleet": "9535",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-36-PCH": {
+    "fleet": "9536",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-37-PCH": {
+    "fleet": "9537",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-38-PCH": {
+    "fleet": "9538",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-39-PCH": {
+    "fleet": "9539",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-40-PCH": {
+    "fleet": "9540",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-41-PCH": {
+    "fleet": "9541",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-42-PCH": {
+    "fleet": "9542",
+    "model": "Karsan e-ATA 12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
   }
 }
