@@ -784,13 +784,13 @@
     "fleet": "282",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Alexandria)"
+    "facility": "Depoul Alexandria"
   },
   "B02442": {
     "fleet": "285",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Alexandria)"
+    "facility": "Depoul Alexandria"
   },
   "B02476": {
     "fleet": "5",
@@ -1102,13 +1102,13 @@
     "fleet": "113",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Colentina)"
+    "facility": "Depoul Colentina"
   },
   "B02601": {
     "fleet": "274",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Colentina)"
+    "facility": "Depoul Colentina"
   },
   "B02731": {
     "fleet": "327",
@@ -1432,7 +1432,7 @@
     "fleet": "26",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Giurgiului)"
+    "facility": "Depoul Giurgiului"
   },
   "B02782": {
     "fleet": "10",
@@ -1636,13 +1636,13 @@
     "fleet": "106",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Titan)"
+    "facility": "Depoul Titan"
   },
   "B02788": {
     "fleet": "276",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Titan)"
+    "facility": "Depoul Titan"
   },
   "B02695": {
     "fleet": "83",
