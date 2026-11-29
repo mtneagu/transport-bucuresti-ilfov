@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Harta Vehicule TPBI</title>
+<title>Harta Vehicule STB București</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-<style></style>
-- {
+<style>
+* {
 box-sizing: border-box;
 }
 
@@ -303,7 +303,7 @@ max-height: none;
 
 <div class="hud-top-row">
 <div class="hud-header">
-<h2>Harta Vehicule TPBI</h2>
+<h2>Harta Vehicule STB București</h2>
 <p id="statusText">Se încarcă rutele și datele live...</p>
 </div>
 <button id="togglePanelBtn" class="toggle-btn" type="button" aria-expanded="true">
@@ -313,7 +313,7 @@ Ascunde
 
 <div class="hud-controls">
 <input type="text" id="filterInput" placeholder="Linie, nr. parc, model, autobază sau plăcuță..." />
-<button id="resetBtn" type="button">Cauta</button>
+<button id="resetBtn" type="button">Centru</button>
 </div>
 
 <select id="facilitySelect" class="hud-select" aria-label="Filtrează după depou sau autobază">
@@ -552,7 +552,12 @@ opt.textContent = fac;
 facilitySelectEl.appendChild(opt);
 }
 
-
+if (hasUnknownFacility) {
+const noneOpt = document.createElement("option");
+noneOpt.value = UNKNOWN_FACILITY_VALUE;
+noneOpt.textContent = "Fără depou / autobază";
+facilitySelectEl.appendChild(noneOpt);
+}
 
 const validValues = new Set(
 Array.from(facilitySelectEl.options).map((o) => o.value)
