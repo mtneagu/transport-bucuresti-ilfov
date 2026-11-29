@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Harta Vehicule STB București</title>
+<title>Harta Vehicule TPBI</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -103,7 +103,8 @@ gap: 8px;
 }
 
 .hud-controls input,
-.hud-controls button {
+.hud-controls button,
+.hud-select {
 border-radius: 9px;
 border: 1px solid rgba(255, 255, 255, 0.15);
 font-size: 14px;
@@ -134,6 +135,24 @@ white-space: nowrap;
 
 .hud-controls button:hover {
 background: #1d4ed8;
+}
+
+.hud-select {
+width: 100%;
+background: rgba(255, 255, 255, 0.08);
+color: #f3f5f8;
+outline: none;
+cursor: pointer;
+}
+
+.hud-select:focus {
+border-color: #3b82f6;
+background: rgba(255, 255, 255, 0.12);
+}
+
+.hud-select option {
+background: #181d24;
+color: #f3f5f8;
 }
 
 .bus-list {
@@ -248,12 +267,14 @@ justify-content: center;
 min-height: 32px;
 }
 
-.hud-controls input {
+.hud-controls input,
+.hud-select {
 font-size: 16px;
 }
 
 .hud-controls input,
-.hud-controls button {
+.hud-controls button,
+.hud-select {
 min-height: 42px;
 }
 
@@ -263,6 +284,7 @@ min-height: 52px;
 }
 
 .hud-panel.collapsed .hud-controls,
+.hud-panel.collapsed .hud-select,
 .hud-panel.collapsed .bus-list {
 display: none;
 }
@@ -281,7 +303,7 @@ max-height: none;
 
 <div class="hud-top-row">
 <div class="hud-header">
-<h2>Harta Vehicule STB București</h2>
+<h2>Harta Vehicule TPBI</h2>
 <p id="statusText">Se încarcă rutele și datele live...</p>
 </div>
 <button id="togglePanelBtn" class="toggle-btn" type="button" aria-expanded="true">
@@ -294,6 +316,10 @@ Ascunde
 <button id="resetBtn" type="button">Centru</button>
 </div>
 
+<select id="facilitySelect" class="hud-select" aria-label="Filtrează după depou sau autobază">
+<option value="__ALL__">Toate depourile / autobazele</option>
+</select>
+
 <div class="bus-list" id="busList"></div>
 </aside>
 
@@ -302,6 +328,9 @@ const API_URL = "https://mo-bi.ro/python_api/";
 const ROUTES_URL = "./routes.txt";
 const TRIPS_URL = "./trips.txt";
 const FLEET_URL = "./fleet.json";
+
+const ALL_FACILITIES_VALUE = "__ALL__";
+const UNKNOWN_FACILITY_VALUE = "__NONE__";
 
 const IF_MARKER_COLOR = "#64748b";
 
@@ -342,6 +371,7 @@ const togglePanelBtnEl = document.getElementById("togglePanelBtn");
 const sheetHandleEl = document.getElementById("sheetHandle");
 const busListEl = document.getElementById("busList");
 const filterInputEl = document.getElementById("filterInput");
+const facilitySelectEl = document.getElementById("facilitySelect");
 const resetBtnEl = document.getElementById("resetBtn");
 const statusTextEl = document.getElementById("statusText");
 
@@ -476,6 +506,65 @@ return fleetByNormPlate[normTarget];
 }
 
 return { fleet: "", model: "", kind: "", facility: "" };
+}
+
+function populateFacilitySelect() {
+const previousSelection = facilitySelectEl.value || ALL_FACILITIES_VALUE;
+const facilitySet = new Set();
+let hasUnknownFacility = false;
+
+for (const entry of Object.values(fleetMap)) {
+const fac = String(entry && entry.facility ? entry.facility : "").trim();
+if (fac) {
+facilitySet.add(fac);
+} else {
+hasUnknownFacility = true;
+}
+}
+
+for (const item of allVehicles) {
+const v = item && item.vehicle ? item.vehicle : {};
+const info = v.vehicle || {};
+const meta = getVehicleMetaByPlate(info.license_plate);
+const fac = String(meta && meta.facility ? meta.facility : "").trim();
+if (fac) {
+facilitySet.add(fac);
+} else {
+hasUnknownFacility = true;
+}
+}
+
+const sortedFacilities = Array.from(facilitySet).sort((a, b) =>
+a.localeCompare(b, "ro", { sensitivity: "base" })
+);
+
+facilitySelectEl.innerHTML = "";
+
+const allOpt = document.createElement("option");
+allOpt.value = ALL_FACILITIES_VALUE;
+allOpt.textContent = "Toate depourile / autobazele";
+facilitySelectEl.appendChild(allOpt);
+
+for (const fac of sortedFacilities) {
+const opt = document.createElement("option");
+opt.value = fac;
+opt.textContent = fac;
+facilitySelectEl.appendChild(opt);
+}
+
+if (hasUnknownFacility) {
+const noneOpt = document.createElement("option");
+noneOpt.value = UNKNOWN_FACILITY_VALUE;
+noneOpt.textContent = "Fără depou / autobază";
+facilitySelectEl.appendChild(noneOpt);
+}
+
+const validValues = new Set(
+Array.from(facilitySelectEl.options).map((o) => o.value)
+);
+facilitySelectEl.value = validValues.has(previousSelection)
+? previousSelection
+: ALL_FACILITIES_VALUE;
 }
 
 function parseCSV(text) {
@@ -708,6 +797,7 @@ return lines.join("<br>");
 
 function updateMapAndList() {
 const query = filterInputEl.value.trim().toLowerCase();
+const selectedFacility = facilitySelectEl.value || ALL_FACILITIES_VALUE;
 busListEl.innerHTML = "";
 markersLayer.clearLayers();
 
@@ -717,6 +807,14 @@ const info = v.vehicle || {};
 const trip = v.trip || {};
 const plate = String(info.license_plate || "").toLowerCase();
 const meta = getVehicleMetaByPlate(info.license_plate);
+const facilityRaw = String(meta.facility || "").trim();
+
+if (selectedFacility === UNKNOWN_FACILITY_VALUE) {
+if (facilityRaw) return false;
+} else if (selectedFacility !== ALL_FACILITIES_VALUE) {
+if (facilityRaw !== selectedFacility) return false;
+}
+
 const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
@@ -724,7 +822,7 @@ const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
 const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
-const facility = meta.facility.toLowerCase();
+const facility = facilityRaw.toLowerCase();
 const routeId = String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
@@ -749,7 +847,8 @@ matchesRoute
 );
 });
 
-const listItems = query ? filtered : filtered.slice(0, 250);
+const hasActiveFilter = Boolean(query) || selectedFacility !== ALL_FACILITIES_VALUE;
+const listItems = hasActiveFilter ? filtered : filtered.slice(0, 250);
 const listIds = new Set(listItems);
 
 filtered.forEach((item) => {
@@ -847,6 +946,7 @@ clearTimeout(timer);
 if (!res.ok) throw new Error("HTTP " + res.status);
 const data = await res.json();
 allVehicles = Array.isArray(data) ? data : [];
+populateFacilitySelect();
 const totalCount = allVehicles.length;
 const mappedCount = Object.keys(routesMap).length;
 const fleetCount = Object.keys(fleetMap).length;
@@ -866,12 +966,20 @@ setPanelCollapsed(false);
 updateMapAndList();
 });
 
+facilitySelectEl.addEventListener("change", () => {
+if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+setPanelCollapsed(false);
+}
+updateMapAndList();
+});
+
 resetBtnEl.addEventListener("click", () => {
 map.setView([44.4268, 26.1025], 12);
 });
 
 (async () => {
 await Promise.all([loadStaticGTFS(), loadFleetData()]);
+populateFacilitySelect();
 await loadVehicles();
 setInterval(loadVehicles, 15000);
 })();
