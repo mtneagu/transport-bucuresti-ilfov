@@ -9,7 +9,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <style>
-- {
+* {
 box-sizing: border-box;
 }
 
@@ -552,8 +552,6 @@ opt.textContent = fac;
 facilitySelectEl.appendChild(opt);
 }
 
-
-
 const validValues = new Set(
 Array.from(facilitySelectEl.options).map((o) => o.value)
 );
@@ -752,7 +750,11 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ isIf, isPpl, isPch476, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+function hasValidNum(val) {
+return val !== null && val !== undefined && val !== "" && Number.isFinite(Number(val));
+}
+
+function buildPopupHtml({ isIf, isPpl, isPch476, routeInfo, plate, meta, headsign, dir, routeId, timestamp, passengerInfo }) {
 const lines = [];
 
 if (isIf) {
@@ -767,6 +769,24 @@ if (meta.fleet) lines.push(`<span>Nr. parc: <strong>${meta.fleet}</strong></span
 if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
+
+const pInfo = passengerInfo || {};
+const hasOnBoard = hasValidNum(pInfo.on_board);
+const hasIn = hasValidNum(pInfo.in);
+const hasOut = hasValidNum(pInfo.out);
+
+if (hasOnBoard || hasIn || hasOut) {
+const paxParts = [];
+if (hasOnBoard) paxParts.push(`La bord: <strong>${Number(pInfo.on_board)}</strong>`);
+if (hasIn) paxParts.push(`Urcați: +${Number(pInfo.in)}`);
+if (hasOut) paxParts.push(`Coborâți: -${Number(pInfo.out)}`);
+lines.push(`<span>Călători: ${paxParts.join(" • ")}</span>`);
+if (pInfo.timestamp) {
+lines.push(`<small>Date călători: ${pInfo.timestamp}</small>`);
+}
+} else {
+lines.push(`<span>Călători la bord: indisponibil</span>`);
+}
 
 if (isPch476) {
 lines.push(`<span>Traseu: ${PCH_476_LINE_LONG}</span>`);
@@ -851,6 +871,7 @@ const v = item && item.vehicle ? item.vehicle : {};
 const pos = v.position || {};
 const info = v.vehicle || {};
 const trip = v.trip || {};
+const passengerInfo = v.passenger_info || {};
 
 const lat = Number(pos.latitude);
 const lng = Number(pos.longitude);
@@ -884,7 +905,8 @@ meta,
 headsign,
 dir,
 routeId,
-timestamp
+timestamp,
+passengerInfo
 }));
 
 if (listIds.has(item)) {
@@ -932,52 +954,4 @@ busListEl.appendChild(div);
 }
 
 async function loadVehicles() {
-const controller = new AbortController();
-const timer = setTimeout(() => controller.abort(), 8000);
-
-try {
-const res = await fetch(API_URL, { signal: controller.signal, cache: "no-store" });
-clearTimeout(timer);
-if (!res.ok) throw new Error("HTTP " + res.status);
-const data = await res.json();
-allVehicles = Array.isArray(data) ? data : [];
-populateFacilitySelect();
-const totalCount = allVehicles.length;
-const mappedCount = Object.keys(routesMap).length;
-const fleetCount = Object.keys(fleetMap).length;
-statusTextEl.textContent = `Live: ${totalCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
-updateMapAndList();
-} catch (err) {
-clearTimeout(timer);
-console.warn("Eroare fetch API:", err);
-statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
-}
-}
-
-filterInputEl.addEventListener("input", () => {
-if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
-setPanelCollapsed(false);
-}
-updateMapAndList();
-});
-
-facilitySelectEl.addEventListener("change", () => {
-if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
-setPanelCollapsed(false);
-}
-updateMapAndList();
-});
-
-resetBtnEl.addEventListener("click", () => {
-map.setView([44.4268, 26.1025], 12);
-});
-
-(async () => {
-await Promise.all([loadStaticGTFS(), loadFleetData()]);
-populateFacilitySelect();
-await loadVehicles();
-setInterval(loadVehicles, 15000);
-})();
-</script>
-</body>
-</html>
+const
