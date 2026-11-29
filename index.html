@@ -206,7 +206,7 @@
     const SHAPES_URL = "./shapes.txt";
     const BUS_ICON_URL = "./images/markerBus.png";
 
-    const NON_STB_PREFIXES = ["STV", "STCM", "RST", "PV2", "PVL", "NFD", "ECOTRANS", "SERV", "REG"];
+    const REGIONAL_SUFFIXES = ["-STV", "-STCM", "-PVL", "-NFD", "-RST", "-ECOTRANS"];
 
     const map = L.map("map").setView([44.4268, 26.1025], 12);
 
@@ -413,21 +413,11 @@
       return { id: rawKey, agencyId: "", shortName: rawKey, longName: "", color: "#2563eb" };
     }
 
-    function isStbVehicle(routeInfo, info) {
-      const agency = String(routeInfo.agencyId || "").trim().toUpperCase();
-      const routeIdUpper = String(routeInfo.id || "").trim().toUpperCase();
+    function isNonIfVehicle(info) {
       const plateUpper = String((info && info.license_plate) || "").trim().toUpperCase();
-
-      if (agency && agency !== "STB") return false;
-
-      if (NON_STB_PREFIXES.some(p => routeIdUpper.startsWith(p + "_") || routeIdUpper === p)) {
-        return false;
-      }
-
-      if (plateUpper.startsWith("IF-") && NON_STB_PREFIXES.some(p => plateUpper.endsWith("-" + p))) {
-        return false;
-      }
-
+      if (!plateUpper) return true;
+      if (plateUpper.startsWith("IF-")) return false;
+      if (REGIONAL_SUFFIXES.some(sfx => plateUpper.endsWith(sfx))) return false;
       return true;
     }
 
@@ -465,11 +455,12 @@
       allVehicles.forEach((item) => {
         const v = item && item.vehicle ? item.vehicle : {};
         const info = v.vehicle || {};
+        if (!isNonIfVehicle(info)) return;
+
         const trip = v.trip || {};
         const routeInfo = getRouteInfo(trip.route_id);
-        if (!isStbVehicle(routeInfo, info)) return;
-
         const model = getVehicleModel(info);
+
         if (routeInfo.shortName && routeInfo.shortName !== "-") {
           routes.set(routeInfo.shortName, routeInfo.shortName);
         }
@@ -526,19 +517,19 @@
         const info = v.vehicle || {};
         const trip = v.trip || {};
 
+        if (!isNonIfVehicle(info)) return;
+
         const lat = Number(pos.latitude);
         const lng = Number(pos.longitude);
         if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-
-        const routeId = String(trip.route_id ?? "");
-        const routeInfo = getRouteInfo(routeId);
-        if (!isStbVehicle(routeInfo, info)) return;
 
         totalStb++;
 
         const plate = String(info.license_plate || "").trim();
         const model = getVehicleModel(info);
+        const routeId = String(trip.route_id ?? "");
         const dir = trip.direction_id ?? "-";
+        const routeInfo = getRouteInfo(routeId);
         const headsign = tripsHeadsignMap[String(trip.trip_id || "")] || "";
 
         const hasPlate = Boolean(plate);
