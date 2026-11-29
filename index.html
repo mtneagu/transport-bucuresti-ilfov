@@ -950,7 +950,7 @@ populateFacilitySelect();
 const totalCount = allVehicles.length;
 const mappedCount = Object.keys(routesMap).length;
 const fleetCount = Object.keys(fleetMap).length;
-statusTextEl.textContent = `Live: ${totalCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
+statusTextEl.textContent = `Live: ${totalCount} vehicule`;
 updateMapAndList();
 } catch (err) {
 clearTimeout(timer);
