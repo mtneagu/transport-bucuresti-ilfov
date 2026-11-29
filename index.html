@@ -288,7 +288,7 @@ Ascunde
 
 <div class="hud-controls">
 <input type="text" id="filterInput" placeholder="Linie, nr. parc, model, autobază sau plăcuță..." />
-<button id="resetBtn" type="button">Cauta</button>
+<button id="resetBtn" type="button">Centru</button>
 </div>
 
 <div class="bus-list" id="busList"></div>
@@ -426,13 +426,6 @@ return { fleet: "", model: "", kind: "", facility: "" };
 }
 
 function isNonIfVehicle(info) {
-const plateUpper = String((info && info.license_plate) || "").trim().toUpperCase();
-if (!plateUpper) return true;
-
-const normalizedPlate = normalizePlate(plateUpper);
-if (normalizedPlate.startsWith("IF")) return false;
-if (REGIONAL_SUFFIXES.some((sfx) => plateUpper.endsWith(sfx))) return false;
-
 return true;
 }
 
@@ -734,13 +727,10 @@ clearTimeout(timer);
 if (!res.ok) throw new Error("HTTP " + res.status);
 const data = await res.json();
 allVehicles = Array.isArray(data) ? data : [];
-const nonIfCount = allVehicles.filter((item) => {
-const v = item && item.vehicle ? item.vehicle : {};
-return isNonIfVehicle(v.vehicle || {});
-}).length;
+const totalCount = allVehicles.length;
 const mappedCount = Object.keys(routesMap).length;
 const fleetCount = Object.keys(fleetMap).length;
-statusTextEl.textContent = `Live: ${nonIfCount} vehicule • ${mappedCount} rute`;
+statusTextEl.textContent = `Live: ${totalCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
 updateMapAndList();
 } catch (err) {
 clearTimeout(timer);
