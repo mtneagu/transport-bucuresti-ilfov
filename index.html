@@ -288,7 +288,7 @@ Ascunde
 
 <div class="hud-controls">
 <input type="text" id="filterInput" placeholder="Linie, nr. parc, model, autobază sau plăcuță..." />
-<button id="resetBtn" type="button">Centru</button>
+<button id="resetBtn" type="button">Cauta</button>
 </div>
 
 <div class="bus-list" id="busList"></div>
@@ -740,7 +740,7 @@ return isNonIfVehicle(v.vehicle || {});
 }).length;
 const mappedCount = Object.keys(routesMap).length;
 const fleetCount = Object.keys(fleetMap).length;
-statusTextEl.textContent = `Live: ${nonIfCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
+statusTextEl.textContent = `Live: ${nonIfCount} vehicule • ${mappedCount} rute`;
 updateMapAndList();
 } catch (err) {
 clearTimeout(timer);
