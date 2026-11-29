@@ -101,7 +101,7 @@ PV9_466,PV9,466,3,662483,FFFFFF,
 154,1,N115,3,2D2E83,FFFFFF,Piata Unirii 2 - Colegiul Tehnic Iuliu Maniu
 145,1,N119,3,2D2E83,FFFFFF,Piata Unirii 2 - Complex Baneasa
 196,1,N103,3,2D2E83,FFFFFF,Piata Unirii 2 - Institutul Oncologic
-199,1,N109,3,2D2E83,FFFFFF,Piata Unirii 2 - Isovolta
+199,1,N109,3,2D2E83,FFFFFF,Piata Unirii 2 - Anghel Saligny
 149,1,N117,3,2D2E83,FFFFFF,Piata Unirii 2 - M Straulesti
 137,1,N113,3,2D2E83,FFFFFF,Piata Unirii 2 - Mezes
 209,1,N102,3,2D2E83,FFFFFF,Piata Unirii 2 - Pantelimon
