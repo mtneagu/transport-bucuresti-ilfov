@@ -1894,7 +1894,7 @@
     "fleet": "189",
     "model": "V3A-PPC-CA",
     "kind": "tram",
-    "facility": "Depoul ? (Victoria)"
+    "facility": "Depoul Victoria"
   },
   "B03162": {
     "fleet": "12",
@@ -14429,7 +14429,7 @@
     "fleet": "5499",
     "model": "Solaris Trollino 12M",
     "kind": "trolleybus",
-    "facility": "Harvey Bujoreni"
+    "facility": "Depoul Bujoreni"
   },
   "B16227": {
     "fleet": "5500",
