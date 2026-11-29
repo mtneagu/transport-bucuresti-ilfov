@@ -305,6 +305,9 @@ const TRIPS_URL = "./trips.txt";
 const FLEET_URL = "./fleet.json";
 
 const IF_MARKER_COLOR = "#64748b";
+const PPL_LINE_SHORT = "480";
+const PPL_LINE_LONG = "Pasarela M Berceni - M Nicolae Teclu";
+const PPL_LINE_COLOR = "#662483";
 
 const KIND_LABELS = {
 tram: "Tramvai",
@@ -359,7 +362,12 @@ return String(plate || "")
 .replace(/[^A-Z0-9]/g, "");
 }
 
+function hasPplPlate(plate) {
+return normalizePlate(plate).includes("PPL");
+}
+
 function isIfPlate(plate) {
+if (hasPplPlate(plate)) return false;
 return normalizePlate(plate).startsWith("IF");
 }
 
@@ -556,7 +564,19 @@ return info;
 return null;
 }
 
-function getRouteInfo(routeId) {
+function getRouteInfo(routeId, plate = "") {
+if (hasPplPlate(plate)) {
+const existing = findRouteByShortName(PPL_LINE_SHORT);
+return {
+id: existing ? existing.id : PPL_LINE_SHORT,
+agencyId: existing ? existing.agencyId : "",
+shortName: PPL_LINE_SHORT,
+longName: PPL_LINE_LONG,
+type: existing ? existing.type : "",
+color: PPL_LINE_COLOR
+};
+}
+
 const rawKey = String(routeId ?? "").trim();
 if (!rawKey) {
 return { shortName: "-", longName: "", type: "", color: "#2563eb" };
@@ -599,7 +619,7 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ isIf, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+function buildPopupHtml({ isIf, isPpl, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
 if (isIf) {
@@ -615,7 +635,10 @@ if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
-if (headsign) {
+if (isPpl) {
+lines.push(`<span>Traseu: ${PPL_LINE_LONG}</span>`);
+if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
+} else if (headsign) {
 lines.push(`<span>Spre: ${headsign}</span>`);
 } else if (!isIf && routeInfo.longName) {
 lines.push(`<span>${routeInfo.longName}</span>`);
@@ -642,6 +665,7 @@ const info = v.vehicle || {};
 const trip = v.trip || {};
 const plate = String(info.license_plate || "").toLowerCase();
 const isIf = isIfPlate(info.license_plate);
+const isPpl = hasPplPlate(info.license_plate);
 const meta = getVehicleMetaByPlate(info.license_plate);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
@@ -649,8 +673,9 @@ const kind = meta.kind.toLowerCase();
 const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = meta.facility.toLowerCase();
 const routeId = String(trip.route_id ?? "");
-const routeInfo = getRouteInfo(routeId);
-const headsign = String(tripsMap[String(trip.trip_id || "")] || "").toLowerCase();
+const routeInfo = getRouteInfo(routeId, info.license_plate);
+const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
+const headsign = (rawHeadsign || (isPpl ? PPL_LINE_LONG : "")).toLowerCase();
 
 const matchesRoute = !isIf && (
 routeId.toLowerCase().includes(query) ||
@@ -685,10 +710,11 @@ if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
 const isIf = isIfPlate(info.license_plate);
+const isPpl = hasPplPlate(info.license_plate);
 const meta = getVehicleMetaByPlate(info.license_plate);
 const routeId = trip.route_id ?? "-";
 const dir = trip.direction_id ?? "-";
-const routeInfo = getRouteInfo(routeId);
+const routeInfo = getRouteInfo(routeId, info.license_plate);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
 const timestamp = pos.timestamp || item.timestamp || "-";
 
@@ -701,6 +727,7 @@ icon: createBusIcon(markerLabel, markerColor)
 
 marker.bindPopup(buildPopupHtml({
 isIf,
+isPpl,
 routeInfo,
 plate,
 meta,
@@ -715,7 +742,11 @@ const div = document.createElement("div");
 div.className = "bus-item";
 const titleParts = [plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
-if (headsign) titleParts.push(`→ ${headsign}`);
+if (headsign) {
+titleParts.push(`→ ${headsign}`);
+} else if (isPpl) {
+titleParts.push(`→ ${PPL_LINE_LONG}`);
+}
 
 const subParts = [];
 if (meta.model) subParts.push(meta.model);
