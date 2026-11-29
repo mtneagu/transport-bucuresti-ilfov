@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Harta Vehicule TPBI</title>
+<title>Harta Vehicule STB București</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -219,7 +219,6 @@ line-height: 1.45;
 margin: 10px 12px;
 }
 
-/* Stiluri dedicate mobilului */
 @media (max-width: 768px) {
 .leaflet-control-zoom {
 margin-top: 12px !important;
@@ -250,7 +249,7 @@ min-height: 32px;
 }
 
 .hud-controls input {
-font-size: 16px; /* previne auto-zoom pe iOS */
+font-size: 16px;
 }
 
 .hud-controls input,
@@ -282,7 +281,7 @@ max-height: none;
 
 <div class="hud-top-row">
 <div class="hud-header">
-<h2>Harta Vehicule TPBI</h2>
+<h2>Harta Vehicule STB București</h2>
 <p id="statusText">Se încarcă rutele și datele live...</p>
 </div>
 <button id="togglePanelBtn" class="toggle-btn" type="button" aria-expanded="true">
@@ -314,22 +313,9 @@ const PCH_476_LINE_SHORT = "476";
 const PCH_476_LINE_LONG = "M Straulesti - Pasaj Cfr Chitila";
 const PCH_476_LINE_COLOR = "#d946ef";
 
-const PCH_476_TOKENS = [
-"24-PCH",
-"25-PCH",
-"31-PCH",
-"32-PCH",
-"34-PCH",
-"35-PCH",
-"36-PCH",
-"37-PCH",
-"38-PCH",
-"39-PCH",
-"39 PCH",
-"40-PCH",
-"41-PCH",
-"42-PCH"
-];
+const PCH_476_NUMBERS = new Set([
+"24", "25", "31", "32", "34", "35", "36", "37", "38", "39", "40", "41", "42"
+]);
 
 const KIND_LABELS = {
 tram: "Tramvai",
@@ -377,13 +363,6 @@ setPanelCollapsed(willCollapse);
 togglePanelBtnEl.addEventListener("click", togglePanel);
 sheetHandleEl.addEventListener("click", togglePanel);
 
-function cleanCode(val) {
-return String(val || "")
-.trim()
-.toUpperCase()
-.replace(/\s+/g, " ");
-}
-
 function normalizePlate(plate) {
 return String(plate || "")
 .trim()
@@ -395,24 +374,37 @@ function hasPplPlate(plate) {
 return normalizePlate(plate).includes("PPL");
 }
 
-function hasPch476Plate(plate, meta = null) {
-const cPlate = cleanCode(plate);
-const cFleet = cleanCode(meta && meta.fleet ? meta.fleet : "");
-const nPlate = normalizePlate(plate);
-const nFleet = normalizePlate(meta && meta.fleet ? meta.fleet : "");
+function matchesIfPch476String(str) {
+const raw = String(str || "").trim().toUpperCase();
+if (!raw) return false;
 
-return PCH_476_TOKENS.some((token) => {
-const cToken = cleanCode(token);
-const nToken = normalizePlate(token);
-return (
-(cToken && (cPlate.includes(cToken) || cFleet.includes(cToken))) ||
-(nToken && (nPlate.includes(nToken) || nFleet.includes(nToken)))
-);
-});
+const dashedMatch = raw.match(/\bIF[\s-]*(\d{1,2})[\s-]*PCH\b/);
+if (dashedMatch && PCH_476_NUMBERS.has(dashedMatch[1])) {
+return true;
 }
 
-function isIfPlate(plate, meta = null) {
-if (hasPplPlate(plate) || hasPch476Plate(plate, meta)) return false;
+const norm = normalizePlate(raw);
+const normMatch = norm.match(/IF(\d{1,2})PCH/);
+if (normMatch && PCH_476_NUMBERS.has(normMatch[1])) {
+return true;
+}
+
+return false;
+}
+
+function hasPch476Plate(plate, meta = null, info = null) {
+if (matchesIfPch476String(plate)) return true;
+if (info && (matchesIfPch476String(info.id) || matchesIfPch476String(info.label))) return true;
+if (meta && (
+matchesIfPch476String(meta.fleet) ||
+matchesIfPch476String(meta.model) ||
+matchesIfPch476String(meta.facility)
+)) return true;
+return false;
+}
+
+function isIfPlate(plate, meta = null, info = null) {
+if (hasPplPlate(plate) || hasPch476Plate(plate, meta, info)) return false;
 return normalizePlate(plate).startsWith("IF");
 }
 
@@ -609,8 +601,8 @@ return info;
 return null;
 }
 
-function getRouteInfo(routeId, plate = "", meta = null) {
-if (hasPch476Plate(plate, meta)) {
+function getRouteInfo(routeId, plate = "", meta = null, info = null) {
+if (hasPch476Plate(plate, meta, info)) {
 const existing = findRouteByShortName(PCH_476_LINE_SHORT);
 return {
 id: existing ? existing.id : PCH_476_LINE_SHORT,
@@ -725,16 +717,16 @@ const info = v.vehicle || {};
 const trip = v.trip || {};
 const plate = String(info.license_plate || "").toLowerCase();
 const meta = getVehicleMetaByPlate(info.license_plate);
-const isIf = isIfPlate(info.license_plate, meta);
+const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
-const isPch476 = hasPch476Plate(info.license_plate, meta);
+const isPch476 = hasPch476Plate(info.license_plate, meta, info);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
 const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = meta.facility.toLowerCase();
 const routeId = String(trip.route_id ?? "");
-const routeInfo = getRouteInfo(routeId, info.license_plate, meta);
+const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
 const fallbackRouteText = isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "");
 const headsign = (rawHeadsign || fallbackRouteText).toLowerCase();
@@ -772,12 +764,12 @@ if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
 const meta = getVehicleMetaByPlate(info.license_plate);
-const isIf = isIfPlate(info.license_plate, meta);
+const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
-const isPch476 = hasPch476Plate(info.license_plate, meta);
+const isPch476 = hasPch476Plate(info.license_plate, meta, info);
 const routeId = trip.route_id ?? "-";
 const dir = trip.direction_id ?? "-";
-const routeInfo = getRouteInfo(routeId, info.license_plate, meta);
+const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
 const timestamp = pos.timestamp || item.timestamp || "-";
 
