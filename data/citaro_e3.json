@@ -1,0 +1,2975 @@
+{
+  "B-52-DZV": {
+    "fleet": "4100",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YYG": {
+    "fleet": "4153",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-52-RWN": {
+    "fleet": "4154",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-KNF": {
+    "fleet": "4170",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-52-LGU": {
+    "fleet": "4171",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-52-RXL": {
+    "fleet": "4185",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-52-RXM": {
+    "fleet": "4186",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-53-LZU": {
+    "fleet": "4221",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-53-LZV": {
+    "fleet": "4222",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-53-MEY": {
+    "fleet": "4243",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-53-MFN": {
+    "fleet": "4256",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-CYU": {
+    "fleet": "4289",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PXT": {
+    "fleet": "4301",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-GGS": {
+    "fleet": "4303",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-KNB": {
+    "fleet": "4310",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PXR": {
+    "fleet": "4317",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PXM": {
+    "fleet": "4320",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PXH": {
+    "fleet": "4321",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-GFA": {
+    "fleet": "4323",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-GFI": {
+    "fleet": "4330",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PXB": {
+    "fleet": "4331",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PWZ": {
+    "fleet": "4335",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-UZA": {
+    "fleet": "4346",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-UYW": {
+    "fleet": "4350",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-YGZ": {
+    "fleet": "4357",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-55-VEW": {
+    "fleet": "4419",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-56-BTU": {
+    "fleet": "4447",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-56-CFH": {
+    "fleet": "4450",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-56-BUE": {
+    "fleet": "4457",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-60-ZVH": {
+    "fleet": "4564",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-61-ZEG": {
+    "fleet": "4581",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-61-ZEX": {
+    "fleet": "4589",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-61-ZDO": {
+    "fleet": "4597",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-52-RXK": {
+    "fleet": "4184",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-54-PYD": {
+    "fleet": "4402",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-57-UBM": {
+    "fleet": "4491",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-61-ZDK": {
+    "fleet": "4598",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-53-HCY": {
+    "fleet": "4166",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-53-HDD": {
+    "fleet": "4179",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-52-XSK": {
+    "fleet": "4183",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-53-HEM": {
+    "fleet": "4197",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-53-HDU": {
+    "fleet": "4214",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-53-HDA": {
+    "fleet": "4225",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-54-KNU": {
+    "fleet": "4325",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-54-YGI": {
+    "fleet": "4338",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-55-EOT": {
+    "fleet": "4339",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-55-EOR": {
+    "fleet": "4343",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-54-YGT": {
+    "fleet": "4347",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-54-YGV": {
+    "fleet": "4348",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-54-UYL": {
+    "fleet": "4353",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-55-NNB": {
+    "fleet": "4381",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-55-HET": {
+    "fleet": "4387",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-56-BZR": {
+    "fleet": "4389",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-56-BTD": {
+    "fleet": "4428",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-56-HTF": {
+    "fleet": "4429",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-55-HEK": {
+    "fleet": "4438",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-56-HTC": {
+    "fleet": "4444",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-57-AAO": {
+    "fleet": "4460",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-56-HUY": {
+    "fleet": "4463",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-56-HVA": {
+    "fleet": "4464",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-57-AAP": {
+    "fleet": "4467",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-57-AFT": {
+    "fleet": "4468",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-57-UCJ": {
+    "fleet": "4492",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-60-JKB": {
+    "fleet": "4523",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-60-ZVM": {
+    "fleet": "4533",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-62-VRD": {
+    "fleet": "4552",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-53-HDN": {
+    "fleet": "4213",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-54-DIJ": {
+    "fleet": "4307",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-56-HTL": {
+    "fleet": "4312",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-54-UYN": {
+    "fleet": "4355",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-54-YGW": {
+    "fleet": "4371",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-54-YGB": {
+    "fleet": "4403",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-55-HEG": {
+    "fleet": "4407",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-55-NMY": {
+    "fleet": "4409",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-56-HTI": {
+    "fleet": "4452",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-60-JIW": {
+    "fleet": "4519",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-62-VPP": {
+    "fleet": "4544",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-60-ZVJ": {
+    "fleet": "4561",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-60-JKG": {
+    "fleet": "4510",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-PEO": {
+    "fleet": "4537",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-PDN": {
+    "fleet": "4540",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-ZER": {
+    "fleet": "4541",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-62-FTI": {
+    "fleet": "4543",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-62-VPX": {
+    "fleet": "4549",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-60-ZVS": {
+    "fleet": "4560",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-PCZ": {
+    "fleet": "4572",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-LJC": {
+    "fleet": "4583",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-PDF": {
+    "fleet": "4587",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-PCX": {
+    "fleet": "4591",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-61-PDO": {
+    "fleet": "4594",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-53-UVD": {
+    "fleet": "4245",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-54-DFZ": {
+    "fleet": "4250",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-53-XFV": {
+    "fleet": "4253",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-53-XGG": {
+    "fleet": "4258",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-53-UVA": {
+    "fleet": "4262",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-53-XGN": {
+    "fleet": "4263",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-54-DHZ": {
+    "fleet": "4267",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-53-XFU": {
+    "fleet": "4272",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-55-HDZ": {
+    "fleet": "4369",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-57-UBH": {
+    "fleet": "4477",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-57-HSB": {
+    "fleet": "4478",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-57-HRT": {
+    "fleet": "4479",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-57-HRU": {
+    "fleet": "4480",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-57-HRV": {
+    "fleet": "4484",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-60-JIZ": {
+    "fleet": "4502",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-60-VTZ": {
+    "fleet": "4522",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-61-PEY": {
+    "fleet": "4538",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-61-PDD": {
+    "fleet": "4582",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-51-YYX": {
+    "fleet": "4105",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-51-YYF": {
+    "fleet": "4110",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-51-YXY": {
+    "fleet": "4111",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-52-EXE": {
+    "fleet": "4127",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-52-EXN": {
+    "fleet": "4134",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-52-EYA": {
+    "fleet": "4138",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-52-EYB": {
+    "fleet": "4140",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-52-EYF": {
+    "fleet": "4146",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-52-EYI": {
+    "fleet": "4151",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-54-GFP": {
+    "fleet": "4198",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-53-UTV": {
+    "fleet": "4199",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-53-UUC": {
+    "fleet": "4235",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-54-GEY": {
+    "fleet": "4238",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-53-UUD": {
+    "fleet": "4239",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-54-DJF": {
+    "fleet": "4259",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-53-UUZ": {
+    "fleet": "4264",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-54-GEZ": {
+    "fleet": "4265",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-53-UUY": {
+    "fleet": "4268",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-53-XFY": {
+    "fleet": "4270",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-54-CYX": {
+    "fleet": "4276",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-54-GFL": {
+    "fleet": "4281",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-55-HDW": {
+    "fleet": "4380",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-56-ZZX": {
+    "fleet": "4453",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-57-HSA": {
+    "fleet": "4482",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-57-HRW": {
+    "fleet": "4486",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-62-VRB": {
+    "fleet": "4551",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-62-VRI": {
+    "fleet": "4555",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-61-LHD": {
+    "fleet": "4592",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-51-YZJ": {
+    "fleet": "4112",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-51-YTP": {
+    "fleet": "4120",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-53-HDP": {
+    "fleet": "4135",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-51-YYZ": {
+    "fleet": "4155",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NND": {
+    "fleet": "4316",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NPD": {
+    "fleet": "4322",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VEU": {
+    "fleet": "4349",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-HEN": {
+    "fleet": "4352",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VEK": {
+    "fleet": "4354",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VEF": {
+    "fleet": "4356",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-HDI": {
+    "fleet": "4358",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EPM": {
+    "fleet": "4361",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EPI": {
+    "fleet": "4362",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EPE": {
+    "fleet": "4364",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NRP": {
+    "fleet": "4366",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-HDO": {
+    "fleet": "4367",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EPF": {
+    "fleet": "4370",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EOW": {
+    "fleet": "4374",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NRI": {
+    "fleet": "4377",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NNK": {
+    "fleet": "4378",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EOY": {
+    "fleet": "4379",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NNZ": {
+    "fleet": "4385",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NLW": {
+    "fleet": "4388",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NMK": {
+    "fleet": "4390",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NNE": {
+    "fleet": "4392",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NNM": {
+    "fleet": "4393",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NPV": {
+    "fleet": "4394",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NMH": {
+    "fleet": "4395",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDX": {
+    "fleet": "4396",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NLZ": {
+    "fleet": "4397",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EPH": {
+    "fleet": "4413",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-EPD": {
+    "fleet": "4414",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VEI": {
+    "fleet": "4421",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDP": {
+    "fleet": "4423",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDK": {
+    "fleet": "4425",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VEY": {
+    "fleet": "4427",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDU": {
+    "fleet": "4431",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDL": {
+    "fleet": "4433",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NLX": {
+    "fleet": "4435",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NNS": {
+    "fleet": "4436",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-NNJ": {
+    "fleet": "4437",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VFE": {
+    "fleet": "4439",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VFC": {
+    "fleet": "4440",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDS": {
+    "fleet": "4441",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-55-VDH": {
+    "fleet": "4443",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-61-PDV": {
+    "fleet": "4542",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-62-FSD": {
+    "fleet": "4548",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-62-FSH": {
+    "fleet": "4550",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-62-VRF": {
+    "fleet": "4553",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-51-STU": {
+    "fleet": "4126",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SRW": {
+    "fleet": "4130",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SRX": {
+    "fleet": "4132",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDT": {
+    "fleet": "4156",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDW": {
+    "fleet": "4161",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDS": {
+    "fleet": "4169",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RXH": {
+    "fleet": "4182",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-DHX": {
+    "fleet": "4296",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YFZ": {
+    "fleet": "4305",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGN": {
+    "fleet": "4342",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGR": {
+    "fleet": "4359",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HEE": {
+    "fleet": "4368",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YHE": {
+    "fleet": "4372",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGH": {
+    "fleet": "4412",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UCD": {
+    "fleet": "4487",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UCN": {
+    "fleet": "4498",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SSY": {
+    "fleet": "4113",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EXD": {
+    "fleet": "4119",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SSJ": {
+    "fleet": "4121",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-STW": {
+    "fleet": "4123",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SSF": {
+    "fleet": "4124",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SSB": {
+    "fleet": "4128",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RWI": {
+    "fleet": "4137",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RWL": {
+    "fleet": "4147",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LFB": {
+    "fleet": "4149",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDO": {
+    "fleet": "4159",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LEL": {
+    "fleet": "4181",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-CYJ": {
+    "fleet": "4291",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYZ": {
+    "fleet": "4404",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYT": {
+    "fleet": "4406",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YXX": {
+    "fleet": "4103",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EXW": {
+    "fleet": "4136",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XPE": {
+    "fleet": "4172",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RXB": {
+    "fleet": "4174",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RXO": {
+    "fleet": "4188",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XOA": {
+    "fleet": "4207",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JIH": {
+    "fleet": "4210",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XFZ": {
+    "fleet": "4232",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJS": {
+    "fleet": "4242",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GFJ": {
+    "fleet": "4302",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYI": {
+    "fleet": "4308",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UZB": {
+    "fleet": "4329",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HEB": {
+    "fleet": "4384",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBS": {
+    "fleet": "4489",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBV": {
+    "fleet": "4490",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBP": {
+    "fleet": "4495",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VZO": {
+    "fleet": "4525",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVT": {
+    "fleet": "4531",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJH": {
+    "fleet": "4562",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LHR": {
+    "fleet": "4584",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LHF": {
+    "fleet": "4586",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EXH": {
+    "fleet": "4133",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EYE": {
+    "fleet": "4145",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EYG": {
+    "fleet": "4148",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EYH": {
+    "fleet": "4150",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XPV": {
+    "fleet": "4168",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RXP": {
+    "fleet": "4189",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UTX": {
+    "fleet": "4203",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UUA": {
+    "fleet": "4206",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HFB": {
+    "fleet": "4219",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJG": {
+    "fleet": "4228",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-DIF": {
+    "fleet": "4269",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-CZL": {
+    "fleet": "4274",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GFK": {
+    "fleet": "4294",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GGN": {
+    "fleet": "4300",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNR": {
+    "fleet": "4328",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UZM": {
+    "fleet": "4332",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNO": {
+    "fleet": "4333",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HDU": {
+    "fleet": "4382",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HEW": {
+    "fleet": "4386",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AFU": {
+    "fleet": "4481",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBN": {
+    "fleet": "4493",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VZU": {
+    "fleet": "4526",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VPE": {
+    "fleet": "4527",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VPC": {
+    "fleet": "4528",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VOT": {
+    "fleet": "4529",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVW": {
+    "fleet": "4532",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-VRP": {
+    "fleet": "4559",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVD": {
+    "fleet": "4565",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZWA": {
+    "fleet": "4567",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJJ": {
+    "fleet": "4569",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVL": {
+    "fleet": "4575",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LHK": {
+    "fleet": "4585",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XOF": {
+    "fleet": "4190",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XSM": {
+    "fleet": "4191",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-DJD": {
+    "fleet": "4271",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SUC": {
+    "fleet": "4125",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-CEU": {
+    "fleet": "4279",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GGF": {
+    "fleet": "4309",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGF": {
+    "fleet": "4410",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-PEF": {
+    "fleet": "4536",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SRZ": {
+    "fleet": "4129",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SRU": {
+    "fleet": "4131",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MFE": {
+    "fleet": "4244",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-ZEZ": {
+    "fleet": "4590",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XNZ": {
+    "fleet": "4165",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XOK": {
+    "fleet": "4173",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-DGH": {
+    "fleet": "4234",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UUR": {
+    "fleet": "4249",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XFW": {
+    "fleet": "4254",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UVB": {
+    "fleet": "4257",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XGH": {
+    "fleet": "4260",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UUX": {
+    "fleet": "4273",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HDY": {
+    "fleet": "4275",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XGF": {
+    "fleet": "4278",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UUV": {
+    "fleet": "4284",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HDJ": {
+    "fleet": "4363",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-NMF": {
+    "fleet": "4424",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-VDI": {
+    "fleet": "4442",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-CDH": {
+    "fleet": "4461",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-CEO": {
+    "fleet": "4465",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AFB": {
+    "fleet": "4475",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AEW": {
+    "fleet": "4476",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBJ": {
+    "fleet": "4483",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UCF": {
+    "fleet": "4488",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-HRX": {
+    "fleet": "4496",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJL": {
+    "fleet": "4500",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JIV": {
+    "fleet": "4506",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJY": {
+    "fleet": "4507",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JIS": {
+    "fleet": "4508",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJZ": {
+    "fleet": "4512",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JIY": {
+    "fleet": "4515",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VTV": {
+    "fleet": "4517",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJD": {
+    "fleet": "4518",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VTS": {
+    "fleet": "4521",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UCG": {
+    "fleet": "4499",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-VFB": {
+    "fleet": "4101",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YYD": {
+    "fleet": "4102",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YZC": {
+    "fleet": "4104",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-STK": {
+    "fleet": "4106",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YYC": {
+    "fleet": "4107",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YYJ": {
+    "fleet": "4108",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-FDN": {
+    "fleet": "4109",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LGO": {
+    "fleet": "4114",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YZI": {
+    "fleet": "4115",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-FDU": {
+    "fleet": "4118",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-SSH": {
+    "fleet": "4122",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YZH": {
+    "fleet": "4139",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YYL": {
+    "fleet": "4141",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-EYD": {
+    "fleet": "4143",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDV": {
+    "fleet": "4144",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-51-YYK": {
+    "fleet": "4152",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RWP": {
+    "fleet": "4157",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XOL": {
+    "fleet": "4158",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RWS": {
+    "fleet": "4160",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDK": {
+    "fleet": "4162",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RWX": {
+    "fleet": "4163",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RWY": {
+    "fleet": "4164",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LDU": {
+    "fleet": "4167",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-RXF": {
+    "fleet": "4175",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LGV": {
+    "fleet": "4176",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LEB": {
+    "fleet": "4177",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JHY": {
+    "fleet": "4178",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-LEG": {
+    "fleet": "4180",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XRX": {
+    "fleet": "4187",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JIN": {
+    "fleet": "4192",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XRE": {
+    "fleet": "4193",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XRB": {
+    "fleet": "4194",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HCX": {
+    "fleet": "4195",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HDB": {
+    "fleet": "4196",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XOD": {
+    "fleet": "4200",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MFP": {
+    "fleet": "4201",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XFT": {
+    "fleet": "4202",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XRC": {
+    "fleet": "4204",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-52-XON": {
+    "fleet": "4205",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JIE": {
+    "fleet": "4208",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MFB": {
+    "fleet": "4209",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HEV": {
+    "fleet": "4211",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JIZ": {
+    "fleet": "4212",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MFH": {
+    "fleet": "4215",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJB": {
+    "fleet": "4216",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MFK": {
+    "fleet": "4217",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HDW": {
+    "fleet": "4218",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HEX": {
+    "fleet": "4220",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-LZW": {
+    "fleet": "4223",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-LZL": {
+    "fleet": "4224",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-LZP": {
+    "fleet": "4226",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJE": {
+    "fleet": "4227",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-LZS": {
+    "fleet": "4229",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MEF": {
+    "fleet": "4230",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJI": {
+    "fleet": "4231",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJL": {
+    "fleet": "4233",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJN": {
+    "fleet": "4236",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UUT": {
+    "fleet": "4237",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-UUG": {
+    "fleet": "4240",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJO": {
+    "fleet": "4241",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-DJI": {
+    "fleet": "4246",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJT": {
+    "fleet": "4247",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-JJV": {
+    "fleet": "4248",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-MFL": {
+    "fleet": "4251",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XGA": {
+    "fleet": "4255",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XGJ": {
+    "fleet": "4261",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYU": {
+    "fleet": "4266",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XFS": {
+    "fleet": "4277",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNC": {
+    "fleet": "4280",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XGD": {
+    "fleet": "4282",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GFH": {
+    "fleet": "4283",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-XGB": {
+    "fleet": "4285",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GFE": {
+    "fleet": "4286",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GGP": {
+    "fleet": "4287",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-CEX": {
+    "fleet": "4288",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PXV": {
+    "fleet": "4290",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-CWZ": {
+    "fleet": "4292",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KMZ": {
+    "fleet": "4293",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNL": {
+    "fleet": "4295",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-DJA": {
+    "fleet": "4297",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-53-HEO": {
+    "fleet": "4298",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PXU": {
+    "fleet": "4299",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNG": {
+    "fleet": "4304",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-GFD": {
+    "fleet": "4306",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BZN": {
+    "fleet": "4311",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KOJ": {
+    "fleet": "4313",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KOF": {
+    "fleet": "4314",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNX": {
+    "fleet": "4315",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNN": {
+    "fleet": "4318",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PXO": {
+    "fleet": "4319",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KNH": {
+    "fleet": "4324",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-KND": {
+    "fleet": "4326",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PXD": {
+    "fleet": "4327",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGD": {
+    "fleet": "4334",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UZR": {
+    "fleet": "4336",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UZU": {
+    "fleet": "4337",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBX": {
+    "fleet": "4340",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PWX": {
+    "fleet": "4341",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-EPT": {
+    "fleet": "4344",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PWU": {
+    "fleet": "4345",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYR": {
+    "fleet": "4351",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGU": {
+    "fleet": "4360",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HDN": {
+    "fleet": "4365",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-EOZ": {
+    "fleet": "4373",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-NOB": {
+    "fleet": "4375",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-EOV": {
+    "fleet": "4376",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HDS": {
+    "fleet": "4383",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HEV": {
+    "fleet": "4391",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BSV": {
+    "fleet": "4398",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BSW": {
+    "fleet": "4399",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-EPN": {
+    "fleet": "4400",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYY": {
+    "fleet": "4401",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-UYX": {
+    "fleet": "4405",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-YGG": {
+    "fleet": "4408",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PXY": {
+    "fleet": "4411",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-54-PYI": {
+    "fleet": "4415",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HES": {
+    "fleet": "4416",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HEJ": {
+    "fleet": "4417",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-HTB": {
+    "fleet": "4418",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BSY": {
+    "fleet": "4420",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-VDY": {
+    "fleet": "4422",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-EOX": {
+    "fleet": "4426",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-VEH": {
+    "fleet": "4430",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-HEP": {
+    "fleet": "4432",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-55-VDJ": {
+    "fleet": "4434",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BTP": {
+    "fleet": "4445",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AAH": {
+    "fleet": "4446",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-HTG": {
+    "fleet": "4448",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-CFE": {
+    "fleet": "4449",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BWD": {
+    "fleet": "4451",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BWH": {
+    "fleet": "4454",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BWJ": {
+    "fleet": "4455",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-BZF": {
+    "fleet": "4456",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-CBO": {
+    "fleet": "4458",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-HRZ": {
+    "fleet": "4459",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-56-HTP": {
+    "fleet": "4466",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AFO": {
+    "fleet": "4469",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AFN": {
+    "fleet": "4470",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UCB": {
+    "fleet": "4471",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AFK": {
+    "fleet": "4472",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-HRY": {
+    "fleet": "4473",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-AFF": {
+    "fleet": "4474",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-HRS": {
+    "fleet": "4485",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-UBL": {
+    "fleet": "4494",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-57-HRP": {
+    "fleet": "4497",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VPO": {
+    "fleet": "4501",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJU": {
+    "fleet": "4503",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VPM": {
+    "fleet": "4504",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VPI": {
+    "fleet": "4505",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VNY": {
+    "fleet": "4509",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VNU": {
+    "fleet": "4511",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJK": {
+    "fleet": "4513",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JIR": {
+    "fleet": "4514",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VNS": {
+    "fleet": "4516",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-JJS": {
+    "fleet": "4520",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-VPG": {
+    "fleet": "4524",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZWB": {
+    "fleet": "4530",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVG": {
+    "fleet": "4534",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-PDX": {
+    "fleet": "4535",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-PCC": {
+    "fleet": "4539",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-PDZ": {
+    "fleet": "4545",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-ZFA": {
+    "fleet": "4546",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-FSP": {
+    "fleet": "4547",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-VRH": {
+    "fleet": "4554",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-VRJ": {
+    "fleet": "4556",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-VRK": {
+    "fleet": "4557",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-VRN": {
+    "fleet": "4558",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJX": {
+    "fleet": "4563",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-VRS": {
+    "fleet": "4566",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVU": {
+    "fleet": "4568",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJL": {
+    "fleet": "4570",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJM": {
+    "fleet": "4571",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJN": {
+    "fleet": "4573",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVV": {
+    "fleet": "4574",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZWD": {
+    "fleet": "4576",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-60-ZVN": {
+    "fleet": "4577",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-ZDY": {
+    "fleet": "4578",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJF": {
+    "fleet": "4579",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LJE": {
+    "fleet": "4580",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-PDJ": {
+    "fleet": "4588",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-PDH": {
+    "fleet": "4593",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LHC": {
+    "fleet": "4595",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-61-LHB": {
+    "fleet": "4596",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  },
+  "B-62-FTC": {
+    "fleet": "4599",
+    "model": "Mercedes-Benz Citaro Euro 3",
+    "kind": "bus",
+    "facility": ""
+  }
+}
+```[cite: 1]
+
+Trimite-mi următorul fișier/tabel (de exemplu `citaro_e4.json`, `otokar_10.json`, `otokar_12.json` etc.) când ești gata!

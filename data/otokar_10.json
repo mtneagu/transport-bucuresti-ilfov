@@ -1,0 +1,302 @@
+{
+  "B-154-STB": {
+    "fleet": "6300",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-331-STB": {
+    "fleet": "6331",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-343-STB": {
+    "fleet": "6343",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-344-STB": {
+    "fleet": "6344",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-346-STB": {
+    "fleet": "6346",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-347-STB": {
+    "fleet": "6347",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-345-STB": {
+    "fleet": "6345",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-301-STB": {
+    "fleet": "6301",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-163-STB": {
+    "fleet": "6302",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-302-STB": {
+    "fleet": "6303",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-304-STB": {
+    "fleet": "6304",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-305-STB": {
+    "fleet": "6305",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-230-STB": {
+    "fleet": "6320",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-202-STB": {
+    "fleet": "6321",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-322-STB": {
+    "fleet": "6322",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-324-STB": {
+    "fleet": "6324",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-316-STB": {
+    "fleet": "6316",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-318-STB": {
+    "fleet": "6318",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-334-STB": {
+    "fleet": "6334",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-335-STB": {
+    "fleet": "6335",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-336-STB": {
+    "fleet": "6336",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-310-STB": {
+    "fleet": "6310",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-312-STB": {
+    "fleet": "6312",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-213-STB": {
+    "fleet": "6313",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-314-STB": {
+    "fleet": "6314",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-215-STB": {
+    "fleet": "6315",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-219-STB": {
+    "fleet": "6319",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Giurgiului"
+  },
+  "B-337-STB": {
+    "fleet": "6337",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-338-STB": {
+    "fleet": "6338",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-339-STB": {
+    "fleet": "6339",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-240-STB": {
+    "fleet": "6340",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-317-STB": {
+    "fleet": "6317",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-332-STB": {
+    "fleet": "6332",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-233-STB": {
+    "fleet": "6333",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-641-STB": {
+    "fleet": "6341",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-342-STB": {
+    "fleet": "6342",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-323-STB": {
+    "fleet": "6323",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-325-STB": {
+    "fleet": "6325",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-326-STB": {
+    "fleet": "6326",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-327-STB": {
+    "fleet": "6327",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-328-STB": {
+    "fleet": "6328",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-329-STB": {
+    "fleet": "6329",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-330-STB": {
+    "fleet": "6330",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-306-STB": {
+    "fleet": "6306",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-307-STB": {
+    "fleet": "6307",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-308-STB": {
+    "fleet": "6308",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-309-STB": {
+    "fleet": "6309",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-311-STB": {
+    "fleet": "6311",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-348-STB": {
+    "fleet": "6348",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-349-STB": {
+    "fleet": "6349",
+    "model": "Otokar Kent C-10",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  }
+}

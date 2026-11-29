@@ -1,0 +1,602 @@
+{
+  "B15045": {
+    "fleet": "3801",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15044": {
+    "fleet": "3802",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15043": {
+    "fleet": "3803",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15042": {
+    "fleet": "3804",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15041": {
+    "fleet": "3805",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15040": {
+    "fleet": "3806",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15039": {
+    "fleet": "3807",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15038": {
+    "fleet": "3808",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15037": {
+    "fleet": "3809",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15036": {
+    "fleet": "3810",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15035": {
+    "fleet": "3811",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15034": {
+    "fleet": "3812",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15033": {
+    "fleet": "3813",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15032": {
+    "fleet": "3814",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15031": {
+    "fleet": "3815",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15056": {
+    "fleet": "3816",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15055": {
+    "fleet": "3817",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15107": {
+    "fleet": "3818",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15108": {
+    "fleet": "3819",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15126": {
+    "fleet": "3820",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15788": {
+    "fleet": "3869",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15801": {
+    "fleet": "3870",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15802": {
+    "fleet": "3871",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15803": {
+    "fleet": "3872",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15866": {
+    "fleet": "3873",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15891": {
+    "fleet": "3874",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15890": {
+    "fleet": "3875",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15912": {
+    "fleet": "3876",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15913": {
+    "fleet": "3877",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15914": {
+    "fleet": "3878",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15945": {
+    "fleet": "3879",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15944": {
+    "fleet": "3880",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15973": {
+    "fleet": "3881",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16060": {
+    "fleet": "3882",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16078": {
+    "fleet": "3883",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16079": {
+    "fleet": "3884",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16478": {
+    "fleet": "3897",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16532": {
+    "fleet": "3898",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16557": {
+    "fleet": "3899",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15621": {
+    "fleet": "3857",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15625": {
+    "fleet": "3858",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15639": {
+    "fleet": "3859",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15660": {
+    "fleet": "3860",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15707": {
+    "fleet": "3861",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15713": {
+    "fleet": "3862",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15738": {
+    "fleet": "3863",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15756": {
+    "fleet": "3864",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15772": {
+    "fleet": "3865",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15773": {
+    "fleet": "3866",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15785": {
+    "fleet": "3867",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15786": {
+    "fleet": "3868",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16102": {
+    "fleet": "3885",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16103": {
+    "fleet": "3886",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16174": {
+    "fleet": "3887",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16477": {
+    "fleet": "3896",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16568": {
+    "fleet": "3900",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15481": {
+    "fleet": "3845",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15482": {
+    "fleet": "3846",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15525": {
+    "fleet": "3847",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15523": {
+    "fleet": "3848",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15524": {
+    "fleet": "3849",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15541": {
+    "fleet": "3850",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15542": {
+    "fleet": "3851",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15553": {
+    "fleet": "3852",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15554": {
+    "fleet": "3853",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15590": {
+    "fleet": "3854",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15591": {
+    "fleet": "3855",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15615": {
+    "fleet": "3856",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16175": {
+    "fleet": "3888",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16205": {
+    "fleet": "3889",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16259": {
+    "fleet": "3890",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16341": {
+    "fleet": "3894",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16367": {
+    "fleet": "3895",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15125": {
+    "fleet": "3821",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15161": {
+    "fleet": "3822",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15160": {
+    "fleet": "3823",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15190": {
+    "fleet": "3824",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15189": {
+    "fleet": "3825",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15206": {
+    "fleet": "3826",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15205": {
+    "fleet": "3827",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15244": {
+    "fleet": "3828",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15245": {
+    "fleet": "3829",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15282": {
+    "fleet": "3830",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15283": {
+    "fleet": "3831",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15298": {
+    "fleet": "3832",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15300": {
+    "fleet": "3833",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15310": {
+    "fleet": "3834",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15325": {
+    "fleet": "3835",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15340": {
+    "fleet": "3836",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15366": {
+    "fleet": "3837",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15367": {
+    "fleet": "3838",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15405": {
+    "fleet": "3839",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15406": {
+    "fleet": "3840",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15407": {
+    "fleet": "3841",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15449": {
+    "fleet": "3842",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15450": {
+    "fleet": "3843",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15451": {
+    "fleet": "3844",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B16260": {
+    "fleet": "3891",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B16294": {
+    "fleet": "3892",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B16316": {
+    "fleet": "3893",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "B09449": {
+    "fleet": "401",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10012": {
+    "fleet": "403",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10014": {
+    "fleet": "405",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10668": {
+    "fleet": "406",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10695": {
+    "fleet": "407",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10700": {
+    "fleet": "408",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10721": {
+    "fleet": "410",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10984": {
+    "fleet": "411",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11218": {
+    "fleet": "412",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11219": {
+    "fleet": "413",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11444": {
+    "fleet": "415",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11685": {
+    "fleet": "416",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15466": {
+    "fleet": "417",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10011": {
+    "fleet": "402",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10013": {
+    "fleet": "404",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10709": {
+    "fleet": "409",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11299": {
+    "fleet": "414",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  }
+}

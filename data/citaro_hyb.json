@@ -1,0 +1,782 @@
+{
+  "B-711-PMB": {
+    "fleet": "7011",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-723-PMB": {
+    "fleet": "7023",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-735-PMB": {
+    "fleet": "7035",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-750-PMB": {
+    "fleet": "7050",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-755-PMB": {
+    "fleet": "7055",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-798-PMB": {
+    "fleet": "7098",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-860-PMB": {
+    "fleet": "7100",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-801-PMB": {
+    "fleet": "7101",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-802-PMB": {
+    "fleet": "7102",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-803-PMB": {
+    "fleet": "7103",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-804-PMB": {
+    "fleet": "7104",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-805-PMB": {
+    "fleet": "7105",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-866-PMB": {
+    "fleet": "7106",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-807-PMB": {
+    "fleet": "7107",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-808-PMB": {
+    "fleet": "7108",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-809-PMB": {
+    "fleet": "7109",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-810-PMB": {
+    "fleet": "7110",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-811-PMB": {
+    "fleet": "7111",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-812-PMB": {
+    "fleet": "7112",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-813-PMB": {
+    "fleet": "7113",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-814-PMB": {
+    "fleet": "7114",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-815-PMB": {
+    "fleet": "7115",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-816-PMB": {
+    "fleet": "7116",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-817-PMB": {
+    "fleet": "7117",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-818-PMB": {
+    "fleet": "7118",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-819-PMB": {
+    "fleet": "7119",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Alexandria"
+  },
+  "B-700-PMB": {
+    "fleet": "7000",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-701-PMB": {
+    "fleet": "7001",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-702-PMB": {
+    "fleet": "7002",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-703-PMB": {
+    "fleet": "7003",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-704-PMB": {
+    "fleet": "7004",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-705-PMB": {
+    "fleet": "7005",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-706-PMB": {
+    "fleet": "7006",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-707-PMB": {
+    "fleet": "7007",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-708-PMB": {
+    "fleet": "7008",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-709-PMB": {
+    "fleet": "7009",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-710-PMB": {
+    "fleet": "7010",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-712-PMB": {
+    "fleet": "7012",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-713-PMB": {
+    "fleet": "7013",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-714-PMB": {
+    "fleet": "7014",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-715-PMB": {
+    "fleet": "7015",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-716-PMB": {
+    "fleet": "7016",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-717-PMB": {
+    "fleet": "7017",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-718-PMB": {
+    "fleet": "7018",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-719-PMB": {
+    "fleet": "7019",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-720-PMB": {
+    "fleet": "7020",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-721-PMB": {
+    "fleet": "7021",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-722-PMB": {
+    "fleet": "7022",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-724-PMB": {
+    "fleet": "7024",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-725-PMB": {
+    "fleet": "7025",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-726-PMB": {
+    "fleet": "7026",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-727-PMB": {
+    "fleet": "7027",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-728-PMB": {
+    "fleet": "7028",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-729-PMB": {
+    "fleet": "7029",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-730-PMB": {
+    "fleet": "7030",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-731-PMB": {
+    "fleet": "7031",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-732-PMB": {
+    "fleet": "7032",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-733-PMB": {
+    "fleet": "7033",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-734-PMB": {
+    "fleet": "7034",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-736-PMB": {
+    "fleet": "7036",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-737-PMB": {
+    "fleet": "7037",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-738-PMB": {
+    "fleet": "7038",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-739-PMB": {
+    "fleet": "7039",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-740-PMB": {
+    "fleet": "7040",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-741-PMB": {
+    "fleet": "7041",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-742-PMB": {
+    "fleet": "7042",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-743-PMB": {
+    "fleet": "7043",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-744-PMB": {
+    "fleet": "7044",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-745-PMB": {
+    "fleet": "7045",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-746-PMB": {
+    "fleet": "7046",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-747-PMB": {
+    "fleet": "7047",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-748-PMB": {
+    "fleet": "7048",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-749-PMB": {
+    "fleet": "7049",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-751-PMB": {
+    "fleet": "7051",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-770-PMB": {
+    "fleet": "7070",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-771-PMB": {
+    "fleet": "7071",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-772-PMB": {
+    "fleet": "7072",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-773-PMB": {
+    "fleet": "7073",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-774-PMB": {
+    "fleet": "7074",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-775-PMB": {
+    "fleet": "7075",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-776-PMB": {
+    "fleet": "7076",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-837-PMB": {
+    "fleet": "7077",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-778-PMB": {
+    "fleet": "7078",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-779-PMB": {
+    "fleet": "7079",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-780-PMB": {
+    "fleet": "7080",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-781-PMB": {
+    "fleet": "7081",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-782-PMB": {
+    "fleet": "7082",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-783-PMB": {
+    "fleet": "7083",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-784-PMB": {
+    "fleet": "7084",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-785-PMB": {
+    "fleet": "7085",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-786-PMB": {
+    "fleet": "7086",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-787-PMB": {
+    "fleet": "7087",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-788-PMB": {
+    "fleet": "7088",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-789-PMB": {
+    "fleet": "7089",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-790-PMB": {
+    "fleet": "7090",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-791-PMB": {
+    "fleet": "7091",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-792-PMB": {
+    "fleet": "7092",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-793-PMB": {
+    "fleet": "7093",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-794-PMB": {
+    "fleet": "7094",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-795-PMB": {
+    "fleet": "7095",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-796-PMB": {
+    "fleet": "7096",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-797-PMB": {
+    "fleet": "7097",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-799-PMB": {
+    "fleet": "7099",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-752-PMB": {
+    "fleet": "7052",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-753-PMB": {
+    "fleet": "7053",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-754-PMB": {
+    "fleet": "7054",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-756-PMB": {
+    "fleet": "7056",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-757-PMB": {
+    "fleet": "7057",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-758-PMB": {
+    "fleet": "7058",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-759-PMB": {
+    "fleet": "7059",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-760-PMB": {
+    "fleet": "7060",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-761-PMB": {
+    "fleet": "7061",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-762-PMB": {
+    "fleet": "7062",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-763-PMB": {
+    "fleet": "7063",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-764-PMB": {
+    "fleet": "7064",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-765-PMB": {
+    "fleet": "7065",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-766-PMB": {
+    "fleet": "7066",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-767-PMB": {
+    "fleet": "7067",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-768-PMB": {
+    "fleet": "7068",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-769-PMB": {
+    "fleet": "7069",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-820-PMB": {
+    "fleet": "7120",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-821-PMB": {
+    "fleet": "7121",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-822-PMB": {
+    "fleet": "7122",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-823-PMB": {
+    "fleet": "7123",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-824-PMB": {
+    "fleet": "7124",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-825-PMB": {
+    "fleet": "7125",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-826-PMB": {
+    "fleet": "7126",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-827-PMB": {
+    "fleet": "7127",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-828-PMB": {
+    "fleet": "7128",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  },
+  "B-829-PMB": {
+    "fleet": "7129",
+    "model": "Mercedes-Benz Citaro Hybrid",
+    "kind": "bus",
+    "facility": "Autobaza Obregia"
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "B01469": {
+    "fleet": "5301",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01311": {
+    "fleet": "5302",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01378": {
+    "fleet": "5304",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01470": {
+    "fleet": "5305",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01483": {
+    "fleet": "5307",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01485": {
+    "fleet": "5308",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01467": {
+    "fleet": "5309",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01468": {
+    "fleet": "5310",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03826": {
+    "fleet": "5321",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03827": {
+    "fleet": "5322",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03952": {
+    "fleet": "5324",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03953": {
+    "fleet": "5325",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B04395": {
+    "fleet": "5330",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05183": {
+    "fleet": "5341",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05184": {
+    "fleet": "5342",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05185": {
+    "fleet": "5343",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05928": {
+    "fleet": "5347",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05930": {
+    "fleet": "5349",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05931": {
+    "fleet": "5350",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B06927": {
+    "fleet": "5361",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B06928": {
+    "fleet": "5362",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B07024": {
+    "fleet": "5363",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01399": {
+    "fleet": "5367",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01384": {
+    "fleet": "5368",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01315": {
+    "fleet": "5369",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01393": {
+    "fleet": "5370",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01303": {
+    "fleet": "5381",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01472": {
+    "fleet": "5382",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01324": {
+    "fleet": "5383",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01306": {
+    "fleet": "5384",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01396": {
+    "fleet": "5387",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01307": {
+    "fleet": "5388",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01302": {
+    "fleet": "5389",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B04396": {
+    "fleet": "5329",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01484": {
+    "fleet": "5306",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03955": {
+    "fleet": "5327",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05927": {
+    "fleet": "5346",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B07023": {
+    "fleet": "5364",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01398": {
+    "fleet": "5303",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01466": {
+    "fleet": "5311",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01490": {
+    "fleet": "5313",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01401": {
+    "fleet": "5314",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01395": {
+    "fleet": "5316",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01394": {
+    "fleet": "5317",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B03683": {
+    "fleet": "5319",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B03828": {
+    "fleet": "5323",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04476": {
+    "fleet": "5332",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04477": {
+    "fleet": "5333",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04882": {
+    "fleet": "5336",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04881": {
+    "fleet": "5339",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05186": {
+    "fleet": "5340",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05926": {
+    "fleet": "5345",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05929": {
+    "fleet": "5348",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06040": {
+    "fleet": "5351",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06041": {
+    "fleet": "5352",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06042": {
+    "fleet": "5353",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01314": {
+    "fleet": "5355",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01318": {
+    "fleet": "5356",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06924": {
+    "fleet": "5357",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06929": {
+    "fleet": "5359",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06926": {
+    "fleet": "5360",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01400": {
+    "fleet": "5365",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01402": {
+    "fleet": "5366",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01319": {
+    "fleet": "5371",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01397": {
+    "fleet": "5373",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01313": {
+    "fleet": "5374",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01322": {
+    "fleet": "5375",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01383": {
+    "fleet": "5376",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01309": {
+    "fleet": "5377",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01299": {
+    "fleet": "5379",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01304": {
+    "fleet": "5385",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01312": {
+    "fleet": "5386",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01034": {
+    "fleet": "5392",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01037": {
+    "fleet": "5393",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01310": {
+    "fleet": "5394",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01031": {
+    "fleet": "5395",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08230": {
+    "fleet": "5396",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08404": {
+    "fleet": "5397",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01308": {
+    "fleet": "5399",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08699": {
+    "fleet": "5400",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01486": {
+    "fleet": "5315",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01323": {
+    "fleet": "5318",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B03684": {
+    "fleet": "5320",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04475": {
+    "fleet": "5331",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04759": {
+    "fleet": "5334",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04760": {
+    "fleet": "5335",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04883": {
+    "fleet": "5337",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04880": {
+    "fleet": "5338",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05925": {
+    "fleet": "5344",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06199": {
+    "fleet": "5354",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06925": {
+    "fleet": "5358",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01321": {
+    "fleet": "5372",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01381": {
+    "fleet": "5378",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01295": {
+    "fleet": "5380",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01038": {
+    "fleet": "5391",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08405": {
+    "fleet": "5398",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "RADIAT-5312": {
+    "fleet": "5312",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "RADIAT-5326": {
+    "fleet": "5326",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B04155": {
+    "fleet": "5328",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01489": {
+    "fleet": "5390",
+    "model": "Astra Irisbus Citelis",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  }
+}

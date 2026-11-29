@@ -1,0 +1,602 @@
+{
+  "B-890-PMB": {
+    "fleet": "7200",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-901-PMB": {
+    "fleet": "7201",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-902-PMB": {
+    "fleet": "7202",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-903-PMB": {
+    "fleet": "7203",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-904-PMB": {
+    "fleet": "7204",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-905-PMB": {
+    "fleet": "7205",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-906-PMB": {
+    "fleet": "7206",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-907-PMB": {
+    "fleet": "7207",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-908-PMB": {
+    "fleet": "7208",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-891-PMB": {
+    "fleet": "7209",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-910-PMB": {
+    "fleet": "7210",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-892-PMB": {
+    "fleet": "7211",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-912-PMB": {
+    "fleet": "7212",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-913-PMB": {
+    "fleet": "7213",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-914-PMB": {
+    "fleet": "7214",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-915-PMB": {
+    "fleet": "7215",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-916-PMB": {
+    "fleet": "7216",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-893-PMB": {
+    "fleet": "7217",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-918-PMB": {
+    "fleet": "7218",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-919-PMB": {
+    "fleet": "7219",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-920-PMB": {
+    "fleet": "7220",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-894-PMB": {
+    "fleet": "7221",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-922-PMB": {
+    "fleet": "7222",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-923-PMB": {
+    "fleet": "7223",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-924-PMB": {
+    "fleet": "7224",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-925-PMB": {
+    "fleet": "7225",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-926-PMB": {
+    "fleet": "7226",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-927-PMB": {
+    "fleet": "7227",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-928-PMB": {
+    "fleet": "7228",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-929-PMB": {
+    "fleet": "7229",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-930-PMB": {
+    "fleet": "7230",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-931-PMB": {
+    "fleet": "7231",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-932-PMB": {
+    "fleet": "7232",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-933-PMB": {
+    "fleet": "7233",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-934-PMB": {
+    "fleet": "7234",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-935-PMB": {
+    "fleet": "7235",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-936-PMB": {
+    "fleet": "7236",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-937-PMB": {
+    "fleet": "7237",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-938-PMB": {
+    "fleet": "7238",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-939-PMB": {
+    "fleet": "7239",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-940-PMB": {
+    "fleet": "7240",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-941-PMB": {
+    "fleet": "7241",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-942-PMB": {
+    "fleet": "7242",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-943-PMB": {
+    "fleet": "7243",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-944-PMB": {
+    "fleet": "7244",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-945-PMB": {
+    "fleet": "7245",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-946-PMB": {
+    "fleet": "7246",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-947-PMB": {
+    "fleet": "7247",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-948-PMB": {
+    "fleet": "7248",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-949-PMB": {
+    "fleet": "7249",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-895-PMB": {
+    "fleet": "7250",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-951-PMB": {
+    "fleet": "7251",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-958-PMB": {
+    "fleet": "7258",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-965-PMB": {
+    "fleet": "7265",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-972-PMB": {
+    "fleet": "7272",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-979-PMB": {
+    "fleet": "7279",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-986-PMB": {
+    "fleet": "7286",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-993-PMB": {
+    "fleet": "7293",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Floreasca"
+  },
+  "B-952-PMB": {
+    "fleet": "7252",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Berceni"
+  },
+  "B-953-PMB": {
+    "fleet": "7253",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Berceni"
+  },
+  "B-954-PMB": {
+    "fleet": "7254",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Berceni"
+  },
+  "B-955-PMB": {
+    "fleet": "7255",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Berceni"
+  },
+  "B-956-PMB": {
+    "fleet": "7256",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Berceni"
+  },
+  "B-957-PMB": {
+    "fleet": "7257",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Berceni"
+  },
+  "B-959-PMB": {
+    "fleet": "7259",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B-960-PMB": {
+    "fleet": "7260",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B-961-PMB": {
+    "fleet": "7261",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B-962-PMB": {
+    "fleet": "7262",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B-963-PMB": {
+    "fleet": "7263",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B-964-PMB": {
+    "fleet": "7264",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B-966-PMB": {
+    "fleet": "7266",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-967-PMB": {
+    "fleet": "7267",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-968-PMB": {
+    "fleet": "7268",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-897-PMB": {
+    "fleet": "7269",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-970-PMB": {
+    "fleet": "7270",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-971-PMB": {
+    "fleet": "7271",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Titan"
+  },
+  "B-973-PMB": {
+    "fleet": "7273",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-974-PMB": {
+    "fleet": "7274",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-975-PMB": {
+    "fleet": "7275",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-881-PMB": {
+    "fleet": "7276",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-977-PMB": {
+    "fleet": "7277",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-978-PMB": {
+    "fleet": "7278",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Ferentari"
+  },
+  "B-980-PMB": {
+    "fleet": "7280",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-981-PMB": {
+    "fleet": "7281",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-982-PMB": {
+    "fleet": "7282",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-983-PMB": {
+    "fleet": "7283",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-984-PMB": {
+    "fleet": "7284",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-985-PMB": {
+    "fleet": "7285",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Nordului"
+  },
+  "B-987-PMB": {
+    "fleet": "7287",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-988-PMB": {
+    "fleet": "7288",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-882-PMB": {
+    "fleet": "7289",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-990-PMB": {
+    "fleet": "7290",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-883-PMB": {
+    "fleet": "7291",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-884-PMB": {
+    "fleet": "7292",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Autobaza Militari"
+  },
+  "B-994-PMB": {
+    "fleet": "7294",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B-995-PMB": {
+    "fleet": "7295",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B-996-PMB": {
+    "fleet": "7296",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B-997-PMB": {
+    "fleet": "7297",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B-998-PMB": {
+    "fleet": "7298",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B-885-PMB": {
+    "fleet": "7299",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "Depoul Bujoreni"
+  }
+}

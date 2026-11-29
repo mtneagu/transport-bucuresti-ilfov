@@ -1,0 +1,1790 @@
+{
+  "B03164": {
+    "fleet": "131",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03165": {
+    "fleet": "136",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03166": {
+    "fleet": "172",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02826": {
+    "fleet": "4002",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02253": {
+    "fleet": "4003",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02827": {
+    "fleet": "4004",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02254": {
+    "fleet": "4007",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02830": {
+    "fleet": "4009",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02844": {
+    "fleet": "4028",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02845": {
+    "fleet": "4029",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02846": {
+    "fleet": "4030",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02505": {
+    "fleet": "4033",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02854": {
+    "fleet": "4048",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02440": {
+    "fleet": "282",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Alexandria)"
+  },
+  "B02442": {
+    "fleet": "285",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Alexandria)"
+  },
+  "B02476": {
+    "fleet": "5",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02479": {
+    "fleet": "51",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02493": {
+    "fleet": "217",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03678": {
+    "fleet": "241",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02430": {
+    "fleet": "244",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02434": {
+    "fleet": "252",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02445": {
+    "fleet": "299",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02449": {
+    "fleet": "345",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02661": {
+    "fleet": "205",
+    "model": "V3A-93M-EPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B01821": {
+    "fleet": "280",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B01812": {
+    "fleet": "231",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02506": {
+    "fleet": "4045",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02207": {
+    "fleet": "25",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02748": {
+    "fleet": "44",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02213": {
+    "fleet": "68",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02694": {
+    "fleet": "76",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02499": {
+    "fleet": "158",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02587": {
+    "fleet": "204",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02237": {
+    "fleet": "218",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02242": {
+    "fleet": "273",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02248": {
+    "fleet": "318",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B03148": {
+    "fleet": "224",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02829": {
+    "fleet": "4008",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02832": {
+    "fleet": "4011",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02255": {
+    "fleet": "4014",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02837": {
+    "fleet": "4020",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02838": {
+    "fleet": "4021",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02851": {
+    "fleet": "4036",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02205": {
+    "fleet": "21",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02215": {
+    "fleet": "80",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02239": {
+    "fleet": "226",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02250": {
+    "fleet": "349",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02240": {
+    "fleet": "256",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B03677": {
+    "fleet": "164",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02665": {
+    "fleet": "309",
+    "model": "V3A-93-PPC-PAFS",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02212": {
+    "fleet": "55",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02201": {
+    "fleet": "151",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B03679": {
+    "fleet": "288",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02244": {
+    "fleet": "297",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02249": {
+    "fleet": "339",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02241": {
+    "fleet": "266",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02742": {
+    "fleet": "17",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02746": {
+    "fleet": "30",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02749": {
+    "fleet": "45",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02752": {
+    "fleet": "56",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02755": {
+    "fleet": "63",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02691": {
+    "fleet": "67",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02586": {
+    "fleet": "202",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02589": {
+    "fleet": "210",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02729": {
+    "fleet": "320",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02735": {
+    "fleet": "350",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01694": {
+    "fleet": "113",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Colentina)"
+  },
+  "B02601": {
+    "fleet": "274",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Colentina)"
+  },
+  "B02731": {
+    "fleet": "327",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02747": {
+    "fleet": "39",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02501": {
+    "fleet": "91",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02644": {
+    "fleet": "103",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02645": {
+    "fleet": "104",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01695": {
+    "fleet": "120",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01696": {
+    "fleet": "121",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01697": {
+    "fleet": "123",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01700": {
+    "fleet": "128",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01701": {
+    "fleet": "132",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02657": {
+    "fleet": "148",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02574": {
+    "fleet": "156",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01710": {
+    "fleet": "168",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02580": {
+    "fleet": "182",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01715": {
+    "fleet": "188",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02584": {
+    "fleet": "193",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02588": {
+    "fleet": "209",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02590": {
+    "fleet": "211",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02593": {
+    "fleet": "232",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02726": {
+    "fleet": "279",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02734": {
+    "fleet": "347",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02737": {
+    "fleet": "355",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02738": {
+    "fleet": "360",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02484": {
+    "fleet": "130",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02433": {
+    "fleet": "251",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02741": {
+    "fleet": "16",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02744": {
+    "fleet": "27",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02751": {
+    "fleet": "53",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02692": {
+    "fleet": "69",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02595": {
+    "fleet": "242",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02649": {
+    "fleet": "112",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02828": {
+    "fleet": "4005",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02831": {
+    "fleet": "4010",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02503": {
+    "fleet": "4016",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02507": {
+    "fleet": "4017",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02835": {
+    "fleet": "4018",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02839": {
+    "fleet": "4022",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02841": {
+    "fleet": "4024",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02842": {
+    "fleet": "4026",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02847": {
+    "fleet": "4031",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02848": {
+    "fleet": "4032",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02849": {
+    "fleet": "4034",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02852": {
+    "fleet": "4046",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02423": {
+    "fleet": "208",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02840": {
+    "fleet": "4023",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02843": {
+    "fleet": "4027",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02850": {
+    "fleet": "4035",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02853": {
+    "fleet": "4047",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02855": {
+    "fleet": "4049",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B01704": {
+    "fleet": "150",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02777": {
+    "fleet": "181",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02779": {
+    "fleet": "206",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01811": {
+    "fleet": "227",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02743": {
+    "fleet": "26",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Giurgiului)"
+  },
+  "B02782": {
+    "fleet": "10",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02740": {
+    "fleet": "13",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02690": {
+    "fleet": "64",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01719": {
+    "fleet": "93",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01722": {
+    "fleet": "99",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02502": {
+    "fleet": "102",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02653": {
+    "fleet": "124",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02775": {
+    "fleet": "134",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02656": {
+    "fleet": "140",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02776": {
+    "fleet": "145",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01705": {
+    "fleet": "153",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02579": {
+    "fleet": "175",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02778": {
+    "fleet": "184",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01813": {
+    "fleet": "236",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02664": {
+    "fleet": "271",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02781": {
+    "fleet": "308",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02666": {
+    "fleet": "317",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02427": {
+    "fleet": "238",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02439": {
+    "fleet": "275",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01716": {
+    "fleet": "7",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02780": {
+    "fleet": "220",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02648": {
+    "fleet": "111",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02655": {
+    "fleet": "138",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B01708": {
+    "fleet": "159",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02787": {
+    "fleet": "222",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02247": {
+    "fleet": "311",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02730": {
+    "fleet": "325",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02190": {
+    "fleet": "337",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02192": {
+    "fleet": "340",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02573": {
+    "fleet": "152",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02796": {
+    "fleet": "169",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01827": {
+    "fleet": "303",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03153": {
+    "fleet": "314",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02481": {
+    "fleet": "106",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Titan)"
+  },
+  "B02788": {
+    "fleet": "276",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Titan)"
+  },
+  "B02695": {
+    "fleet": "83",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01721": {
+    "fleet": "96",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02791": {
+    "fleet": "100",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01703": {
+    "fleet": "141",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02783": {
+    "fleet": "146",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02794": {
+    "fleet": "163",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02795": {
+    "fleet": "166",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02784": {
+    "fleet": "186",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01817": {
+    "fleet": "253",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02600": {
+    "fleet": "263",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02798": {
+    "fleet": "272",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02789": {
+    "fleet": "277",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01824": {
+    "fleet": "292",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02804": {
+    "fleet": "302",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03154": {
+    "fleet": "319",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03158": {
+    "fleet": "346",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02424": {
+    "fleet": "213",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02494": {
+    "fleet": "219",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02670": {
+    "fleet": "28",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03150": {
+    "fleet": "34",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03228": {
+    "fleet": "36",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02671": {
+    "fleet": "37",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02662": {
+    "fleet": "237",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03149": {
+    "fleet": "245",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02534": {
+    "fleet": "4037",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02535": {
+    "fleet": "4038",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02536": {
+    "fleet": "4039",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02537": {
+    "fleet": "4040",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02538": {
+    "fleet": "4041",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02539": {
+    "fleet": "4042",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02541": {
+    "fleet": "4044",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02572": {
+    "fleet": "149",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02792": {
+    "fleet": "108",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02785": {
+    "fleet": "200",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02799": {
+    "fleet": "281",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02801": {
+    "fleet": "291",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02598": {
+    "fleet": "257",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02800": {
+    "fleet": "290",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02451": {
+    "fleet": "358",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01829": {
+    "fleet": "312",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02193": {
+    "fleet": "343",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02797": {
+    "fleet": "189",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Victoria)"
+  },
+  "B03162": {
+    "fleet": "12",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B03163": {
+    "fleet": "66",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01720": {
+    "fleet": "95",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02793": {
+    "fleet": "117",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01699": {
+    "fleet": "126",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01712": {
+    "fleet": "174",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01809": {
+    "fleet": "215",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02786": {
+    "fleet": "216",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01814": {
+    "fleet": "239",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02596": {
+    "fleet": "254",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02599": {
+    "fleet": "258",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01818": {
+    "fleet": "259",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01819": {
+    "fleet": "261",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01820": {
+    "fleet": "265",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01822": {
+    "fleet": "286",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01823": {
+    "fleet": "287",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02802": {
+    "fleet": "294",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B03152": {
+    "fleet": "310",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01833": {
+    "fleet": "323",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B03157": {
+    "fleet": "335",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02194": {
+    "fleet": "344",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02195": {
+    "fleet": "353",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02437": {
+    "fleet": "268",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02597": {
+    "fleet": "255",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02540": {
+    "fleet": "4043",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02425": {
+    "fleet": "223",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03167": {
+    "fleet": "264",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03151": {
+    "fleet": "306",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02825": {
+    "fleet": "4001",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02504": {
+    "fleet": "4006",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02256": {
+    "fleet": "4025",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02478": {
+    "fleet": "24",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02482": {
+    "fleet": "109",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02660": {
+    "fleet": "199",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02496": {
+    "fleet": "229",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02426": {
+    "fleet": "233",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02429": {
+    "fleet": "243",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02663": {
+    "fleet": "269",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02453": {
+    "fleet": "361",
+    "model": "V3A-93M-EPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02236": {
+    "fleet": "207",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B01825": {
+    "fleet": "296",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02739": {
+    "fleet": "362",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02204": {
+    "fleet": "6",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02208": {
+    "fleet": "47",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02209": {
+    "fleet": "49",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02197": {
+    "fleet": "122",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02198": {
+    "fleet": "129",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02200": {
+    "fleet": "144",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02202": {
+    "fleet": "160",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02235": {
+    "fleet": "201",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02245": {
+    "fleet": "300",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02243": {
+    "fleet": "278",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02693": {
+    "fleet": "73",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02803": {
+    "fleet": "298",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03155": {
+    "fleet": "331",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03156": {
+    "fleet": "334",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02733": {
+    "fleet": "342",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03159": {
+    "fleet": "348",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02652": {
+    "fleet": "119",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02428": {
+    "fleet": "240",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02435": {
+    "fleet": "262",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02438": {
+    "fleet": "270",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02667": {
+    "fleet": "321",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02452": {
+    "fleet": "359",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01717": {
+    "fleet": "15",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01698": {
+    "fleet": "125",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01714": {
+    "fleet": "179",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02585": {
+    "fleet": "194",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02728": {
+    "fleet": "289",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01830": {
+    "fleet": "313",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02189": {
+    "fleet": "333",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02196": {
+    "fleet": "357",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02483": {
+    "fleet": "114",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02488": {
+    "fleet": "173",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02444": {
+    "fleet": "295",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01711": {
+    "fleet": "170",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01808": {
+    "fleet": "214",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01826": {
+    "fleet": "301",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01831": {
+    "fleet": "315",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02833": {
+    "fleet": "4012",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02836": {
+    "fleet": "4019",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02834": {
+    "fleet": "4015",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "RADIAT-116": {
+    "fleet": "116",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-247": {
+    "fleet": "247",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-180": {
+    "fleet": "180",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-246": {
+    "fleet": "246",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-267": {
+    "fleet": "267",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-105": {
+    "fleet": "105",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-161": {
+    "fleet": "161",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-235": {
+    "fleet": "235",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-190": {
+    "fleet": "190",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-234": {
+    "fleet": "234",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-326": {
+    "fleet": "326",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-29": {
+    "fleet": "29",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-90": {
+    "fleet": "90",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-52": {
+    "fleet": "52",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-92": {
+    "fleet": "92",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-97": {
+    "fleet": "97",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-192": {
+    "fleet": "192",
+    "model": "V3A-H",
+    "kind": "tram",
+    "facility": ""
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "B00771": {
+    "fleet": "5115",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B01373": {
+    "fleet": "5116",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00539": {
+    "fleet": "5127",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00663": {
+    "fleet": "5129",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00540": {
+    "fleet": "5138",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00195": {
+    "fleet": "5143",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00196": {
+    "fleet": "5144",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00666": {
+    "fleet": "5169",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00547": {
+    "fleet": "5204",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00420": {
+    "fleet": "5207",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00421": {
+    "fleet": "5208",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00552": {
+    "fleet": "5225",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00783": {
+    "fleet": "5229",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00784": {
+    "fleet": "5230",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00785": {
+    "fleet": "5231",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00787": {
+    "fleet": "5233",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00841": {
+    "fleet": "5239",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00842": {
+    "fleet": "5240",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00843": {
+    "fleet": "5241",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00844": {
+    "fleet": "5242",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00829": {
+    "fleet": "5247",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00192": {
+    "fleet": "5135",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00204": {
+    "fleet": "5118",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00671": {
+    "fleet": "5209",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00672": {
+    "fleet": "5211",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00780": {
+    "fleet": "5213",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00781": {
+    "fleet": "5214",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00673": {
+    "fleet": "5215",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00424": {
+    "fleet": "5218",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00676": {
+    "fleet": "5221",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00550": {
+    "fleet": "5222",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00828": {
+    "fleet": "5236",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00831": {
+    "fleet": "5249",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00551": {
+    "fleet": "5223",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00840": {
+    "fleet": "5238",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00873": {
+    "fleet": "5270",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B00270": {
+    "fleet": "5132",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00823": {
+    "fleet": "5164",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00665": {
+    "fleet": "5167",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00668": {
+    "fleet": "5177",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00826": {
+    "fleet": "5194",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00675": {
+    "fleet": "5217",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00839": {
+    "fleet": "5237",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B00430": {
+    "fleet": "5137",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00419": {
+    "fleet": "5206",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00677": {
+    "fleet": "5224",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00553": {
+    "fleet": "5226",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00782": {
+    "fleet": "5228",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00786": {
+    "fleet": "5232",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00848": {
+    "fleet": "5243",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00845": {
+    "fleet": "5244",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00846": {
+    "fleet": "5245",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00847": {
+    "fleet": "5246",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00861": {
+    "fleet": "5257",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B00886": {
+    "fleet": "5283",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "RADIAT-5105": {
+    "fleet": "5105",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5111": {
+    "fleet": "5111",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5113": {
+    "fleet": "5113",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5120": {
+    "fleet": "5120",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5148": {
+    "fleet": "5148",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5154": {
+    "fleet": "5154",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5157": {
+    "fleet": "5157",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5163": {
+    "fleet": "5163",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5181": {
+    "fleet": "5181",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5183": {
+    "fleet": "5183",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5190": {
+    "fleet": "5190",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5196": {
+    "fleet": "5196",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5197": {
+    "fleet": "5197",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5201": {
+    "fleet": "5201",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5251": {
+    "fleet": "5251",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5253": {
+    "fleet": "5253",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5254": {
+    "fleet": "5254",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5255": {
+    "fleet": "5255",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5256": {
+    "fleet": "5256",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5262": {
+    "fleet": "5262",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5266": {
+    "fleet": "5266",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5267": {
+    "fleet": "5267",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5268": {
+    "fleet": "5268",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5273": {
+    "fleet": "5273",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5274": {
+    "fleet": "5274",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5278": {
+    "fleet": "5278",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5282": {
+    "fleet": "5282",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5287": {
+    "fleet": "5287",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5288": {
+    "fleet": "5288",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5290": {
+    "fleet": "5290",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5295": {
+    "fleet": "5295",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5298": {
+    "fleet": "5298",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-5300": {
+    "fleet": "5300",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00426)": {
+    "fleet": "5103",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00659)": {
+    "fleet": "5107",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00774)": {
+    "fleet": "5134",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "B00268": {
+    "fleet": "5161",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00265)": {
+    "fleet": "5180",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00267)": {
+    "fleet": "5185",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00427)": {
+    "fleet": "5187",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00425)": {
+    "fleet": "5203",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00423)": {
+    "fleet": "5212",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00674)": {
+    "fleet": "5216",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00548)": {
+    "fleet": "5219",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00832)": {
+    "fleet": "5250",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00834)": {
+    "fleet": "5252",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00862)": {
+    "fleet": "5258",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B01010)": {
+    "fleet": "5259",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00866)": {
+    "fleet": "5263",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00872)": {
+    "fleet": "5269",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00874)": {
+    "fleet": "5271",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00880)": {
+    "fleet": "5277",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00882)": {
+    "fleet": "5279",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00883)": {
+    "fleet": "5280",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B00887)": {
+    "fleet": "5284",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "B01011": {
+    "fleet": "5286",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B01014)": {
+    "fleet": "5289",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B01019)": {
+    "fleet": "5294",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "RADIAT-(B01021)": {
+    "fleet": "5296",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  },
+  "B01024": {
+    "fleet": "5299",
+    "model": "Astra Ikarus 415T",
+    "kind": "trolleybus",
+    "facility": ""
+  }
+}

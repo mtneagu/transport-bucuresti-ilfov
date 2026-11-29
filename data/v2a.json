@@ -1,0 +1,50 @@
+{
+  "B03451": {
+    "fleet": "3003",
+    "model": "V2A-T",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B03453": {
+    "fleet": "3005",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08232": {
+    "fleet": "3007",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08233": {
+    "fleet": "3008",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08234": {
+    "fleet": "3009",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B09323": {
+    "fleet": "3011",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08231": {
+    "fleet": "3006",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08323": {
+    "fleet": "3010",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  }
+}

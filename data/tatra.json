@@ -1,0 +1,128 @@
+{
+  "B03511": {
+    "fleet": "3373",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B03375": {
+    "fleet": "3317",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03379": {
+    "fleet": "3322",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03381": {
+    "fleet": "3324",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03498": {
+    "fleet": "3359",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03499": {
+    "fleet": "3361",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03512": {
+    "fleet": "3374",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03337": {
+    "fleet": "3379",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03340": {
+    "fleet": "3382",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03341": {
+    "fleet": "3383",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-3391": {
+    "fleet": "3391",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03350": {
+    "fleet": "3392",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03356": {
+    "fleet": "3400",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03364": {
+    "fleet": "3409",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03366": {
+    "fleet": "3411",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03433": {
+    "fleet": "3412",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03434": {
+    "fleet": "3413",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03443": {
+    "fleet": "3425",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03444": {
+    "fleet": "3426",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-3343": {
+    "fleet": "3343",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-3348": {
+    "fleet": "3348",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  }
+}

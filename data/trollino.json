@@ -1,0 +1,314 @@
+{
+  "B15949": {
+    "fleet": "5433",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16011": {
+    "fleet": "5446",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16013": {
+    "fleet": "5448",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16045": {
+    "fleet": "5457",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16046": {
+    "fleet": "5458",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16047": {
+    "fleet": "5459",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16048": {
+    "fleet": "5460",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16049": {
+    "fleet": "5461",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16050": {
+    "fleet": "5462",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16051": {
+    "fleet": "5463",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16052": {
+    "fleet": "5464",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16053": {
+    "fleet": "5465",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16054": {
+    "fleet": "5466",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16055": {
+    "fleet": "5467",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16056": {
+    "fleet": "5468",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16115": {
+    "fleet": "5470",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16116": {
+    "fleet": "5471",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16117": {
+    "fleet": "5472",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16119": {
+    "fleet": "5473",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16120": {
+    "fleet": "5474",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16123": {
+    "fleet": "5477",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16124": {
+    "fleet": "5478",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16057": {
+    "fleet": "5479",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16213": {
+    "fleet": "5486",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16218": {
+    "fleet": "5491",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16219": {
+    "fleet": "5492",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16221": {
+    "fleet": "5494",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16222": {
+    "fleet": "5495",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16223": {
+    "fleet": "5496",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16224": {
+    "fleet": "5497",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B15841": {
+    "fleet": "5401",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15842": {
+    "fleet": "5402",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15843": {
+    "fleet": "5403",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15844": {
+    "fleet": "5404",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15845": {
+    "fleet": "5405",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15846": {
+    "fleet": "5406",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15847": {
+    "fleet": "5407",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15848": {
+    "fleet": "5408",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15849": {
+    "fleet": "5409",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15850": {
+    "fleet": "5410",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15851": {
+    "fleet": "5411",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15852": {
+    "fleet": "5412",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15853": {
+    "fleet": "5413",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15854": {
+    "fleet": "5414",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15855": {
+    "fleet": "5415",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15886": {
+    "fleet": "5416",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15887": {
+    "fleet": "5417",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15917": {
+    "fleet": "5418",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15918": {
+    "fleet": "5419",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15919": {
+    "fleet": "5420",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15920": {
+    "fleet": "5421",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15921": {
+    "fleet": "5422",
+    "model": "Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15922": {
