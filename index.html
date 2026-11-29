@@ -390,7 +390,11 @@
                 );
             });
 
-            filtered.slice(0, 250).forEach((item) => {
+            // Toate vehiculele filtrate apar pe hartă; lista laterală se limitează la 250 când nu este filtrat nimic
+            const listItems = query ? filtered : filtered.slice(0, 250);
+            const listIds = new Set(listItems);
+
+            filtered.forEach((item) => {
                 const v = item && item.vehicle ? item.vehicle : {};
                 const pos = v.position || {};
                 const info = v.vehicle || {};
@@ -417,22 +421,24 @@
                     <small>Update: ${pos.timestamp || item.timestamp || "-"}</small>
                 `);
 
-                const div = document.createElement("div");
-                div.className = "bus-item";
-                div.innerHTML = `
-                    <span class="bus-badge" style="background:${routeInfo.color};">${routeInfo.shortName}</span>
-                    <div class="bus-meta">
-                        <div class="bus-fleet">${plate}${headsign ? ` → ${headsign}` : ""}</div>
-                        <div class="bus-route">${routeInfo.longName || `Sens ${dir}`} • ${pos.timestamp || ""}</div>
-                    </div>
-                `;
+                if (listIds.has(item)) {
+                    const div = document.createElement("div");
+                    div.className = "bus-item";
+                    div.innerHTML = `
+                        <span class="bus-badge" style="background:${routeInfo.color};">${routeInfo.shortName}</span>
+                        <div class="bus-meta">
+                            <div class="bus-fleet">${plate}${headsign ? ` → ${headsign}` : ""}</div>
+                            <div class="bus-route">${routeInfo.longName || `Sens ${dir}`} • ${pos.timestamp || ""}</div>
+                        </div>
+                    `;
 
-                div.addEventListener("click", () => {
-                    map.setView([lat, lng], 15);
-                    marker.openPopup();
-                });
+                    div.addEventListener("click", () => {
+                        map.setView([lat, lng], 15);
+                        marker.openPopup();
+                    });
 
-                busListEl.appendChild(div);
+                    busListEl.appendChild(div);
+                }
             });
         }
 
