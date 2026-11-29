@@ -14436,5 +14436,35 @@
     "model": "Solaris Trollino 12M",
     "kind": "trolleybus",
     "facility": "Depoul Bujoreni"
+  },
+  "IF34PPL": {
+    "fleet": "8343",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "STV3 Popesti"
+  },
+  "IF36PPL": {
+    "fleet": "8344",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "STV3 Popesti"
+  },
+  "IF37PPL": {
+    "fleet": "8345",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "STV3 Popesti"
+  },
+  "IF38PPL": {
+    "fleet": "8346",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "STV3 Popesti"
+  },
+  "IF39PPL": {
+    "fleet": "8342",
+    "model": "ZTE Granton GTZ6129BEVR",
+    "kind": "bus",
+    "facility": "STV3 Popesti"
   }
 }
