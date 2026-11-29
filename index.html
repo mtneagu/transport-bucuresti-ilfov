@@ -1,348 +1,538 @@
 <!DOCTYPE html>
 <html lang="ro">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Parc Vehicule — Meniu Pop-up</title>
-  <style>
-    :root {
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --panel-2: #0b1220;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --border: rgba(148, 163, 184, 0.2);
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>București Bus Tracker</title>
 
-    * {
-      box-sizing: border-box;
-    }
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      padding: 24px;
-    }
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            background: #12161c;
+        }
 
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-    }
+        #map {
+            width: 100%;
+            height: 100vh;
+            z-index: 1;
+        }
 
-    h1 {
-      margin: 0 0 8px;
-      font-size: 1.5rem;
-    }
+        .hud-panel {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            width: 340px;
+            max-height: calc(100vh - 32px);
+            background: rgba(18, 22, 28, 0.92);
+            color: #f3f5f8;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 14px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
 
-    p.hint {
-      margin: 0 0 20px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+        .hud-header h2 {
+            margin: 0;
+            font-size: 16px;
+        }
 
-    .status {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      margin-bottom: 18px;
-    }
+        .hud-header p {
+            margin: 3px 0 0;
+            font-size: 12px;
+            color: #a8b2c1;
+        }
 
-    .demo-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
-    }
+        .hud-controls {
+            display: flex;
+            gap: 8px;
+        }
 
-    button.vehicle-btn {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 14px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      transition: border-color 0.15s, transform 0.1s;
-    }
+        .hud-controls input,
+        .hud-controls button {
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            font-size: 13px;
+            padding: 7px 10px;
+        }
 
-    button.vehicle-btn:hover {
-      border-color: var(--accent);
-      transform: translateY(-1px);
-    }
+        .hud-controls input {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            outline: none;
+        }
 
-    /* Overlay & Pop-up */
-    .popup-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.72);
-      backdrop-filter: blur(3px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 1000;
-    }
+        .hud-controls button {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 600;
+            cursor: pointer;
+        }
 
-    .popup-backdrop.is-open {
-      display: flex;
-    }
+        .hud-controls button:hover {
+            background: #1d4ed8;
+        }
 
-    .vehicle-popup {
-      width: 100%;
-      max-width: 420px;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-      overflow: hidden;
-    }
+        .bus-list {
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
 
-    .popup-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 16px 18px;
-      background: var(--panel-2);
-      border-bottom: 1px solid var(--border);
-    }
+        .bus-item {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            padding: 8px 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
 
-    .popup-title-wrap {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+        .bus-item:hover {
+            background: rgba(255, 255, 255, 0.13);
+        }
 
-    .popup-badge {
-      background: rgba(56, 189, 248, 0.15);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      font-weight: 700;
-      font-size: 0.8rem;
-      padding: 4px 8px;
-      border-radius: 6px;
-      text-transform: uppercase;
-    }
+        .bus-badge {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 700;
+            font-size: 12px;
+            padding: 3px 7px;
+            border-radius: 6px;
+            min-width: 36px;
+            text-align: center;
+        }
 
-    .popup-title {
-      margin: 0;
-      font-size: 1.15rem;
-    }
+        .bus-meta {
+            margin-left: 10px;
+            min-width: 0;
+        }
 
-    .popup-close {
-      background: transparent;
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      width: 32px;
-      height: 32px;
-      font-size: 1.1rem;
-      cursor: pointer;
-      line-height: 1;
-    }
+        .bus-fleet {
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
 
-    .popup-close:hover {
-      color: var(--text);
-      border-color: var(--text);
-    }
+        .bus-route {
+            font-size: 11px;
+            color: #b4becb;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
 
-    .popup-body {
-      padding: 18px;
-    }
-
-    .popup-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.95rem;
-    }
-
-    .popup-row:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .popup-label {
-      color: var(--muted);
-    }
-
-    .popup-value {
-      font-weight: 600;
-      text-align: right;
-    }
-
-    .popup-value.is-empty {
-      color: var(--muted);
-      font-style: italic;
-      font-weight: 400;
-    }
-  </style>
+        .bus-marker {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #2563eb;
+            color: #fff;
+            font-weight: 800;
+            font-size: 11px;
+            border: 2px solid #fff;
+            border-radius: 999px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+        }
+    </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Harta / Lista Vehicule</h1>
-    <p class="hint">
-      Fișierul <code>index.json</code> este încărcat din același folder cu <code>index.html</code>.
-    </p>
+    <div id="map"></div>
 
-    <div id="loadStatus" class="status">Se încarcă index.json...</div>
-
-    <!-- Exemple rapide de test: poți apela openVehiclePopup(idSauFleet) din orice marker/element -->
-    <div class="demo-bar">
-      <button class="vehicle-btn" type="button" onclick="openVehiclePopup('3801')">Parc 3801 (B15045)</button>
-      <button class="vehicle-btn" type="button" onclick="openVehiclePopup('401')">Parc 401 (Bucur LF-CH)</button>
-      <button class="vehicle-btn" type="button" onclick="openVehiclePopup('RADIAT-3391')">RADIAT-3391</button>
-      <button class="vehicle-btn" type="button" onclick="openVehiclePopup('282')">Parc 282 (Depou ?)</button>
-      <button class="vehicle-btn" type="button" onclick="openVehiclePopup('4022')">Parc 4022 (B02839)</button>
-    </div>
-  </div>
-
-  <!-- Meniu Pop-up Vehicul -->
-  <div id="vehiclePopupBackdrop" class="popup-backdrop" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
-    <div class="vehicle-popup">
-      <div class="popup-header">
-        <div class="popup-title-wrap">
-          <span id="popupKind" class="popup-badge">Tramvai</span>
-          <h2 id="popupTitle" class="popup-title">Vehicul</h2>
+    <aside class="hud-panel">
+        <div class="hud-header">
+            <h2>București Bus Tracker</h2>
+            <p id="statusText">Se încarcă rutele și datele live...</p>
         </div>
-        <button id="popupCloseBtn" class="popup-close" type="button" aria-label="Închide pop-up">&times;</button>
-      </div>
-      <div class="popup-body">
-        <div class="popup-row">
-          <span class="popup-label">Număr parc (Fleet)</span>
-          <span id="popupFleet" class="popup-value">—</span>
+
+        <div class="hud-controls">
+            <input type="text" id="filterInput" placeholder="Linie, nr. parc, model sau plăcuță..." />
+            <button id="resetBtn" type="button">Centru</button>
         </div>
-        <div class="popup-row">
-          <span class="popup-label">ID / Înmatriculare</span>
-          <span id="popupId" class="popup-value">—</span>
-        </div>
-        <div class="popup-row">
-          <span class="popup-label">Model</span>
-          <span id="popupModel" class="popup-value">—</span>
-        </div>
-        <div class="popup-row">
-          <span class="popup-label">Depou / Facilități</span>
-          <span id="popupFacility" class="popup-value">—</span>
-        </div>
-      </div>
-    </div>
-  </div>
 
-  <script>
-    const KIND_LABELS = {
-      tram: "Tramvai",
-      bus: "Autobuz",
-      trolleybus: "Troleibuz"
-    };
+        <div class="bus-list" id="busList"></div>
+    </aside>
 
-    let vehiclesById = {};
-    let vehiclesByFleet = {};
+    <script>
+        const API_URL = "https://mo-bi.ro/python_api/";
+        const ROUTES_URL = "./routes.txt";
+        const TRIPS_URL = "./trips.txt";
 
-    const statusEl = document.getElementById("loadStatus");
-    const backdropEl = document.getElementById("vehiclePopupBackdrop");
-    const closeBtnEl = document.getElementById("popupCloseBtn");
+        // =========================================================================
+        // BAZĂ DE DATE LOCALE: Număr de înmatriculare -> { fleet: "NR_PARC", model: "MODEL" }
+        // Exemple:
+        //   "B-6804-STB": { fleet: "6804", model: "Otokar Kent C18" },
+        //   "B-4101-STB": { fleet: "4101", model: "Mercedes-Benz Citaro Hybrid" }
+        // =========================================================================
+        const PLATE_TO_FLEET = {
+            // Adaugă aici intrările tale:
+        };
 
-    const popupKindEl = document.getElementById("popupKind");
-    const popupTitleEl = document.getElementById("popupTitle");
-    const popupFleetEl = document.getElementById("popupFleet");
-    const popupIdEl = document.getElementById("popupId");
-    const popupModelEl = document.getElementById("popupModel");
-    const popupFacilityEl = document.getElementById("popupFacility");
+        const REGIONAL_SUFFIXES = ["-STV", "-STCM", "-PVL", "-NFD", "-RST", "-ECOTRANS"];
 
-    async function loadVehiclesIndex() {
-      try {
-        const response = await fetch("./index.json", { cache: "no-store" });
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status}`);
-        }
-        const data = await response.json();
+        const map = L.map("map").setView([44.4268, 26.1025], 12);
 
-        vehiclesById = data;
-        vehiclesByFleet = {};
+        L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+            maxZoom: 20
+        }).addTo(map);
 
-        for (const [id, info] of Object.entries(data)) {
-          if (info && info.fleet) {
-            vehiclesByFleet[String(info.fleet).trim()] = { id, ...info };
-          }
+        let routesMap = {};
+        let tripsMap = {};
+        let allVehicles = [];
+        const markersLayer = L.layerGroup().addTo(map);
+
+        const busListEl = document.getElementById("busList");
+        const filterInputEl = document.getElementById("filterInput");
+        const resetBtnEl = document.getElementById("resetBtn");
+        const statusTextEl = document.getElementById("statusText");
+
+        function normalizePlate(plate) {
+            return String(plate || "")
+                .trim()
+                .toUpperCase()
+                .replace(/[^A-Z0-9]/g, "");
         }
 
-        const count = Object.keys(data).length;
-        statusEl.textContent = `Încărcat: ${count} vehicule din index.json`;
-      } catch (err) {
-        console.error("Eroare la încărcarea index.json:", err);
-        statusEl.textContent = `Eroare la încărcarea index.json (${err.message}). Rulează printr-un server local sau GitHub Pages.`;
-      }
-    }
+        function getVehicleMetaByPlate(plate) {
+            const rawKey = String(plate || "").trim().toUpperCase();
+            let entry = null;
 
-    /**
-     * Deschide meniul pop-up pentru un vehicul după cheia din JSON (ex. "B15045")
-     * sau după numărul de parc "fleet" (ex. "3801").
-     */
-    function openVehiclePopup(identifier) {
-      if (!identifier) return;
-      const key = String(identifier).trim();
+            if (rawKey && PLATE_TO_FLEET[rawKey] !== undefined) {
+                entry = PLATE_TO_FLEET[rawKey];
+            } else {
+                const normTarget = normalizePlate(rawKey);
+                if (normTarget) {
+                    for (const [k, val] of Object.entries(PLATE_TO_FLEET)) {
+                        if (normalizePlate(k) === normTarget) {
+                            entry = val;
+                            break;
+                        }
+                    }
+                }
+            }
 
-      let entry = null;
-      if (vehiclesById[key]) {
-        entry = { id: key, ...vehiclesById[key] };
-      } else if (vehiclesByFleet[key]) {
-        entry = vehiclesByFleet[key];
-      }
+            if (!entry) return { fleet: "", model: "" };
+            if (typeof entry === "string" || typeof entry === "number") {
+                return { fleet: String(entry).trim(), model: "" };
+            }
+            return {
+                fleet: String(entry.fleet || "").trim(),
+                model: String(entry.model || "").trim()
+            };
+        }
 
-      if (!entry) {
-        popupKindEl.textContent = "Info";
-        popupTitleEl.textContent = `Vehicul ${key}`;
-        popupFleetEl.textContent = "Negăsit";
-        popupIdEl.textContent = key;
-        popupModelEl.textContent = "Nu există în index.json";
-        popupFacilityEl.textContent = "—";
-        popupFacilityEl.classList.add("is-empty");
-      } else {
-        const kindText = KIND_LABELS[entry.kind] || entry.kind || "Vehicul";
-        const facilityText = entry.facility && entry.facility.trim() !== ""
-          ? entry.facility.trim()
-          : "Neatribuit / Necunoscut";
+        function isNonIfVehicle(info) {
+            const plateUpper = String((info && info.license_plate) || "").trim().toUpperCase();
+            if (!plateUpper) return true;
+            if (plateUpper.startsWith("IF-")) return false;
+            if (REGIONAL_SUFFIXES.some(sfx => plateUpper.endsWith(sfx))) return false;
+            return true;
+        }
 
-        popupKindEl.textContent = kindText;
-        popupTitleEl.textContent = `Vagon #${entry.fleet || entry.id}`;
-        popupFleetEl.textContent = entry.fleet || "—";
-        popupIdEl.textContent = entry.id;
-        popupModelEl.textContent = entry.model || "—";
-        popupFacilityEl.textContent = facilityText;
-        popupFacilityEl.classList.toggle("is-empty", !entry.facility || entry.facility.trim() === "");
-      }
+        function parseCSV(text) {
+            const rows = [];
+            let row = [];
+            let cell = "";
+            let inQuotes = false;
 
-      backdropEl.classList.add("is-open");
-    }
+            for (let i = 0; i < text.length; i++) {
+                const ch = text[i];
+                const next = text[i + 1];
 
-    function closeVehiclePopup() {
-      backdropEl.classList.remove("is-open");
-    }
+                if (inQuotes) {
+                    if (ch === '"' && next === '"') {
+                        cell += '"';
+                        i++;
+                    } else if (ch === '"') {
+                        inQuotes = false;
+                    } else {
+                        cell += ch;
+                    }
+                } else {
+                    if (ch === '"') {
+                        inQuotes = true;
+                    } else if (ch === ",") {
+                        row.push(cell);
+                        cell = "";
+                    } else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+                        if (ch === "\r") i++;
+                        row.push(cell);
+                        if (row.some(c => c.trim() !== "")) rows.push(row);
+                        row = [];
+                        cell = "";
+                    } else {
+                        cell += ch;
+                    }
+                }
+            }
+            if (cell.length > 0 || row.length > 0) {
+                row.push(cell);
+                if (row.some(c => c.trim() !== "")) rows.push(row);
+            }
+            return rows;
+        }
 
-    closeBtnEl.addEventListener("click", closeVehiclePopup);
+        function parseRoutesText(csvText) {
+            const rows = parseCSV(csvText);
+            if (rows.length < 2) return;
 
-    backdropEl.addEventListener("click", (event) => {
-      if (event.target === backdropEl) {
-        closeVehiclePopup();
-      }
-    });
+            const headers = rows[0].map(h => h.trim());
+            const idxId = headers.indexOf("route_id");
+            const idxAgency = headers.indexOf("agency_id");
+            const idxShort = headers.indexOf("route_short_name");
+            const idxLong = headers.indexOf("route_long_name");
+            const idxType = headers.indexOf("route_type");
+            const idxColor = headers.indexOf("route_color");
 
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && backdropEl.classList.contains("is-open")) {
-        closeVehiclePopup();
-      }
-    });
+            const mapObj = {};
+            for (let i = 1; i < rows.length; i++) {
+                const r = rows[i];
+                const id = (r[idxId] || "").trim();
+                if (!id) continue;
 
-    loadVehiclesIndex();
-  </script>
+                const shortName = (r[idxShort] || "").trim();
+                const longName = (r[idxLong] || "").trim();
+                const rawColor = (r[idxColor] || "").trim().replace(/^#/, "");
+
+                mapObj[id] = {
+                    id,
+                    agencyId: idxAgency !== -1 ? (r[idxAgency] || "").trim() : "",
+                    shortName: shortName || longName || id,
+                    longName,
+                    type: idxType !== -1 ? (r[idxType] || "").trim() : "",
+                    color: /^[0-9a-fA-F]{6}$/.test(rawColor) ? `#${rawColor}` : "#2563eb"
+                };
+            }
+            routesMap = mapObj;
+        }
+
+        function parseTripsText(csvText) {
+            const rows = parseCSV(csvText);
+            if (rows.length < 2) return;
+
+            const headers = rows[0].map(h => h.trim());
+            const idxTripId = headers.indexOf("trip_id");
+            const idxHeadsign = headers.indexOf("trip_headsign");
+            if (idxTripId === -1 || idxHeadsign === -1) return;
+
+            const mapObj = {};
+            for (let i = 1; i < rows.length; i++) {
+                const r = rows[i];
+                const tid = (r[idxTripId] || "").trim();
+                const hs = (r[idxHeadsign] || "").trim();
+                if (tid && hs) mapObj[tid] = hs;
+            }
+            tripsMap = mapObj;
+        }
+
+        async function loadStaticGTFS() {
+            try {
+                const rRes = await fetch(ROUTES_URL, { cache: "no-store" });
+                if (rRes.ok) parseRoutesText(await rRes.text());
+            } catch (err) {
+                console.warn("Eroare la încărcarea routes.txt:", err);
+            }
+
+            try {
+                const tRes = await fetch(TRIPS_URL, { cache: "no-store" });
+                if (tRes.ok) parseTripsText(await tRes.text());
+            } catch (err) {
+                console.warn("Eroare la încărcarea trips.txt:", err);
+            }
+        }
+
+        function findRouteByShortName(shortName) {
+            const target = String(shortName || "").trim().toLowerCase();
+            if (!target) return null;
+            for (const info of Object.values(routesMap)) {
+                if (String(info.shortName || "").trim().toLowerCase() === target) {
+                    return info;
+                }
+            }
+            return null;
+        }
+
+        function getRouteInfo(routeId) {
+            const rawKey = String(routeId ?? "").trim();
+            if (!rawKey) {
+                return { shortName: "-", longName: "", type: "", color: "#2563eb" };
+            }
+
+            if (routesMap[rawKey]) {
+                return routesMap[rawKey];
+            }
+
+            const byShortDirect = findRouteByShortName(rawKey);
+            if (byShortDirect) {
+                return byShortDirect;
+            }
+
+            return {
+                shortName: rawKey,
+                longName: "",
+                type: "",
+                color: "#2563eb"
+            };
+        }
+
+        function createBusIcon(label, bgColor) {
+            const width = Math.max(36, String(label).length * 9 + 14);
+            return L.divIcon({
+                className: "",
+                html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${label}</div>`,
+                iconSize: [width, 24],
+                iconAnchor: [width / 2, 12]
+            });
+        }
+
+        function updateMapAndList() {
+            const query = filterInputEl.value.trim().toLowerCase();
+            busListEl.innerHTML = "";
+            markersLayer.clearLayers();
+
+            const baseVehicles = allVehicles.filter((item) => {
+                const v = item && item.vehicle ? item.vehicle : {};
+                return isNonIfVehicle(v.vehicle || {});
+            });
+
+            const filtered = baseVehicles.filter((item) => {
+                const v = item && item.vehicle ? item.vehicle : {};
+                const info = v.vehicle || {};
+                const trip = v.trip || {};
+                const plate = String(info.license_plate || "").toLowerCase();
+                const meta = getVehicleMetaByPlate(info.license_plate);
+                const fleet = meta.fleet.toLowerCase();
+                const model = meta.model.toLowerCase();
+                const routeId = String(trip.route_id ?? "");
+                const routeInfo = getRouteInfo(routeId);
+                const headsign = String(tripsMap[String(trip.trip_id || "")] || "").toLowerCase();
+
+                return (
+                    plate.includes(query) ||
+                    fleet.includes(query) ||
+                    model.includes(query) ||
+                    routeId.toLowerCase().includes(query) ||
+                    routeInfo.shortName.toLowerCase().includes(query) ||
+                    routeInfo.longName.toLowerCase().includes(query) ||
+                    headsign.includes(query)
+                );
+            });
+
+            const listItems = query ? filtered : filtered.slice(0, 250);
+            const listIds = new Set(listItems);
+
+            filtered.forEach((item) => {
+                const v = item && item.vehicle ? item.vehicle : {};
+                const pos = v.position || {};
+                const info = v.vehicle || {};
+                const trip = v.trip || {};
+
+                const lat = Number(pos.latitude);
+                const lng = Number(pos.longitude);
+                if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
+
+                const plate = info.license_plate || "Fără plăcuță";
+                const meta = getVehicleMetaByPlate(info.license_plate);
+                const routeId = trip.route_id ?? "-";
+                const dir = trip.direction_id ?? "-";
+                const routeInfo = getRouteInfo(routeId);
+                const headsign = tripsMap[String(trip.trip_id || "")] || "";
+
+                const marker = L.marker([lat, lng], {
+                    icon: createBusIcon(routeInfo.shortName, routeInfo.color)
+                }).addTo(markersLayer);
+
+                marker.bindPopup(`
+                    <strong>Linia ${routeInfo.shortName}</strong> • ${plate}<br>
+                    ${meta.fleet ? `<span>Nr. parc: <strong>${meta.fleet}</strong></span><br>` : ""}
+                    ${meta.model ? `<span>Model: ${meta.model}</span><br>` : ""}
+                    ${headsign ? `<span>Spre: ${headsign}</span><br>` : (routeInfo.longName ? `<span>${routeInfo.longName}</span><br>` : "")}
+                    <small>Sens: ${dir} • API Route ID: ${routeId}</small><br>
+                    <small>Update: ${pos.timestamp || item.timestamp || "-"}</small>
+                `);
+
+                if (listIds.has(item)) {
+                    const div = document.createElement("div");
+                    div.className = "bus-item";
+                    const titleParts = [plate];
+                    if (meta.fleet) titleParts.push(`#${meta.fleet}`);
+                    if (headsign) titleParts.push(`→ ${headsign}`);
+
+                    const subParts = [];
+                    if (meta.model) subParts.push(meta.model);
+                    subParts.push(routeInfo.longName || `Sens ${dir}`);
+                    if (pos.timestamp) subParts.push(pos.timestamp);
+
+                    div.innerHTML = `
+                        <span class="bus-badge" style="background:${routeInfo.color};">${routeInfo.shortName}</span>
+                        <div class="bus-meta">
+                            <div class="bus-fleet">${titleParts.join(" • ")}</div>
+                            <div class="bus-route">${subParts.join(" • ")}</div>
+                        </div>
+                    `;
+
+                    div.addEventListener("click", () => {
+                        map.setView([lat, lng], 15);
+                        marker.openPopup();
+                    });
+
+                    busListEl.appendChild(div);
+                }
+            });
+        }
+
+        async function loadVehicles() {
+            const controller = new AbortController();
+            const timer = setTimeout(() => controller.abort(), 8000);
+
+            try {
+                const res = await fetch(API_URL, { signal: controller.signal, cache: "no-store" });
+                clearTimeout(timer);
+                if (!res.ok) throw new Error("HTTP " + res.status);
+                const data = await res.json();
+                allVehicles = Array.isArray(data) ? data : [];
+                const nonIfCount = allVehicles.filter((item) => {
+                    const v = item && item.vehicle ? item.vehicle : {};
+                    return isNonIfVehicle(v.vehicle || {});
+                }).length;
+                const mappedCount = Object.keys(routesMap).length;
+                statusTextEl.textContent = `Live: ${nonIfCount} vehicule • ${mappedCount} rute GTFS`;
+                updateMapAndList();
+            } catch (err) {
+                clearTimeout(timer);
+                console.warn("Eroare fetch API:", err);
+                statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
+            }
+        }
+
+        filterInputEl.addEventListener("input", updateMapAndList);
+        resetBtnEl.addEventListener("click", () => {
+            map.setView([44.4268, 26.1025], 12);
+        });
+
+        (async () => {
+            await loadStaticGTFS();
+            await loadVehicles();
+            setInterval(loadVehicles, 15000);
+        })();
+    </script>
 </body>
 </html>
