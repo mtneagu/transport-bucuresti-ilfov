@@ -954,4 +954,52 @@ busListEl.appendChild(div);
 }
 
 async function loadVehicles() {
-const
+const controller = new AbortController();
+const timer = setTimeout(() => controller.abort(), 8000);
+
+try {
+const res = await fetch(API_URL, { signal: controller.signal, cache: "no-store" });
+clearTimeout(timer);
+if (!res.ok) throw new Error("HTTP " + res.status);
+const data = await res.json();
+allVehicles = Array.isArray(data) ? data : [];
+populateFacilitySelect();
+const totalCount = allVehicles.length;
+const mappedCount = Object.keys(routesMap).length;
+const fleetCount = Object.keys(fleetMap).length;
+statusTextEl.textContent = `Live: ${totalCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
+updateMapAndList();
+} catch (err) {
+clearTimeout(timer);
+console.warn("Eroare fetch API:", err);
+statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
+}
+}
+
+filterInputEl.addEventListener("input", () => {
+if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+setPanelCollapsed(false);
+}
+updateMapAndList();
+});
+
+facilitySelectEl.addEventListener("change", () => {
+if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+setPanelCollapsed(false);
+}
+updateMapAndList();
+});
+
+resetBtnEl.addEventListener("click", () => {
+map.setView([44.4268, 26.1025], 12);
+});
+
+(async () => {
+await Promise.all([loadStaticGTFS(), loadFleetData()]);
+populateFacilitySelect();
+await loadVehicles();
+setInterval(loadVehicles, 15000);
+})();
+</script>
+</body>
+</html>
