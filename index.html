@@ -169,6 +169,10 @@ font-size: 12px;
 padding: 4px 7px;
 border-radius: 7px;
 min-width: 38px;
+min-height: 24px;
+display: inline-flex;
+align-items: center;
+justify-content: center;
 text-align: center;
 flex-shrink: 0;
 }
@@ -576,10 +580,20 @@ color: "#2563eb"
 }
 
 function createBusIcon(label, bgColor) {
-const width = Math.max(36, String(label).length * 9 + 14);
+const text = String(label ?? "");
+if (!text) {
+const size = 18;
 return L.divIcon({
 className: "",
-html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${label}</div>`,
+html: `<div class="bus-marker" style="width:${size}px; height:${size}px; background:${bgColor};"></div>`,
+iconSize: [size, size],
+iconAnchor: [size / 2, size / 2]
+});
+}
+const width = Math.max(36, text.length * 9 + 14);
+return L.divIcon({
+className: "",
+html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${text}</div>`,
 iconSize: [width, 24],
 iconAnchor: [width / 2, 12]
 });
@@ -678,7 +692,7 @@ const routeInfo = getRouteInfo(routeId);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
 const timestamp = pos.timestamp || item.timestamp || "-";
 
-const markerLabel = isIf ? "IF" : routeInfo.shortName;
+const markerLabel = isIf ? "" : routeInfo.shortName;
 const markerColor = isIf ? IF_MARKER_COLOR : routeInfo.color;
 
 const marker = L.marker([lat, lng], {
