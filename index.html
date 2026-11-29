@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Harta Vehicule STB București</title>
+<title>Harta Vehicule TPBI</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -282,7 +282,7 @@ max-height: none;
 
 <div class="hud-top-row">
 <div class="hud-header">
-<h2>Harta Vehicule STB București</h2>
+<h2>Harta Vehicule TPBI</h2>
 <p id="statusText">Se încarcă rutele și datele live...</p>
 </div>
 <button id="togglePanelBtn" class="toggle-btn" type="button" aria-expanded="true">
@@ -305,9 +305,30 @@ const TRIPS_URL = "./trips.txt";
 const FLEET_URL = "./fleet.json";
 
 const IF_MARKER_COLOR = "#64748b";
+
 const PPL_LINE_SHORT = "480";
 const PPL_LINE_LONG = "Pasarela M Berceni - M Nicolae Teclu";
 const PPL_LINE_COLOR = "#662483";
+
+const PCH_476_LINE_SHORT = "476";
+const PCH_476_LINE_LONG = "M Straulesti - Pasaj Cfr Chitila";
+const PCH_476_LINE_COLOR = "#662483";
+
+const PCH_476_CODES = new Set([
+"24PCH",
+"25PCH",
+"31PCH",
+"32PCH",
+"34PCH",
+"35PCH",
+"36PCH",
+"37PCH",
+"38PCH",
+"39PCH",
+"40PCH",
+"41PCH",
+"42PCH"
+]);
 
 const KIND_LABELS = {
 tram: "Tramvai",
@@ -366,8 +387,18 @@ function hasPplPlate(plate) {
 return normalizePlate(plate).includes("PPL");
 }
 
-function isIfPlate(plate) {
-if (hasPplPlate(plate)) return false;
+function hasPch476Plate(plate, meta = null) {
+const normPlate = normalizePlate(plate);
+if (normPlate && PCH_476_CODES.has(normPlate)) return true;
+
+const normFleet = normalizePlate(meta && meta.fleet ? meta.fleet : "");
+if (normFleet && PCH_476_CODES.has(normFleet)) return true;
+
+return false;
+}
+
+function isIfPlate(plate, meta = null) {
+if (hasPplPlate(plate) || hasPch476Plate(plate, meta)) return false;
 return normalizePlate(plate).startsWith("IF");
 }
 
@@ -564,7 +595,19 @@ return info;
 return null;
 }
 
-function getRouteInfo(routeId, plate = "") {
+function getRouteInfo(routeId, plate = "", meta = null) {
+if (hasPch476Plate(plate, meta)) {
+const existing = findRouteByShortName(PCH_476_LINE_SHORT);
+return {
+id: existing ? existing.id : PCH_476_LINE_SHORT,
+agencyId: existing ? existing.agencyId : "",
+shortName: PCH_476_LINE_SHORT,
+longName: PCH_476_LINE_LONG,
+type: existing ? existing.type : "",
+color: PCH_476_LINE_COLOR
+};
+}
+
 if (hasPplPlate(plate)) {
 const existing = findRouteByShortName(PPL_LINE_SHORT);
 return {
@@ -619,7 +662,7 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ isIf, isPpl, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+function buildPopupHtml({ isIf, isPpl, isPch476, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
 if (isIf) {
@@ -635,7 +678,10 @@ if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
-if (isPpl) {
+if (isPch476) {
+lines.push(`<span>Traseu: ${PCH_476_LINE_LONG}</span>`);
+if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
+} else if (isPpl) {
 lines.push(`<span>Traseu: ${PPL_LINE_LONG}</span>`);
 if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
 } else if (headsign) {
@@ -664,18 +710,20 @@ const v = item && item.vehicle ? item.vehicle : {};
 const info = v.vehicle || {};
 const trip = v.trip || {};
 const plate = String(info.license_plate || "").toLowerCase();
-const isIf = isIfPlate(info.license_plate);
-const isPpl = hasPplPlate(info.license_plate);
 const meta = getVehicleMetaByPlate(info.license_plate);
+const isIf = isIfPlate(info.license_plate, meta);
+const isPpl = hasPplPlate(info.license_plate);
+const isPch476 = hasPch476Plate(info.license_plate, meta);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
 const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = meta.facility.toLowerCase();
 const routeId = String(trip.route_id ?? "");
-const routeInfo = getRouteInfo(routeId, info.license_plate);
+const routeInfo = getRouteInfo(routeId, info.license_plate, meta);
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
-const headsign = (rawHeadsign || (isPpl ? PPL_LINE_LONG : "")).toLowerCase();
+const fallbackRouteText = isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "");
+const headsign = (rawHeadsign || fallbackRouteText).toLowerCase();
 
 const matchesRoute = !isIf && (
 routeId.toLowerCase().includes(query) ||
@@ -709,12 +757,13 @@ const lng = Number(pos.longitude);
 if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
-const isIf = isIfPlate(info.license_plate);
-const isPpl = hasPplPlate(info.license_plate);
 const meta = getVehicleMetaByPlate(info.license_plate);
+const isIf = isIfPlate(info.license_plate, meta);
+const isPpl = hasPplPlate(info.license_plate);
+const isPch476 = hasPch476Plate(info.license_plate, meta);
 const routeId = trip.route_id ?? "-";
 const dir = trip.direction_id ?? "-";
-const routeInfo = getRouteInfo(routeId, info.license_plate);
+const routeInfo = getRouteInfo(routeId, info.license_plate, meta);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
 const timestamp = pos.timestamp || item.timestamp || "-";
 
@@ -728,6 +777,7 @@ icon: createBusIcon(markerLabel, markerColor)
 marker.bindPopup(buildPopupHtml({
 isIf,
 isPpl,
+isPch476,
 routeInfo,
 plate,
 meta,
@@ -744,6 +794,8 @@ const titleParts = [plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
 if (headsign) {
 titleParts.push(`→ ${headsign}`);
+} else if (isPch476) {
+titleParts.push(`→ ${PCH_476_LINE_LONG}`);
 } else if (isPpl) {
 titleParts.push(`→ ${PPL_LINE_LONG}`);
 }
