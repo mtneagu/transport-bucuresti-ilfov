@@ -312,9 +312,9 @@ const PPL_LINE_COLOR = "#662483";
 
 const PCH_476_LINE_SHORT = "476";
 const PCH_476_LINE_LONG = "M Straulesti - Pasaj Cfr Chitila";
-const PCH_476_LINE_COLOR = "#662483";
+const PCH_476_LINE_COLOR = "#d946ef";
 
-const PCH_476_CODES = new Set([
+const PCH_476_TOKENS = [
 "24-PCH",
 "25-PCH",
 "31-PCH",
@@ -325,10 +325,11 @@ const PCH_476_CODES = new Set([
 "37-PCH",
 "38-PCH",
 "39-PCH",
+"39 PCH",
 "40-PCH",
 "41-PCH",
 "42-PCH"
-]);
+];
 
 const KIND_LABELS = {
 tram: "Tramvai",
@@ -376,6 +377,13 @@ setPanelCollapsed(willCollapse);
 togglePanelBtnEl.addEventListener("click", togglePanel);
 sheetHandleEl.addEventListener("click", togglePanel);
 
+function cleanCode(val) {
+return String(val || "")
+.trim()
+.toUpperCase()
+.replace(/\s+/g, " ");
+}
+
 function normalizePlate(plate) {
 return String(plate || "")
 .trim()
@@ -388,13 +396,19 @@ return normalizePlate(plate).includes("PPL");
 }
 
 function hasPch476Plate(plate, meta = null) {
-const normPlate = normalizePlate(plate);
-if (normPlate && PCH_476_CODES.has(normPlate)) return true;
+const cPlate = cleanCode(plate);
+const cFleet = cleanCode(meta && meta.fleet ? meta.fleet : "");
+const nPlate = normalizePlate(plate);
+const nFleet = normalizePlate(meta && meta.fleet ? meta.fleet : "");
 
-const normFleet = normalizePlate(meta && meta.fleet ? meta.fleet : "");
-if (normFleet && PCH_476_CODES.has(normFleet)) return true;
-
-return false;
+return PCH_476_TOKENS.some((token) => {
+const cToken = cleanCode(token);
+const nToken = normalizePlate(token);
+return (
+(cToken && (cPlate.includes(cToken) || cFleet.includes(cToken))) ||
+(nToken && (nPlate.includes(nToken) || nFleet.includes(nToken)))
+);
+});
 }
 
 function isIfPlate(plate, meta = null) {
