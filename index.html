@@ -428,8 +428,11 @@ return { fleet: "", model: "", kind: "", facility: "" };
 function isNonIfVehicle(info) {
 const plateUpper = String((info && info.license_plate) || "").trim().toUpperCase();
 if (!plateUpper) return true;
-if (plateUpper.startsWith("IF-")) return false;
-if (REGIONAL_SUFFIXES.some(sfx => plateUpper.endsWith(sfx))) return false;
+
+const normalizedPlate = normalizePlate(plateUpper);
+if (normalizedPlate.startsWith("IF")) return false;
+if (REGIONAL_SUFFIXES.some((sfx) => plateUpper.endsWith(sfx))) return false;
+
 return true;
 }
 
@@ -736,4 +739,32 @@ const v = item && item.vehicle ? item.vehicle : {};
 return isNonIfVehicle(v.vehicle || {});
 }).length;
 const mappedCount = Object.keys(routesMap).length;
-const fleetCount = Object
+const fleetCount = Object.keys(fleetMap).length;
+statusTextEl.textContent = `Live: ${nonIfCount} vehicule • ${mappedCount} rute • ${fleetCount} parc`;
+updateMapAndList();
+} catch (err) {
+clearTimeout(timer);
+console.warn("Eroare fetch API:", err);
+statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
+}
+}
+
+filterInputEl.addEventListener("input", () => {
+if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+setPanelCollapsed(false);
+}
+updateMapAndList();
+});
+
+resetBtnEl.addEventListener("click", () => {
+map.setView([44.4268, 26.1025], 12);
+});
+
+(async () => {
+await Promise.all([loadStaticGTFS(), loadFleetData()]);
+await loadVehicles();
+setInterval(loadVehicles, 15000);
+})();
+</script>
+</body>
+</html>
