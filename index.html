@@ -1,608 +1,622 @@
 <!DOCTYPE html>
 <html lang="ro">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TPBI București–Ilfov Bus Tracker</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <title>TPBI București–Ilfov Bus Tracker</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
-        html, body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            overflow: hidden;
-            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-            background: #11161d;
-            color: #f3f5f8;
-        }
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-        header {
-            background: #171e28;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-            padding: 10px 14px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            z-index: 1000;
-        }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #11161d;
+      color: #f3f5f8;
+    }
 
-        .top-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
+    header {
+      background: #171e28;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 1000;
+    }
 
-        header h1 {
-            margin: 0;
-            font-size: 17px;
-            font-weight: 700;
-        }
+    header h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
 
-        #status {
-            font-size: 12px;
-            color: #b4becb;
-        }
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
 
-        .controls {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
+    .controls label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
 
-        .controls label {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 12px;
-            color: #cbd5e1;
-        }
+    .controls select,
+    .controls button {
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: #222c3a;
+      color: #fff;
+      font-size: 13px;
+      padding: 6px 10px;
+      outline: none;
+    }
 
-        .controls select,
-        .controls input,
-        .controls button {
-            border-radius: 7px;
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            background: #222c3a;
-            color: #fff;
-            font-size: 12px;
-            padding: 6px 9px;
-            outline: none;
-        }
+    .controls button {
+      background: #2563eb;
+      border-color: #2563eb;
+      font-weight: 600;
+      cursor: pointer;
+    }
 
-        .controls input {
-            min-width: 170px;
-        }
+    .controls button:hover {
+      background: #1d4ed8;
+    }
 
-        .controls button {
-            background: #2563eb;
-            border-color: #2563eb;
-            font-weight: 600;
-            cursor: pointer;
-        }
+    #status {
+      font-size: 12px;
+      color: #b4becb;
+    }
 
-        .controls button:hover {
-            background: #1d4ed8;
-        }
+    main {
+      flex: 1;
+      position: relative;
+      min-height: 0;
+    }
 
-        main {
-            flex: 1;
-            position: relative;
-            min-height: 0;
-        }
+    #map {
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
 
-        #map {
-            width: 100%;
-            height: 100%;
-            z-index: 1;
-        }
+    .bus-icon-wrap {
+      position: relative;
+      width: 34px;
+      height: 34px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-        .bus-marker {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            font-weight: 800;
-            font-size: 11px;
-            border: 2px solid #fff;
-            border-radius: 999px;
-            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
-        }
-    </style>
+    .bus-icon-wrap img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.55));
+    }
+
+    .bus-icon-line {
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 1px 5px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      line-height: 1.2;
+      border: 1.5px solid #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+      white-space: nowrap;
+    }
+
+    .bus-fallback-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 34px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      border: 2px solid #fff;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
+    }
+  </style>
 </head>
+
 <body>
-    <header>
-        <div class="top-row">
-            <h1>TPBI București–Ilfov Bus Tracker</h1>
-            <div id="status">Se încarcă datele...</div>
-        </div>
 
-        <div class="controls">
-            <label>
-                Operator:
-                <select id="operatorFilter">
-                    <option value="all">Toți operatorii</option>
-                </select>
-            </label>
+  <header>
+    <h1>TPBI București–Ilfov Bus Tracker</h1>
 
-            <label>
-                Route:
-                <select id="routeFilter">
-                    <option value="all">Toate liniile</option>
-                </select>
-            </label>
+    <div class="controls">
 
-            <select id="modelFilter" title="Model vehicul">
-                <option value="all">Toate modelele</option>
-            </select>
+      <label>
+        Operator:
+        <select id="operatorFilter">
+          <option value="all">Toți operatorii</option>
+        </select>
+      </label>
 
-            <select id="unknownFilter" title="Filtru date incomplete">
-                <option value="all">Toate vehiculele</option>
-                <option value="any">Fără plăcuță sau model</option>
-                <option value="plate">Doar fără plăcuță</option>
-                <option value="model">Doar fără model</option>
-            </select>
+      <label>
+        Route:
+        <select id="routeFilter">
+          <option value="all">All routes</option>
+        </select>
+      </label>
 
-            <input type="text" id="searchFilter" placeholder="Caută plăcuță / linie / direcție..." />
+      <select id="modelFilter">
+        <option value="all">All models</option>
+      </select>
 
-            <button id="refreshButton" type="button">Refresh</button>
-            <button id="clearShapeButton" type="button" style="background:#374151;border-color:#4b5563;">Ascunde traseu</button>
-        </div>
-    </header>
+      <select id="unknownFilter">
+        <option value="all">All vehicles</option>
+        <option value="any">Unknown plate or model</option>
+        <option value="plate">Unknown plate only</option>
+        <option value="model">Unknown model only</option>
+      </select>
 
-    <main>
-        <div id="map"></div>
-    </main>
+      <button id="refreshButton">
+        Refresh
+      </button>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script>
-        const API_URL = "https://mo-bi.ro/python_api/";
-        const ROUTES_URL = "./routes.txt";
-        const TRIPS_URL = "./trips.txt";
-        const SHAPES_URL = "./shapes.txt";
+    </div>
 
-        // Mapare manuală pentru ID-urile numerice din mo-bi.ro care nu coincid cu route_id din routes.txt
-        const API_ROUTE_MAP = {
-            "76": "PV2_476"
+    <div id="status">
+      Loading...
+    </div>
+  </header>
+
+  <main>
+
+    <div id="map"></div>
+
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+  </script>
+
+  <script>
+    const API_URL = "https://mo-bi.ro/python_api/";
+    const ROUTES_URL = "./routes.txt";
+    const TRIPS_URL = "./trips.txt";
+    const SHAPES_URL = "./shapes.txt";
+    const BUS_ICON_URL = "./images/markerBus.png";
+
+    // Mapare manuală: "route_id_din_api": "route_id_din_routes.txt" (sau route_short_name)
+    const API_ROUTE_MAP = {
+      "76": "PV2_476"
+    };
+
+    const map = L.map("map").setView([44.4268, 26.1025], 12);
+
+    L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 20
+    }).addTo(map);
+
+    let routesMap = {};
+    let tripsHeadsignMap = {};
+    let routeToShapesMap = {};
+    let shapesPointsMap = {};
+    let allVehicles = [];
+
+    const markersLayer = L.layerGroup().addTo(map);
+    const shapeLayer = L.layerGroup().addTo(map);
+
+    const operatorFilterEl = document.getElementById("operatorFilter");
+    const routeFilterEl = document.getElementById("routeFilter");
+    const modelFilterEl = document.getElementById("modelFilter");
+    const unknownFilterEl = document.getElementById("unknownFilter");
+    const refreshButtonEl = document.getElementById("refreshButton");
+    const statusEl = document.getElementById("status");
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let cell = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        const next = text[i + 1];
+
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            cell += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            cell += ch;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === ",") {
+            row.push(cell);
+            cell = "";
+          } else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+            if (ch === "\r") i++;
+            row.push(cell);
+            if (row.some(c => c.trim() !== "")) rows.push(row);
+            row = [];
+            cell = "";
+          } else {
+            cell += ch;
+          }
+        }
+      }
+      if (cell.length > 0 || row.length > 0) {
+        row.push(cell);
+        if (row.some(c => c.trim() !== "")) rows.push(row);
+      }
+      return rows;
+    }
+
+    function parseRoutesText(csvText) {
+      const rows = parseCSV(csvText);
+      if (rows.length < 2) return;
+
+      const headers = rows[0].map(h => h.trim());
+      const idxId = headers.indexOf("route_id");
+      const idxAgency = headers.indexOf("agency_id");
+      const idxShort = headers.indexOf("route_short_name");
+      const idxLong = headers.indexOf("route_long_name");
+      const idxColor = headers.indexOf("route_color");
+
+      const mapObj = {};
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i];
+        const id = (r[idxId] || "").trim();
+        if (!id) continue;
+
+        const agencyId = idxAgency !== -1 ? (r[idxAgency] || "").trim() : "";
+        const shortName = idxShort !== -1 ? (r[idxShort] || "").trim() : "";
+        const longName = idxLong !== -1 ? (r[idxLong] || "").trim() : "";
+        const rawColor = idxColor !== -1 ? (r[idxColor] || "").trim().replace(/^#/, "") : "";
+
+        mapObj[id] = {
+          id,
+          agencyId,
+          shortName: shortName || longName || id,
+          longName,
+          color: /^[0-9a-fA-F]{6}$/.test(rawColor) ? `#${rawColor}` : "#2563eb"
         };
+      }
+      routesMap = mapObj;
+    }
 
-        const map = L.map("map").setView([44.4268, 26.1025], 12);
+    function parseTripsText(csvText) {
+      const rows = parseCSV(csvText);
+      if (rows.length < 2) return;
 
-        L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
-            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-            maxZoom: 20
-        }).addTo(map);
+      const headers = rows[0].map(h => h.trim());
+      const idxRouteId = headers.indexOf("route_id");
+      const idxTripId = headers.indexOf("trip_id");
+      const idxHeadsign = headers.indexOf("trip_headsign");
+      const idxShapeId = headers.indexOf("shape_id");
 
-        let routesMap = {};
-        let tripsHeadsignMap = {};
-        let routeToShapesMap = {};
-        let shapesPointsMap = {};
-        let allVehicles = [];
+      const headsigns = {};
+      const routeShapes = {};
 
-        const markersLayer = L.layerGroup().addTo(map);
-        const shapeLayer = L.layerGroup().addTo(map);
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i];
+        const tid = idxTripId !== -1 ? (r[idxTripId] || "").trim() : "";
+        const hs = idxHeadsign !== -1 ? (r[idxHeadsign] || "").trim() : "";
+        const rid = idxRouteId !== -1 ? (r[idxRouteId] || "").trim() : "";
+        const sid = idxShapeId !== -1 ? (r[idxShapeId] || "").trim() : "";
 
-        const operatorFilterEl = document.getElementById("operatorFilter");
-        const routeFilterEl = document.getElementById("routeFilter");
-        const modelFilterEl = document.getElementById("modelFilter");
-        const unknownFilterEl = document.getElementById("unknownFilter");
-        const searchFilterEl = document.getElementById("searchFilter");
-        const refreshButtonEl = document.getElementById("refreshButton");
-        const clearShapeButtonEl = document.getElementById("clearShapeButton");
-        const statusEl = document.getElementById("status");
-
-        function parseCSV(text) {
-            const rows = [];
-            let row = [];
-            let cell = "";
-            let inQuotes = false;
-
-            for (let i = 0; i < text.length; i++) {
-                const ch = text[i];
-                const next = text[i + 1];
-
-                if (inQuotes) {
-                    if (ch === '"' && next === '"') {
-                        cell += '"';
-                        i++;
-                    } else if (ch === '"') {
-                        inQuotes = false;
-                    } else {
-                        cell += ch;
-                    }
-                } else {
-                    if (ch === '"') {
-                        inQuotes = true;
-                    } else if (ch === ",") {
-                        row.push(cell);
-                        cell = "";
-                    } else if (ch === "\n" || (ch === "\r" && next === "\n")) {
-                        if (ch === "\r") i++;
-                        row.push(cell);
-                        if (row.some(c => c.trim() !== "")) rows.push(row);
-                        row = [];
-                        cell = "";
-                    } else {
-                        cell += ch;
-                    }
-                }
-            }
-            if (cell.length > 0 || row.length > 0) {
-                row.push(cell);
-                if (row.some(c => c.trim() !== "")) rows.push(row);
-            }
-            return rows;
+        if (tid && hs) headsigns[tid] = hs;
+        if (rid && sid) {
+          if (!routeShapes[rid]) routeShapes[rid] = new Set();
+          routeShapes[rid].add(sid);
         }
+      }
 
-        function parseRoutesText(csvText) {
-            const rows = parseCSV(csvText);
-            if (rows.length < 2) return;
+      tripsHeadsignMap = headsigns;
+      routeToShapesMap = routeShapes;
+    }
 
-            const headers = rows[0].map(h => h.trim());
-            const idxId = headers.indexOf("route_id");
-            const idxAgency = headers.indexOf("agency_id");
-            const idxShort = headers.indexOf("route_short_name");
-            const idxLong = headers.indexOf("route_long_name");
-            const idxColor = headers.indexOf("route_color");
+    function parseShapesText(csvText) {
+      const rows = parseCSV(csvText);
+      if (rows.length < 2) return;
 
-            const mapObj = {};
-            for (let i = 1; i < rows.length; i++) {
-                const r = rows[i];
-                const id = (r[idxId] || "").trim();
-                if (!id) continue;
+      const headers = rows[0].map(h => h.trim());
+      const idxId = headers.indexOf("shape_id");
+      const idxLat = headers.indexOf("shape_pt_lat");
+      const idxLon = headers.indexOf("shape_pt_lon");
+      const idxSeq = headers.indexOf("shape_pt_sequence");
 
-                const agencyId = idxAgency !== -1 ? (r[idxAgency] || "").trim() : "";
-                const shortName = idxShort !== -1 ? (r[idxShort] || "").trim() : "";
-                const longName = idxLong !== -1 ? (r[idxLong] || "").trim() : "";
-                const rawColor = idxColor !== -1 ? (r[idxColor] || "").trim().replace(/^#/, "") : "";
+      if (idxId === -1 || idxLat === -1 || idxLon === -1) return;
 
-                mapObj[id] = {
-                    id,
-                    agencyId,
-                    shortName: shortName || longName || id,
-                    longName,
-                    color: /^[0-9a-fA-F]{6}$/.test(rawColor) ? `#${rawColor}` : "#2563eb"
-                };
-            }
-            routesMap = mapObj;
+      const temp = {};
+      for (let i = 1; i < rows.length; i++) {
+        const r = rows[i];
+        const sid = (r[idxId] || "").trim();
+        const lat = Number(r[idxLat]);
+        const lon = Number(r[idxLon]);
+        const seq = idxSeq !== -1 ? Number(r[idxSeq]) : i;
+        if (!sid || !Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+
+        if (!temp[sid]) temp[sid] = [];
+        temp[sid].push({ seq, lat, lon });
+      }
+
+      const finalMap = {};
+      for (const [sid, pts] of Object.entries(temp)) {
+        pts.sort((a, b) => a.seq - b.seq);
+        finalMap[sid] = pts.map(p => [p.lat, p.lon]);
+      }
+      shapesPointsMap = finalMap;
+    }
+
+    async function loadStaticGTFS() {
+      const tasks = [
+        { url: ROUTES_URL, onOk: (txt) => parseRoutesText(txt) },
+        { url: TRIPS_URL, onOk: (txt) => parseTripsText(txt) },
+        { url: SHAPES_URL, onOk: (txt) => parseShapesText(txt) }
+      ];
+
+      await Promise.all(tasks.map(async (t) => {
+        try {
+          const res = await fetch(t.url);
+          if (res.ok) t.onOk(await res.text());
+        } catch (err) {
+          console.warn("Eroare la încărcarea " + t.url, err);
         }
+      }));
+    }
 
-        function parseTripsText(csvText) {
-            const rows = parseCSV(csvText);
-            if (rows.length < 2) return;
-
-            const headers = rows[0].map(h => h.trim());
-            const idxRouteId = headers.indexOf("route_id");
-            const idxTripId = headers.indexOf("trip_id");
-            const idxHeadsign = headers.indexOf("trip_headsign");
-            const idxShapeId = headers.indexOf("shape_id");
-
-            const headsigns = {};
-            const routeShapes = {};
-
-            for (let i = 1; i < rows.length; i++) {
-                const r = rows[i];
-                const tid = idxTripId !== -1 ? (r[idxTripId] || "").trim() : "";
-                const hs = idxHeadsign !== -1 ? (r[idxHeadsign] || "").trim() : "";
-                const rid = idxRouteId !== -1 ? (r[idxRouteId] || "").trim() : "";
-                const sid = idxShapeId !== -1 ? (r[idxShapeId] || "").trim() : "";
-
-                if (tid && hs) headsigns[tid] = hs;
-                if (rid && sid) {
-                    if (!routeShapes[rid]) routeShapes[rid] = new Set();
-                    routeShapes[rid].add(sid);
-                }
-            }
-
-            tripsHeadsignMap = headsigns;
-            routeToShapesMap = routeShapes;
+    function findRouteByShortName(shortName) {
+      const target = String(shortName || "").trim().toLowerCase();
+      if (!target) return null;
+      for (const info of Object.values(routesMap)) {
+        if (String(info.shortName || "").trim().toLowerCase() === target) {
+          return info;
         }
+      }
+      return null;
+    }
 
-        function parseShapesText(csvText) {
-            const rows = parseCSV(csvText);
-            if (rows.length < 2) return;
+    function getRouteInfo(routeId) {
+      const rawKey = String(routeId ?? "").trim();
+      if (!rawKey) {
+        return { id: "", agencyId: "", shortName: "-", longName: "", color: "#2563eb" };
+      }
 
-            const headers = rows[0].map(h => h.trim());
-            const idxId = headers.indexOf("shape_id");
-            const idxLat = headers.indexOf("shape_pt_lat");
-            const idxLon = headers.indexOf("shape_pt_lon");
-            const idxSeq = headers.indexOf("shape_pt_sequence");
+      const mappedTarget = API_ROUTE_MAP[rawKey];
+      if (mappedTarget) {
+        if (routesMap[mappedTarget]) return routesMap[mappedTarget];
+        const byShort = findRouteByShortName(mappedTarget);
+        if (byShort) return byShort;
+        return { id: mappedTarget, agencyId: "", shortName: mappedTarget, longName: "", color: "#2563eb" };
+      }
 
-            if (idxId === -1 || idxLat === -1 || idxLon === -1) return;
+      if (routesMap[rawKey]) return routesMap[rawKey];
 
-            const temp = {};
-            for (let i = 1; i < rows.length; i++) {
-                const r = rows[i];
-                const sid = (r[idxId] || "").trim();
-                const lat = Number(r[idxLat]);
-                const lon = Number(r[idxLon]);
-                const seq = idxSeq !== -1 ? Number(r[idxSeq]) : i;
-                if (!sid || !Number.isFinite(lat) || !Number.isFinite(lon)) continue;
+      const byShortDirect = findRouteByShortName(rawKey);
+      if (byShortDirect) return byShortDirect;
 
-                if (!temp[sid]) temp[sid] = [];
-                temp[sid].push({ seq, lat, lon });
-            }
+      return { id: rawKey, agencyId: "", shortName: rawKey, longName: "", color: "#2563eb" };
+    }
 
-            const finalMap = {};
-            for (const [sid, pts] of Object.entries(temp)) {
-                pts.sort((a, b) => a.seq - b.seq);
-                finalMap[sid] = pts.map(p => [p.lat, p.lon]);
-            }
-            shapesPointsMap = finalMap;
+    function getOperatorLabel(routeInfo) {
+      if (routeInfo.agencyId) return routeInfo.agencyId;
+      if (routeInfo.id && routeInfo.id.includes("_")) {
+        return routeInfo.id.split("_")[0];
+      }
+      return "STB";
+    }
+
+    function getVehicleModel(info) {
+      const rawModel = info.model || info.vehicle_model || "";
+      return String(rawModel).trim();
+    }
+
+    function drawRouteShape(routeInfo) {
+      shapeLayer.clearLayers();
+      if (!routeInfo || !routeInfo.id) return;
+
+      const shapeIdsSet = routeToShapesMap[routeInfo.id];
+      if (!shapeIdsSet || shapeIdsSet.size === 0) return;
+
+      for (const sid of shapeIdsSet) {
+        const coords = shapesPointsMap[sid];
+        if (coords && coords.length > 1) {
+          L.polyline(coords, {
+            color: routeInfo.color || "#2563eb",
+            weight: 4,
+            opacity: 0.75
+          }).addTo(shapeLayer);
         }
+      }
+    }
 
-        async function loadStaticGTFS() {
-            const tasks = [
-                {
-                    url: ROUTES_URL,
-                    onOk: (txt) => parseRoutesText(txt)
-                },
-                {
-                    url: TRIPS_URL,
-                    onOk: (txt) => parseTripsText(txt)
-                },
-                {
-                    url: SHAPES_URL,
-                    onOk: (txt) => parseShapesText(txt)
-                }
-            ];
+    function populateFilterDropdowns() {
+      const prevOp = operatorFilterEl.value;
+      const prevRoute = routeFilterEl.value;
+      const prevModel = modelFilterEl.value;
 
-            await Promise.all(tasks.map(async (t) => {
-                try {
-                    const res = await fetch(t.url);
-                    if (res.ok) t.onOk(await res.text());
-                } catch (err) {
-                    console.warn("Eroare la încărcarea " + t.url, err);
-                }
-            }));
+      const operators = new Set();
+      const routes = new Map();
+      const models = new Set();
+
+      allVehicles.forEach((item) => {
+        const v = item && item.vehicle ? item.vehicle : {};
+        const info = v.vehicle || {};
+        const trip = v.trip || {};
+        const routeInfo = getRouteInfo(trip.route_id);
+        const op = getOperatorLabel(routeInfo);
+        const model = getVehicleModel(info);
+
+        operators.add(op);
+        if (routeInfo.shortName && routeInfo.shortName !== "-") {
+          routes.set(routeInfo.shortName, routeInfo.shortName);
         }
+        if (model) models.add(model);
+      });
 
-        function findRouteByShortName(shortName) {
-            const target = String(shortName || "").trim().toLowerCase();
-            if (!target) return null;
-            for (const info of Object.values(routesMap)) {
-                if (String(info.shortName || "").trim().toLowerCase() === target) {
-                    return info;
-                }
-            }
-            return null;
-        }
+      operatorFilterEl.innerHTML = `<option value="all">Toți operatorii</option>`;
+      [...operators].sort().forEach((op) => {
+        const opt = document.createElement("option");
+        opt.value = op;
+        opt.textContent = op;
+        operatorFilterEl.appendChild(opt);
+      });
+      if ([...operators].includes(prevOp)) operatorFilterEl.value = prevOp;
 
-        function getRouteInfo(routeId) {
-            const rawKey = String(routeId ?? "").trim();
-            if (!rawKey) {
-                return { id: "", agencyId: "", shortName: "-", longName: "", color: "#2563eb" };
-            }
+      routeFilterEl.innerHTML = `<option value="all">All routes</option>`;
+      [...routes.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).forEach((rName) => {
+        const opt = document.createElement("option");
+        opt.value = rName;
+        opt.textContent = rName;
+        routeFilterEl.appendChild(opt);
+      });
+      if (routes.has(prevRoute)) routeFilterEl.value = prevRoute;
 
-            const mappedTarget = API_ROUTE_MAP[rawKey];
-            if (mappedTarget) {
-                if (routesMap[mappedTarget]) return routesMap[mappedTarget];
-                const byShort = findRouteByShortName(mappedTarget);
-                if (byShort) return byShort;
-                return { id: mappedTarget, agencyId: "", shortName: mappedTarget, longName: "", color: "#2563eb" };
-            }
+      modelFilterEl.innerHTML = `<option value="all">All models</option>`;
+      [...models].sort().forEach((m) => {
+        const opt = document.createElement("option");
+        opt.value = m;
+        opt.textContent = m;
+        modelFilterEl.appendChild(opt);
+      });
+      if ([...models].includes(prevModel)) modelFilterEl.value = prevModel;
+    }
 
-            if (routesMap[rawKey]) return routesMap[rawKey];
+    function createBusIcon(label, bgColor) {
+      return L.divIcon({
+        className: "",
+        html: `
+          <div class="bus-icon-wrap">
+            <span class="bus-icon-line" style="background:${bgColor};">${label}</span>
+            <img src="${BUS_ICON_URL}" alt="Bus" onerror="this.style.display='none'; this.parentElement.nextElementSibling.style.display='flex';">
+          </div>
+          <div class="bus-fallback-badge" style="display:none; background:${bgColor};">${label}</div>
+        `,
+        iconSize: [34, 34],
+        iconAnchor: [17, 17]
+      });
+    }
 
-            const byShortDirect = findRouteByShortName(rawKey);
-            if (byShortDirect) return byShortDirect;
+    function updateMap() {
+      markersLayer.clearLayers();
 
-            return { id: rawKey, agencyId: "", shortName: rawKey, longName: "", color: "#2563eb" };
-        }
+      const opVal = operatorFilterEl.value;
+      const routeVal = routeFilterEl.value;
+      const modelVal = modelFilterEl.value;
+      const unknownVal = unknownFilterEl.value;
 
-        function getOperatorLabel(routeInfo) {
-            if (routeInfo.agencyId) return routeInfo.agencyId;
-            if (routeInfo.id && routeInfo.id.includes("_")) {
-                return routeInfo.id.split("_")[0];
-            }
-            return "STB";
-        }
+      let visibleCount = 0;
 
-        function getVehicleModel(info) {
-            const rawModel = info.model || info.vehicle_model || "";
-            return String(rawModel).trim();
-        }
+      allVehicles.forEach((item) => {
+        const v = item && item.vehicle ? item.vehicle : {};
+        const pos = v.position || {};
+        const info = v.vehicle || {};
+        const trip = v.trip || {};
 
-        function drawRouteShape(routeInfo) {
-            shapeLayer.clearLayers();
-            if (!routeInfo || !routeInfo.id) return;
+        const lat = Number(pos.latitude);
+        const lng = Number(pos.longitude);
+        if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
-            const shapeIdsSet = routeToShapesMap[routeInfo.id];
-            if (!shapeIdsSet || shapeIdsSet.size === 0) return;
+        const plate = String(info.license_plate || "").trim();
+        const model = getVehicleModel(info);
+        const routeId = String(trip.route_id ?? "");
+        const dir = trip.direction_id ?? "-";
+        const routeInfo = getRouteInfo(routeId);
+        const op = getOperatorLabel(routeInfo);
+        const headsign = tripsHeadsignMap[String(trip.trip_id || "")] || "";
 
-            let drawn = 0;
-            for (const sid of shapeIdsSet) {
-                const coords = shapesPointsMap[sid];
-                if (coords && coords.length > 1) {
-                    L.polyline(coords, {
-                        color: routeInfo.color || "#2563eb",
-                        weight: 4,
-                        opacity: 0.75
-                    }).addTo(shapeLayer);
-                    drawn++;
-                }
-            }
-            if (drawn > 0) {
-                statusEl.textContent = `Traseu afișat pentru linia ${routeInfo.shortName} (${drawn} variante) • ${allVehicles.length} vehicule live`;
-            }
-        }
+        const hasPlate = Boolean(plate);
+        const hasModel = Boolean(model);
 
-        function populateFilterDropdowns() {
-            const prevOp = operatorFilterEl.value;
-            const prevRoute = routeFilterEl.value;
-            const prevModel = modelFilterEl.value;
+        if (opVal !== "all" && op !== opVal) return;
+        if (routeVal !== "all" && routeInfo.shortName !== routeVal) return;
+        if (modelVal !== "all" && model !== modelVal) return;
 
-            const operators = new Set();
-            const routes = new Map();
-            const models = new Set();
+        if (unknownVal === "any" && hasPlate && hasModel) return;
+        if (unknownVal === "plate" && hasPlate) return;
+        if (unknownVal === "model" && hasModel) return;
 
-            allVehicles.forEach((item) => {
-                const v = item && item.vehicle ? item.vehicle : {};
-                const info = v.vehicle || {};
-                const trip = v.trip || {};
-                const routeInfo = getRouteInfo(trip.route_id);
-                const op = getOperatorLabel(routeInfo);
-                const model = getVehicleModel(info);
+        visibleCount++;
 
-                operators.add(op);
-                if (routeInfo.shortName && routeInfo.shortName !== "-") {
-                    routes.set(routeInfo.shortName, routeInfo.shortName);
-                }
-                if (model) models.add(model);
-            });
+        const marker = L.marker([lat, lng], {
+          icon: createBusIcon(routeInfo.shortName, routeInfo.color)
+        }).addTo(markersLayer);
 
-            operatorFilterEl.innerHTML = `<option value="all">Toți operatorii</option>`;
-            [...operators].sort().forEach((op) => {
-                const opt = document.createElement("option");
-                opt.value = op;
-                opt.textContent = op;
-                operatorFilterEl.appendChild(opt);
-            });
-            if ([...operators].includes(prevOp)) operatorFilterEl.value = prevOp;
+        marker.bindPopup(`
+          <strong>Linia ${routeInfo.shortName}</strong> (${op}) • ${plate || "Unknown plate"}<br>
+          ${headsign ? `<span>Spre: ${headsign}</span><br>` : (routeInfo.longName ? `<span>${routeInfo.longName}</span><br>` : "")}
+          ${model ? `<small>Model: ${model}</small><br>` : ""}
+          <small>Sens: ${dir} • API Route ID: ${routeId}</small><br>
+          <small>Update: ${pos.timestamp || item.timestamp || "-"}</small>
+        `);
 
-            routeFilterEl.innerHTML = `<option value="all">Toate liniile</option>`;
-            [...routes.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).forEach((rName) => {
-                const opt = document.createElement("option");
-                opt.value = rName;
-                opt.textContent = rName;
-                routeFilterEl.appendChild(opt);
-            });
-            if (routes.has(prevRoute)) routeFilterEl.value = prevRoute;
-
-            modelFilterEl.innerHTML = `<option value="all">Toate modelele</option>`;
-            [...models].sort().forEach((m) => {
-                const opt = document.createElement("option");
-                opt.value = m;
-                opt.textContent = m;
-                modelFilterEl.appendChild(opt);
-            });
-            if ([...models].includes(prevModel)) modelFilterEl.value = prevModel;
-        }
-
-        function createBusIcon(label, bgColor) {
-            const width = Math.max(36, String(label).length * 9 + 14);
-            return L.divIcon({
-                className: "",
-                html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${label}</div>`,
-                iconSize: [width, 24],
-                iconAnchor: [width / 2, 12]
-            });
-        }
-
-        function updateMap() {
-            markersLayer.clearLayers();
-
-            const opVal = operatorFilterEl.value;
-            const routeVal = routeFilterEl.value;
-            const modelVal = modelFilterEl.value;
-            const unknownVal = unknownFilterEl.value;
-            const searchVal = searchFilterEl.value.trim().toLowerCase();
-
-            let visibleCount = 0;
-
-            allVehicles.forEach((item) => {
-                const v = item && item.vehicle ? item.vehicle : {};
-                const pos = v.position || {};
-                const info = v.vehicle || {};
-                const trip = v.trip || {};
-
-                const lat = Number(pos.latitude);
-                const lng = Number(pos.longitude);
-                if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
-
-                const plate = String(info.license_plate || "").trim();
-                const model = getVehicleModel(info);
-                const routeId = String(trip.route_id ?? "");
-                const dir = trip.direction_id ?? "-";
-                const routeInfo = getRouteInfo(routeId);
-                const op = getOperatorLabel(routeInfo);
-                const headsign = tripsHeadsignMap[String(trip.trip_id || "")] || "";
-
-                const hasPlate = Boolean(plate);
-                const hasModel = Boolean(model);
-
-                if (opVal !== "all" && op !== opVal) return;
-                if (routeVal !== "all" && routeInfo.shortName !== routeVal) return;
-                if (modelVal !== "all" && model !== modelVal) return;
-
-                if (unknownVal === "any" && hasPlate && hasModel) return;
-                if (unknownVal === "plate" && hasPlate) return;
-                if (unknownVal === "model" && hasModel) return;
-
-                if (searchVal) {
-                    const hay = `${plate} ${routeInfo.shortName} ${routeInfo.longName} ${headsign} ${op} ${routeId}`.toLowerCase();
-                    if (!hay.includes(searchVal)) return;
-                }
-
-                visibleCount++;
-
-                const marker = L.marker([lat, lng], {
-                    icon: createBusIcon(routeInfo.shortName, routeInfo.color)
-                }).addTo(markersLayer);
-
-                marker.bindPopup(`
-                    <strong>Linia ${routeInfo.shortName}</strong> (${op}) • ${plate || "Fără plăcuță"}<br>
-                    ${headsign ? `<span>Spre: ${headsign}</span><br>` : (routeInfo.longName ? `<span>${routeInfo.longName}</span><br>` : "")}
-                    ${model ? `<small>Model: ${model}</small><br>` : ""}
-                    <small>Sens: ${dir} • API Route ID: ${routeId}</small><br>
-                    <small>Update: ${pos.timestamp || item.timestamp || "-"}</small>
-                `);
-
-                marker.on("click", () => {
-                    drawRouteShape(routeInfo);
-                });
-            });
-
-            statusEl.textContent = `Afișate: ${visibleCount} / ${allVehicles.length} vehicule • ${Object.keys(routesMap).length} rute GTFS`;
-        }
-
-        async function loadVehicles() {
-            statusEl.textContent = "Se actualizează datele live...";
-            const controller = new AbortController();
-            const timer = setTimeout(() => controller.abort(), 8000);
-
-            try {
-                const res = await fetch(API_URL, { signal: controller.signal });
-                clearTimeout(timer);
-                if (!res.ok) throw new Error("HTTP " + res.status);
-                const data = await res.json();
-                allVehicles = Array.isArray(data) ? data : [];
-                populateFilterDropdowns();
-                updateMap();
-            } catch (err) {
-                clearTimeout(timer);
-                console.warn("Eroare fetch API:", err);
-                statusEl.textContent = "API indisponibil din browser (CORS / rețea)";
-            }
-        }
-
-        [operatorFilterEl, routeFilterEl, modelFilterEl, unknownFilterEl].forEach((el) => {
-            el.addEventListener("change", updateMap);
+        marker.on("click", () => {
+          drawRouteShape(routeInfo);
         });
-        searchFilterEl.addEventListener("input", updateMap);
+      });
 
-        refreshButtonEl.addEventListener("click", loadVehicles);
-        clearShapeButtonEl.addEventListener("click", () => {
-            shapeLayer.clearLayers();
-            updateMap();
-        });
+      statusEl.textContent = `Afișate: ${visibleCount} / ${allVehicles.length} vehicule • ${Object.keys(routesMap).length} rute GTFS`;
+    }
 
-        (async () => {
-            await loadStaticGTFS();
-            await loadVehicles();
-            setInterval(loadVehicles, 15000);
-        })();
-    </script>
+    async function loadVehicles() {
+      statusEl.textContent = "Loading...";
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 8000);
+
+      try {
+        const res = await fetch(API_URL, { signal: controller.signal });
+        clearTimeout(timer);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        allVehicles = Array.isArray(data) ? data : [];
+        populateFilterDropdowns();
+        updateMap();
+      } catch (err) {
+        clearTimeout(timer);
+        console.warn("Eroare fetch API:", err);
+        statusEl.textContent = "API indisponibil din browser (CORS / rețea)";
+      }
+    }
+
+    [operatorFilterEl, routeFilterEl, modelFilterEl, unknownFilterEl].forEach((el) => {
+      el.addEventListener("change", updateMap);
+    });
+
+    refreshButtonEl.addEventListener("click", loadVehicles);
+
+    (async () => {
+      await loadStaticGTFS();
+      await loadVehicles();
+      setInterval(loadVehicles, 15000);
+    })();
+  </script>
+
 </body>
+
 </html>
