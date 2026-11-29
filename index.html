@@ -9,7 +9,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <style>
-* {
+- {
 box-sizing: border-box;
 }
 
@@ -313,7 +313,7 @@ Ascunde
 
 <div class="hud-controls">
 <input type="text" id="filterInput" placeholder="Linie, nr. parc, model, autobază sau plăcuță..." />
-<button id="resetBtn" type="button">Centru</button>
+<button id="resetBtn" type="button">Cauta</button>
 </div>
 
 <select id="facilitySelect" class="hud-select" aria-label="Filtrează după depou sau autobază">
@@ -328,7 +328,6 @@ const API_URL = "https://mo-bi.ro/python_api/";
 const ROUTES_URL = "./routes.txt";
 const TRIPS_URL = "./trips.txt";
 const FLEET_URL = "./fleet.json";
-const STOPS_URL = "./stops.txt";
 
 const ALL_FACILITIES_VALUE = "__ALL__";
 const UNKNOWN_FACILITY_VALUE = "__NONE__";
@@ -353,7 +352,7 @@ bus: "Autobuz",
 trolleybus: "Troleibuz"
 };
 
-const map = L.map("map", { preferCanvas: true }).setView([44.4268, 26.1025], 12);
+const map = L.map("map").setView([44.4268, 26.1025], 12);
 
 L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
 attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -365,10 +364,7 @@ let tripsMap = {};
 let fleetMap = {};
 let fleetByNormPlate = {};
 let allVehicles = [];
-let allStops = [];
-
 const markersLayer = L.layerGroup().addTo(map);
-const stopsLayer = L.layerGroup().addTo(map);
 
 const hudPanelEl = document.getElementById("hudPanel");
 const togglePanelBtnEl = document.getElementById("togglePanelBtn");
@@ -556,12 +552,7 @@ opt.textContent = fac;
 facilitySelectEl.appendChild(opt);
 }
 
-if (hasUnknownFacility) {
-const noneOpt = document.createElement("option");
-noneOpt.value = UNKNOWN_FACILITY_VALUE;
-noneOpt.textContent = "Fără depou / autobază";
-facilitySelectEl.appendChild(noneOpt);
-}
+
 
 const validValues = new Set(
 Array.from(facilitySelectEl.options).map((o) => o.value)
@@ -667,35 +658,6 @@ if (tid && hs) mapObj[tid] = hs;
 tripsMap = mapObj;
 }
 
-function parseStopsText(csvText) {
-const rows = parseCSV(csvText);
-if (rows.length < 2) return;
-
-const headers = rows[0].map(h => h.trim());
-const idxId = headers.indexOf("stop_id");
-const idxName = headers.indexOf("stop_name");
-const idxLat = headers.indexOf("stop_lat");
-const idxLon = headers.indexOf("stop_lon");
-
-if (idxId === -1 || idxLat === -1 || idxLon === -1) return;
-
-const parsed = [];
-for (let i = 1; i < rows.length; i++) {
-const r = rows[i];
-const lat = Number(r[idxLat]);
-const lon = Number(r[idxLon]);
-if (!Number.isFinite(lat) || !Number.isFinite(lon)) continue;
-
-parsed.push({
-id: (r[idxId] || "").trim(),
-name: idxName !== -1 ? (r[idxName] || "").trim() : "",
-lat,
-lon
-});
-}
-allStops = parsed;
-}
-
 async function loadStaticGTFS() {
 try {
 const rRes = await fetch(ROUTES_URL, { cache: "no-store" });
@@ -710,41 +672,7 @@ if (tRes.ok) parseTripsText(await tRes.text());
 } catch (err) {
 console.warn("Eroare la încărcarea trips.txt:", err);
 }
-
-try {
-const sRes = await fetch(STOPS_URL, { cache: "no-store" });
-if (sRes.ok) parseStopsText(await sRes.text());
-} catch (err) {
-console.warn("Eroare la încărcarea stops.txt:", err);
 }
-}
-
-function renderStops() {
-stopsLayer.clearLayers();
-if (map.getZoom() < 14) return;
-
-const bounds = map.getBounds();
-for (const s of allStops) {
-if (!bounds.contains([s.lat, s.lon])) continue;
-
-const dot = L.circleMarker([s.lat, s.lon], {
-radius: 4,
-color: "#ffffff",
-weight: 1.5,
-fillColor: "#64748b",
-fillOpacity: 0.95,
-interactive: true
-});
-
-if (s.name) {
-dot.bindTooltip(s.name, { direction: "top", offset: [0, -4] });
-}
-
-dot.addTo(stopsLayer);
-}
-}
-
-map.on("moveend zoomend", renderStops);
 
 function findRouteByShortName(shortName) {
 const target = String(shortName || "").trim().toLowerCase();
@@ -1047,7 +975,6 @@ map.setView([44.4268, 26.1025], 12);
 (async () => {
 await Promise.all([loadStaticGTFS(), loadFleetData()]);
 populateFacilitySelect();
-renderStops();
 await loadVehicles();
 setInterval(loadVehicles, 15000);
 })();
