@@ -1,18 +1,3998 @@
-[
-  "./data/imperio.json",
-  "./data/lf.json",
-  "./data/tatra.json",
-  "./data/v3a.json",
-  "./data/v2a.json",
-  "./data/yutong.json",
-  "./data/trollino.json",
-  "./data/irisbus.json",
-  "./data/ikarus.json",
-  "./data/granton_12.json",
-  "./data/citaro_hyb.json",
-  "./data/otokar_18.json",
-  "./data/otokar_12.json",
-  "./data/otokar_10.json",
-  "./data/citaro_e4.json",
-  "./data/citaro_e3.json"
-]
+{
+  "B15045": {
+    "fleet": "3801",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15044": {
+    "fleet": "3802",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15043": {
+    "fleet": "3803",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15042": {
+    "fleet": "3804",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15041": {
+    "fleet": "3805",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15040": {
+    "fleet": "3806",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15039": {
+    "fleet": "3807",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15038": {
+    "fleet": "3808",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15037": {
+    "fleet": "3809",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15036": {
+    "fleet": "3810",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15035": {
+    "fleet": "3811",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15034": {
+    "fleet": "3812",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15033": {
+    "fleet": "3813",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15032": {
+    "fleet": "3814",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15031": {
+    "fleet": "3815",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15056": {
+    "fleet": "3816",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15055": {
+    "fleet": "3817",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15107": {
+    "fleet": "3818",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15108": {
+    "fleet": "3819",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15126": {
+    "fleet": "3820",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15788": {
+    "fleet": "3869",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15801": {
+    "fleet": "3870",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15802": {
+    "fleet": "3871",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15803": {
+    "fleet": "3872",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15866": {
+    "fleet": "3873",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15891": {
+    "fleet": "3874",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15890": {
+    "fleet": "3875",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15912": {
+    "fleet": "3876",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15913": {
+    "fleet": "3877",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15914": {
+    "fleet": "3878",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15945": {
+    "fleet": "3879",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15944": {
+    "fleet": "3880",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15973": {
+    "fleet": "3881",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16060": {
+    "fleet": "3882",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16078": {
+    "fleet": "3883",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16079": {
+    "fleet": "3884",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16478": {
+    "fleet": "3897",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16532": {
+    "fleet": "3898",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B16557": {
+    "fleet": "3899",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B15621": {
+    "fleet": "3857",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15625": {
+    "fleet": "3858",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15639": {
+    "fleet": "3859",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15660": {
+    "fleet": "3860",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15707": {
+    "fleet": "3861",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15713": {
+    "fleet": "3862",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15738": {
+    "fleet": "3863",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15756": {
+    "fleet": "3864",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B15772": {
+    "fleet": "3865",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15773": {
+    "fleet": "3866",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15785": {
+    "fleet": "3867",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15786": {
+    "fleet": "3868",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16102": {
+    "fleet": "3885",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16103": {
+    "fleet": "3886",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16174": {
+    "fleet": "3887",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16477": {
+    "fleet": "3896",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B16568": {
+    "fleet": "3900",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15481": {
+    "fleet": "3845",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15482": {
+    "fleet": "3846",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15525": {
+    "fleet": "3847",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15523": {
+    "fleet": "3848",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15524": {
+    "fleet": "3849",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15541": {
+    "fleet": "3850",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15542": {
+    "fleet": "3851",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15553": {
+    "fleet": "3852",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15554": {
+    "fleet": "3853",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15590": {
+    "fleet": "3854",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15591": {
+    "fleet": "3855",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15615": {
+    "fleet": "3856",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16175": {
+    "fleet": "3888",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16205": {
+    "fleet": "3889",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16259": {
+    "fleet": "3890",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16341": {
+    "fleet": "3894",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B16367": {
+    "fleet": "3895",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B15125": {
+    "fleet": "3821",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15161": {
+    "fleet": "3822",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15160": {
+    "fleet": "3823",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15190": {
+    "fleet": "3824",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15189": {
+    "fleet": "3825",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15206": {
+    "fleet": "3826",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15205": {
+    "fleet": "3827",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15244": {
+    "fleet": "3828",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15245": {
+    "fleet": "3829",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15282": {
+    "fleet": "3830",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15283": {
+    "fleet": "3831",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15298": {
+    "fleet": "3832",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15300": {
+    "fleet": "3833",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15310": {
+    "fleet": "3834",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15325": {
+    "fleet": "3835",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15340": {
+    "fleet": "3836",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15366": {
+    "fleet": "3837",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15367": {
+    "fleet": "3838",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15405": {
+    "fleet": "3839",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15406": {
+    "fleet": "3840",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15407": {
+    "fleet": "3841",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15449": {
+    "fleet": "3842",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15450": {
+    "fleet": "3843",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B15451": {
+    "fleet": "3844",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B16260": {
+    "fleet": "3891",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B16294": {
+    "fleet": "3892",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B16316": {
+    "fleet": "3893",
+    "model": "Astra Imperio Metropolitan",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B09449": {
+    "fleet": "401",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10012": {
+    "fleet": "403",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10014": {
+    "fleet": "405",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10668": {
+    "fleet": "406",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10695": {
+    "fleet": "407",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10700": {
+    "fleet": "408",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10721": {
+    "fleet": "410",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10984": {
+    "fleet": "411",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11218": {
+    "fleet": "412",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11219": {
+    "fleet": "413",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11444": {
+    "fleet": "415",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11685": {
+    "fleet": "416",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B15466": {
+    "fleet": "417",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10011": {
+    "fleet": "402",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10013": {
+    "fleet": "404",
+    "model": "Bucur LF - CH",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B10709": {
+    "fleet": "409",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B11299": {
+    "fleet": "414",
+    "model": "Bucur LF - CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B03511": {
+    "fleet": "3373",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B03375": {
+    "fleet": "3317",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03379": {
+    "fleet": "3322",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03381": {
+    "fleet": "3324",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03498": {
+    "fleet": "3359",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03499": {
+    "fleet": "3361",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03512": {
+    "fleet": "3374",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03337": {
+    "fleet": "3379",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03340": {
+    "fleet": "3382",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03341": {
+    "fleet": "3383",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-3391": {
+    "fleet": "3391",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03350": {
+    "fleet": "3392",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03356": {
+    "fleet": "3400",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03364": {
+    "fleet": "3409",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03366": {
+    "fleet": "3411",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03433": {
+    "fleet": "3412",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03434": {
+    "fleet": "3413",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03443": {
+    "fleet": "3425",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03444": {
+    "fleet": "3426",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-3343": {
+    "fleet": "3343",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-3348": {
+    "fleet": "3348",
+    "model": "Tatra T4R",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B03451": {
+    "fleet": "3003",
+    "model": "V2A-T",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B03453": {
+    "fleet": "3005",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08232": {
+    "fleet": "3007",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08233": {
+    "fleet": "3008",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08234": {
+    "fleet": "3009",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B09323": {
+    "fleet": "3011",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08231": {
+    "fleet": "3006",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B08323": {
+    "fleet": "3010",
+    "model": "Bucur 1",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B03164": {
+    "fleet": "131",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03165": {
+    "fleet": "136",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03166": {
+    "fleet": "172",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02826": {
+    "fleet": "4002",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02253": {
+    "fleet": "4003",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02827": {
+    "fleet": "4004",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02254": {
+    "fleet": "4007",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02830": {
+    "fleet": "4009",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02844": {
+    "fleet": "4028",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02845": {
+    "fleet": "4029",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02846": {
+    "fleet": "4030",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02505": {
+    "fleet": "4033",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02854": {
+    "fleet": "4048",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02440": {
+    "fleet": "282",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Alexandria)"
+  },
+  "B02442": {
+    "fleet": "285",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Alexandria)"
+  },
+  "B02476": {
+    "fleet": "5",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02479": {
+    "fleet": "51",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02493": {
+    "fleet": "217",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03678": {
+    "fleet": "241",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02430": {
+    "fleet": "244",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02434": {
+    "fleet": "252",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02445": {
+    "fleet": "299",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02449": {
+    "fleet": "345",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02661": {
+    "fleet": "205",
+    "model": "V3A-93M-EPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B01821": {
+    "fleet": "280",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B01812": {
+    "fleet": "231",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02506": {
+    "fleet": "4045",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02207": {
+    "fleet": "25",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02748": {
+    "fleet": "44",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02213": {
+    "fleet": "68",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02694": {
+    "fleet": "76",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02499": {
+    "fleet": "158",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02587": {
+    "fleet": "204",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02237": {
+    "fleet": "218",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02242": {
+    "fleet": "273",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02248": {
+    "fleet": "318",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B03148": {
+    "fleet": "224",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02829": {
+    "fleet": "4008",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02832": {
+    "fleet": "4011",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02255": {
+    "fleet": "4014",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02837": {
+    "fleet": "4020",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02838": {
+    "fleet": "4021",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02851": {
+    "fleet": "4036",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02205": {
+    "fleet": "21",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02215": {
+    "fleet": "80",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02239": {
+    "fleet": "226",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02250": {
+    "fleet": "349",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02240": {
+    "fleet": "256",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B03677": {
+    "fleet": "164",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02665": {
+    "fleet": "309",
+    "model": "V3A-93-PPC-PAFS",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02212": {
+    "fleet": "55",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02201": {
+    "fleet": "151",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B03679": {
+    "fleet": "288",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02244": {
+    "fleet": "297",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02249": {
+    "fleet": "339",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02241": {
+    "fleet": "266",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02742": {
+    "fleet": "17",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02746": {
+    "fleet": "30",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02749": {
+    "fleet": "45",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02752": {
+    "fleet": "56",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02755": {
+    "fleet": "63",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02691": {
+    "fleet": "67",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02586": {
+    "fleet": "202",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02589": {
+    "fleet": "210",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02729": {
+    "fleet": "320",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02735": {
+    "fleet": "350",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01694": {
+    "fleet": "113",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Colentina)"
+  },
+  "B02601": {
+    "fleet": "274",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Colentina)"
+  },
+  "B02731": {
+    "fleet": "327",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02747": {
+    "fleet": "39",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02501": {
+    "fleet": "91",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02644": {
+    "fleet": "103",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02645": {
+    "fleet": "104",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01695": {
+    "fleet": "120",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01696": {
+    "fleet": "121",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01697": {
+    "fleet": "123",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01700": {
+    "fleet": "128",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01701": {
+    "fleet": "132",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02657": {
+    "fleet": "148",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02574": {
+    "fleet": "156",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01710": {
+    "fleet": "168",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02580": {
+    "fleet": "182",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01715": {
+    "fleet": "188",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02584": {
+    "fleet": "193",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02588": {
+    "fleet": "209",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02590": {
+    "fleet": "211",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02593": {
+    "fleet": "232",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02726": {
+    "fleet": "279",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02734": {
+    "fleet": "347",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02737": {
+    "fleet": "355",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02738": {
+    "fleet": "360",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02484": {
+    "fleet": "130",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02433": {
+    "fleet": "251",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02741": {
+    "fleet": "16",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02744": {
+    "fleet": "27",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02751": {
+    "fleet": "53",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02692": {
+    "fleet": "69",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02595": {
+    "fleet": "242",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02649": {
+    "fleet": "112",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02828": {
+    "fleet": "4005",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02831": {
+    "fleet": "4010",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02503": {
+    "fleet": "4016",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02507": {
+    "fleet": "4017",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02835": {
+    "fleet": "4018",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02839": {
+    "fleet": "4022",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02841": {
+    "fleet": "4024",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02842": {
+    "fleet": "4026",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02847": {
+    "fleet": "4031",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02848": {
+    "fleet": "4032",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02849": {
+    "fleet": "4034",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02852": {
+    "fleet": "4046",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02423": {
+    "fleet": "208",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02840": {
+    "fleet": "4023",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02843": {
+    "fleet": "4027",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02850": {
+    "fleet": "4035",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02853": {
+    "fleet": "4047",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02855": {
+    "fleet": "4049",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B01704": {
+    "fleet": "150",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02777": {
+    "fleet": "181",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02779": {
+    "fleet": "206",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01811": {
+    "fleet": "227",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02743": {
+    "fleet": "26",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Giurgiului)"
+  },
+  "B02782": {
+    "fleet": "10",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02740": {
+    "fleet": "13",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02690": {
+    "fleet": "64",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01719": {
+    "fleet": "93",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01722": {
+    "fleet": "99",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02502": {
+    "fleet": "102",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02653": {
+    "fleet": "124",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02775": {
+    "fleet": "134",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02656": {
+    "fleet": "140",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02776": {
+    "fleet": "145",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01705": {
+    "fleet": "153",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02579": {
+    "fleet": "175",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02778": {
+    "fleet": "184",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01813": {
+    "fleet": "236",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02664": {
+    "fleet": "271",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02781": {
+    "fleet": "308",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02666": {
+    "fleet": "317",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02427": {
+    "fleet": "238",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02439": {
+    "fleet": "275",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01716": {
+    "fleet": "7",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02780": {
+    "fleet": "220",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02648": {
+    "fleet": "111",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02655": {
+    "fleet": "138",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B01708": {
+    "fleet": "159",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02787": {
+    "fleet": "222",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02247": {
+    "fleet": "311",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02730": {
+    "fleet": "325",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02190": {
+    "fleet": "337",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02192": {
+    "fleet": "340",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02573": {
+    "fleet": "152",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Militari"
+  },
+  "B02796": {
+    "fleet": "169",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01827": {
+    "fleet": "303",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03153": {
+    "fleet": "314",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02481": {
+    "fleet": "106",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Titan)"
+  },
+  "B02788": {
+    "fleet": "276",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Titan)"
+  },
+  "B02695": {
+    "fleet": "83",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01721": {
+    "fleet": "96",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02791": {
+    "fleet": "100",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01703": {
+    "fleet": "141",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02783": {
+    "fleet": "146",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02794": {
+    "fleet": "163",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02795": {
+    "fleet": "166",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02784": {
+    "fleet": "186",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01817": {
+    "fleet": "253",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02600": {
+    "fleet": "263",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02798": {
+    "fleet": "272",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02789": {
+    "fleet": "277",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01824": {
+    "fleet": "292",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02804": {
+    "fleet": "302",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03154": {
+    "fleet": "319",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03158": {
+    "fleet": "346",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02424": {
+    "fleet": "213",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02494": {
+    "fleet": "219",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02670": {
+    "fleet": "28",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03150": {
+    "fleet": "34",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03228": {
+    "fleet": "36",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02671": {
+    "fleet": "37",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02662": {
+    "fleet": "237",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03149": {
+    "fleet": "245",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02534": {
+    "fleet": "4037",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02535": {
+    "fleet": "4038",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02536": {
+    "fleet": "4039",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02537": {
+    "fleet": "4040",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02538": {
+    "fleet": "4041",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02539": {
+    "fleet": "4042",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02541": {
+    "fleet": "4044",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02572": {
+    "fleet": "149",
+    "model": "V3A-2010-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02792": {
+    "fleet": "108",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02785": {
+    "fleet": "200",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02799": {
+    "fleet": "281",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02801": {
+    "fleet": "291",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02598": {
+    "fleet": "257",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02800": {
+    "fleet": "290",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02451": {
+    "fleet": "358",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01829": {
+    "fleet": "312",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02193": {
+    "fleet": "343",
+    "model": "V3A-93-PPC",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02797": {
+    "fleet": "189",
+    "model": "V3A-PPC-CA",
+    "kind": "tram",
+    "facility": "Depoul ? (Victoria)"
+  },
+  "B03162": {
+    "fleet": "12",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B03163": {
+    "fleet": "66",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01720": {
+    "fleet": "95",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02793": {
+    "fleet": "117",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01699": {
+    "fleet": "126",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01712": {
+    "fleet": "174",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01809": {
+    "fleet": "215",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02786": {
+    "fleet": "216",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01814": {
+    "fleet": "239",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02596": {
+    "fleet": "254",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02599": {
+    "fleet": "258",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01818": {
+    "fleet": "259",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01819": {
+    "fleet": "261",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01820": {
+    "fleet": "265",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01822": {
+    "fleet": "286",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01823": {
+    "fleet": "287",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02802": {
+    "fleet": "294",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B03152": {
+    "fleet": "310",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01833": {
+    "fleet": "323",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B03157": {
+    "fleet": "335",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02194": {
+    "fleet": "344",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02195": {
+    "fleet": "353",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02437": {
+    "fleet": "268",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02597": {
+    "fleet": "255",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02540": {
+    "fleet": "4043",
+    "model": "V3A-2S-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02425": {
+    "fleet": "223",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03167": {
+    "fleet": "264",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B03151": {
+    "fleet": "306",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02825": {
+    "fleet": "4001",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02504": {
+    "fleet": "4006",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02256": {
+    "fleet": "4025",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02478": {
+    "fleet": "24",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02482": {
+    "fleet": "109",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02660": {
+    "fleet": "199",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02496": {
+    "fleet": "229",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02426": {
+    "fleet": "233",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02429": {
+    "fleet": "243",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02663": {
+    "fleet": "269",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02453": {
+    "fleet": "361",
+    "model": "V3A-93M-EPC-CA",
+    "kind": "tram",
+    "facility": "Depoul Alexandria"
+  },
+  "B02236": {
+    "fleet": "207",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B01825": {
+    "fleet": "296",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02739": {
+    "fleet": "362",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02204": {
+    "fleet": "6",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02208": {
+    "fleet": "47",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02209": {
+    "fleet": "49",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02197": {
+    "fleet": "122",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02198": {
+    "fleet": "129",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02200": {
+    "fleet": "144",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02202": {
+    "fleet": "160",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02235": {
+    "fleet": "201",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02245": {
+    "fleet": "300",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02243": {
+    "fleet": "278",
+    "model": "V3A-93M-2000",
+    "kind": "tram",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B02693": {
+    "fleet": "73",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02803": {
+    "fleet": "298",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03155": {
+    "fleet": "331",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03156": {
+    "fleet": "334",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02733": {
+    "fleet": "342",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B03159": {
+    "fleet": "348",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02652": {
+    "fleet": "119",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02428": {
+    "fleet": "240",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02435": {
+    "fleet": "262",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02438": {
+    "fleet": "270",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02667": {
+    "fleet": "321",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B02452": {
+    "fleet": "359",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": "Depoul Titan"
+  },
+  "B01717": {
+    "fleet": "15",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01698": {
+    "fleet": "125",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01714": {
+    "fleet": "179",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02585": {
+    "fleet": "194",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B02728": {
+    "fleet": "289",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Colentina"
+  },
+  "B01830": {
+    "fleet": "313",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02189": {
+    "fleet": "333",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02196": {
+    "fleet": "357",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02483": {
+    "fleet": "114",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02488": {
+    "fleet": "173",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B02444": {
+    "fleet": "295",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": "Depoul Giurgiului"
+  },
+  "B01711": {
+    "fleet": "170",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01808": {
+    "fleet": "214",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01826": {
+    "fleet": "301",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B01831": {
+    "fleet": "315",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": "Depoul Victoria"
+  },
+  "B02833": {
+    "fleet": "4012",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02836": {
+    "fleet": "4019",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "B02834": {
+    "fleet": "4015",
+    "model": "V3A-93-CH-PPC",
+    "kind": "tram",
+    "facility": "Depoul Dudești"
+  },
+  "RADIAT-116": {
+    "fleet": "116",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-247": {
+    "fleet": "247",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-180": {
+    "fleet": "180",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-246": {
+    "fleet": "246",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-267": {
+    "fleet": "267",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-105": {
+    "fleet": "105",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-161": {
+    "fleet": "161",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-235": {
+    "fleet": "235",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-190": {
+    "fleet": "190",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-234": {
+    "fleet": "234",
+    "model": "V3A-93M-FAUR",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-326": {
+    "fleet": "326",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-29": {
+    "fleet": "29",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-90": {
+    "fleet": "90",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-52": {
+    "fleet": "52",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-92": {
+    "fleet": "92",
+    "model": "V3A-93",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-97": {
+    "fleet": "97",
+    "model": "V3A-93M-EPC",
+    "kind": "tram",
+    "facility": ""
+  },
+  "RADIAT-192": {
+    "fleet": "192",
+    "model": "V3A-H",
+    "kind": "tram",
+    "facility": ""
+  },
+  "B01469": {
+    "fleet": "5301",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01311": {
+    "fleet": "5302",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01378": {
+    "fleet": "5304",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01470": {
+    "fleet": "5305",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01483": {
+    "fleet": "5307",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01485": {
+    "fleet": "5308",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01467": {
+    "fleet": "5309",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01468": {
+    "fleet": "5310",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03826": {
+    "fleet": "5321",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03827": {
+    "fleet": "5322",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03952": {
+    "fleet": "5324",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03953": {
+    "fleet": "5325",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B04395": {
+    "fleet": "5330",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05183": {
+    "fleet": "5341",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05184": {
+    "fleet": "5342",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05185": {
+    "fleet": "5343",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05928": {
+    "fleet": "5347",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05930": {
+    "fleet": "5349",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05931": {
+    "fleet": "5350",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B06927": {
+    "fleet": "5361",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B06928": {
+    "fleet": "5362",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B07024": {
+    "fleet": "5363",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01399": {
+    "fleet": "5367",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01384": {
+    "fleet": "5368",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01315": {
+    "fleet": "5369",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01393": {
+    "fleet": "5370",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01303": {
+    "fleet": "5381",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01472": {
+    "fleet": "5382",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01324": {
+    "fleet": "5383",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01306": {
+    "fleet": "5384",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01396": {
+    "fleet": "5387",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01307": {
+    "fleet": "5388",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01302": {
+    "fleet": "5389",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B04396": {
+    "fleet": "5329",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01484": {
+    "fleet": "5306",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B03955": {
+    "fleet": "5327",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B05927": {
+    "fleet": "5346",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B07023": {
+    "fleet": "5364",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01398": {
+    "fleet": "5303",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01466": {
+    "fleet": "5311",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01490": {
+    "fleet": "5313",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01401": {
+    "fleet": "5314",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01395": {
+    "fleet": "5316",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01394": {
+    "fleet": "5317",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B03683": {
+    "fleet": "5319",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B03828": {
+    "fleet": "5323",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04476": {
+    "fleet": "5332",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04477": {
+    "fleet": "5333",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04882": {
+    "fleet": "5336",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04881": {
+    "fleet": "5339",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05186": {
+    "fleet": "5340",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05926": {
+    "fleet": "5345",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05929": {
+    "fleet": "5348",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06040": {
+    "fleet": "5351",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06041": {
+    "fleet": "5352",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06042": {
+    "fleet": "5353",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01314": {
+    "fleet": "5355",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01318": {
+    "fleet": "5356",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06924": {
+    "fleet": "5357",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06929": {
+    "fleet": "5359",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06926": {
+    "fleet": "5360",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01400": {
+    "fleet": "5365",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01402": {
+    "fleet": "5366",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01319": {
+    "fleet": "5371",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01397": {
+    "fleet": "5373",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01313": {
+    "fleet": "5374",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01322": {
+    "fleet": "5375",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01383": {
+    "fleet": "5376",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01309": {
+    "fleet": "5377",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01299": {
+    "fleet": "5379",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01304": {
+    "fleet": "5385",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01312": {
+    "fleet": "5386",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01034": {
+    "fleet": "5392",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01037": {
+    "fleet": "5393",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01310": {
+    "fleet": "5394",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01031": {
+    "fleet": "5395",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08230": {
+    "fleet": "5396",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08404": {
+    "fleet": "5397",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01308": {
+    "fleet": "5399",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08699": {
+    "fleet": "5400",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01486": {
+    "fleet": "5315",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01323": {
+    "fleet": "5318",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B03684": {
+    "fleet": "5320",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04475": {
+    "fleet": "5331",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04759": {
+    "fleet": "5334",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04760": {
+    "fleet": "5335",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04883": {
+    "fleet": "5337",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B04880": {
+    "fleet": "5338",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B05925": {
+    "fleet": "5344",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06199": {
+    "fleet": "5354",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B06925": {
+    "fleet": "5358",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01321": {
+    "fleet": "5372",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01381": {
+    "fleet": "5378",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01295": {
+    "fleet": "5380",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B01038": {
+    "fleet": "5391",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B08405": {
+    "fleet": "5398",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "RADIAT-5312": {
+    "fleet": "5312",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "RADIAT-5326": {
+    "fleet": "5326",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B04155": {
+    "fleet": "5328",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B01489": {
+    "fleet": "5390",
+    "model": "Troleibuze Astra Irisbus Citelis 12T",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15949": {
+    "fleet": "5433",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16011": {
+    "fleet": "5446",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16013": {
+    "fleet": "5448",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16045": {
+    "fleet": "5457",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16046": {
+    "fleet": "5458",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16047": {
+    "fleet": "5459",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16048": {
+    "fleet": "5460",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16049": {
+    "fleet": "5461",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16050": {
+    "fleet": "5462",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16051": {
+    "fleet": "5463",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16052": {
+    "fleet": "5464",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16053": {
+    "fleet": "5465",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16054": {
+    "fleet": "5466",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16055": {
+    "fleet": "5467",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16056": {
+    "fleet": "5468",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16115": {
+    "fleet": "5470",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16116": {
+    "fleet": "5471",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16117": {
+    "fleet": "5472",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16119": {
+    "fleet": "5473",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16120": {
+    "fleet": "5474",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16123": {
+    "fleet": "5477",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16124": {
+    "fleet": "5478",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16057": {
+    "fleet": "5479",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16213": {
+    "fleet": "5486",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16218": {
+    "fleet": "5491",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16219": {
+    "fleet": "5492",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16221": {
+    "fleet": "5494",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16222": {
+    "fleet": "5495",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16223": {
+    "fleet": "5496",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B16224": {
+    "fleet": "5497",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Berceni"
+  },
+  "B15841": {
+    "fleet": "5401",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15842": {
+    "fleet": "5402",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15843": {
+    "fleet": "5403",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15844": {
+    "fleet": "5404",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15845": {
+    "fleet": "5405",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15846": {
+    "fleet": "5406",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15847": {
+    "fleet": "5407",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15848": {
+    "fleet": "5408",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15849": {
+    "fleet": "5409",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15850": {
+    "fleet": "5410",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15851": {
+    "fleet": "5411",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15852": {
+    "fleet": "5412",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15853": {
+    "fleet": "5413",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15854": {
+    "fleet": "5414",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15855": {
+    "fleet": "5415",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15886": {
+    "fleet": "5416",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15887": {
+    "fleet": "5417",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15917": {
+    "fleet": "5418",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15918": {
+    "fleet": "5419",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15919": {
+    "fleet": "5420",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15920": {
+    "fleet": "5421",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15921": {
+    "fleet": "5422",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15922": {
+    "fleet": "5423",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15923": {
+    "fleet": "5424",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15977": {
+    "fleet": "5425",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15924": {
+    "fleet": "5426",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15925": {
+    "fleet": "5427",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15947": {
+    "fleet": "5428",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15948": {
+    "fleet": "5429",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16006": {
+    "fleet": "5430",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16121": {
+    "fleet": "5475",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16122": {
+    "fleet": "5476",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16125": {
+    "fleet": "5480",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16126": {
+    "fleet": "5481",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16127": {
+    "fleet": "5482",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16128": {
+    "fleet": "5483",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16129": {
+    "fleet": "5484",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16130": {
+    "fleet": "5485",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16214": {
+    "fleet": "5487",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16215": {
+    "fleet": "5488",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16216": {
+    "fleet": "5489",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16225": {
+    "fleet": "5498",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16226": {
+    "fleet": "5499",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B16227": {
+    "fleet": "5500",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Bujoreni"
+  },
+  "B15952": {
+    "fleet": "5431",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15978": {
+    "fleet": "5432",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15979": {
+    "fleet": "5434",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15980": {
+    "fleet": "5435",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15981": {
+    "fleet": "5436",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15982": {
+    "fleet": "5437",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15983": {
+    "fleet": "5438",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15984": {
+    "fleet": "5439",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15985": {
+    "fleet": "5440",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16007": {
+    "fleet": "5441",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B15986": {
+    "fleet": "5442",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16008": {
+    "fleet": "5443",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16009": {
+    "fleet": "5444",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16010": {
+    "fleet": "5445",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16012": {
+    "fleet": "5447",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16014": {
+    "fleet": "5449",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16044": {
+    "fleet": "5450",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16015": {
+    "fleet": "5451",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16016": {
+    "fleet": "5452",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16017": {
+    "fleet": "5453",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16018": {
+    "fleet": "5454",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16019": {
+    "fleet": "5455",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16020": {
+    "fleet": "5456",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16118": {
+    "fleet": "5469",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16217": {
+    "fleet": "5490",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B16220": {
+    "fleet": "5493",
+    "model": "Troleibuze Solaris Trollino 12M",
+    "kind": "trolleybus",
+    "facility": "Depoul Vatra Luminoasă"
+  },
+  "B100999": {
+    "fleet": "5601",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100978": {
+    "fleet": "5602",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100979": {
+    "fleet": "5603",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100980": {
+    "fleet": "5604",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100981": {
+    "fleet": "5605",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100982": {
+    "fleet": "5606",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100983": {
+    "fleet": "5607",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100984": {
+    "fleet": "5608",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100985": {
+    "fleet": "5609",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100986": {
+    "fleet": "5610",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100987": {
+    "fleet": "5611",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100988": {
+    "fleet": "5612",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100989": {
+    "fleet": "5613",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100990": {
+    "fleet": "5614",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100991": {
+    "fleet": "5615",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100992": {
+    "fleet": "5616",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100993": {
+    "fleet": "5617",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100994": {
+    "fleet": "5618",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100995": {
+    "fleet": "5619",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100996": {
+    "fleet": "5620",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100997": {
+    "fleet": "5621",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  },
+  "B100998": {
+    "fleet": "5622",
+    "model": "Troleibuze Yutong U12",
+    "kind": "trolleybus",
+    "facility": "Depoul Bucureștii Noi"
+  }
+}
