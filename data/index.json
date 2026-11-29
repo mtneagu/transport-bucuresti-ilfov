@@ -1,0 +1,18 @@
+[
+  "./data/imperio.json",
+  "./data/lf.json",
+  "./data/tatra.json",
+  "./data/v3a.json",
+  "./data/v2a.json",
+  "./data/yutong.json",
+  "./data/trollino.json",
+  "./data/irisbus.json",
+  "./data/ikarus.json",
+  "./data/granton_12.json",
+  "./data/citaro_hyb.json",
+  "./data/otokar_18.json",
+  "./data/otokar_12.json",
+  "./data/otokar_10.json",
+  "./data/citaro_e4.json",
+  "./data/citaro_e3.json"
+]
