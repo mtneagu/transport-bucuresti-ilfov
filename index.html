@@ -158,8 +158,8 @@
         </div>
 
         <div class="hud-controls">
-            <input type="text" id="filterInput" placeholder="Vehicul" />
-            <button id="resetBtn" type="button">Cauta</button>
+            <input type="text" id="filterInput" placeholder="Linie, traseu sau plăcuță..." />
+            <button id="resetBtn" type="button">Centru</button>
         </div>
 
         <div class="bus-list" id="busList"></div>
@@ -169,6 +169,11 @@
         const API_URL = "https://mo-bi.ro/python_api/";
         const ROUTES_URL = "./routes.txt";
         const TRIPS_URL = "./trips.txt";
+
+        // Mapare manuală: "route_id_din_api": "route_id_din_routes.txt" (sau route_short_name)
+        const API_ROUTE_MAP = {
+            "76": "PV2_476"
+        };
 
         const map = L.map("map").setView([44.4268, 26.1025], 12);
 
@@ -236,6 +241,7 @@
 
             const headers = rows[0].map(h => h.trim());
             const idxId = headers.indexOf("route_id");
+            const idxAgency = headers.indexOf("agency_id");
             const idxShort = headers.indexOf("route_short_name");
             const idxLong = headers.indexOf("route_long_name");
             const idxType = headers.indexOf("route_type");
@@ -252,9 +258,11 @@
                 const rawColor = (r[idxColor] || "").trim().replace(/^#/, "");
 
                 mapObj[id] = {
+                    id,
+                    agencyId: idxAgency !== -1 ? (r[idxAgency] || "").trim() : "",
                     shortName: shortName || longName || id,
                     longName,
-                    type: (r[idxType] || "").trim(),
+                    type: idxType !== -1 ? (r[idxType] || "").trim() : "",
                     color: /^[0-9a-fA-F]{6}$/.test(rawColor) ? `#${rawColor}` : "#2563eb"
                 };
             }
@@ -296,14 +304,56 @@
             }
         }
 
+        function findRouteByShortName(shortName) {
+            const target = String(shortName || "").trim().toLowerCase();
+            if (!target) return null;
+            for (const info of Object.values(routesMap)) {
+                if (String(info.shortName || "").trim().toLowerCase() === target) {
+                    return info;
+                }
+            }
+            return null;
+        }
+
         function getRouteInfo(routeId) {
-            const key = String(routeId ?? "");
-            if (routesMap[key]) return routesMap[key];
+            const rawKey = String(routeId ?? "").trim();
+            if (!rawKey) {
+                return { shortName: "-", longName: "", type: "", color: "#2563eb", matchedBy: "empty" };
+            }
+
+            const mappedTarget = API_ROUTE_MAP[rawKey];
+            if (mappedTarget) {
+                if (routesMap[mappedTarget]) {
+                    return { ...routesMap[mappedTarget], matchedBy: "api_map_id" };
+                }
+                const byShort = findRouteByShortName(mappedTarget);
+                if (byShort) {
+                    return { ...byShort, matchedBy: "api_map_short" };
+                }
+                return {
+                    shortName: mappedTarget,
+                    longName: "",
+                    type: "",
+                    color: "#2563eb",
+                    matchedBy: "api_map_raw"
+                };
+            }
+
+            if (routesMap[rawKey]) {
+                return { ...routesMap[rawKey], matchedBy: "gtfs_id" };
+            }
+
+            const byShortDirect = findRouteByShortName(rawKey);
+            if (byShortDirect) {
+                return { ...byShortDirect, matchedBy: "short_name" };
+            }
+
             return {
-                shortName: key || "-",
+                shortName: rawKey,
                 longName: "",
                 type: "",
-                color: "#2563eb"
+                color: "#2563eb",
+                matchedBy: "fallback"
             };
         }
 
@@ -363,7 +413,7 @@
                 marker.bindPopup(`
                     <strong>Linia ${routeInfo.shortName}</strong> • ${plate}<br>
                     ${headsign ? `<span>Spre: ${headsign}</span><br>` : (routeInfo.longName ? `<span>${routeInfo.longName}</span><br>` : "")}
-                    <small>Sens: ${dir} • Route ID: ${routeId}</small><br>
+                    <small>Sens: ${dir} • API Route ID: ${routeId}</small><br>
                     <small>Update: ${pos.timestamp || item.timestamp || "-"}</small>
                 `);
 
