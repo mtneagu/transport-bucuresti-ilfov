@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>TPBI București–Ilfov Bus Tracker</title>
+  <title>STB București Bus Tracker</title>
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
@@ -150,14 +150,14 @@
 <body>
 
   <header>
-    <h1>TPBI București–Ilfov Bus Tracker</h1>
+    <h1>STB București Bus Tracker</h1>
 
     <div class="controls">
 
       <label>
         Operator:
         <select id="operatorFilter">
-          <option value="all">Toți operatorii</option>
+          <option value="STB">STB</option>
         </select>
       </label>
 
@@ -205,6 +205,8 @@
     const TRIPS_URL = "./trips.txt";
     const SHAPES_URL = "./shapes.txt";
     const BUS_ICON_URL = "./images/markerBus.png";
+
+    const NON_STB_PREFIXES = ["STV", "STCM", "RST", "PV2", "PVL", "NFD", "ECOTRANS", "SERV", "REG"];
 
     const map = L.map("map").setView([44.4268, 26.1025], 12);
 
@@ -378,7 +380,7 @@
 
       await Promise.all(tasks.map(async (t) => {
         try {
-          const res = await fetch(t.url);
+          const res = await fetch(t.url, { cache: "no-store" });
           if (res.ok) t.onOk(await res.text());
         } catch (err) {
           console.warn("Eroare la încărcarea " + t.url, err);
@@ -411,12 +413,22 @@
       return { id: rawKey, agencyId: "", shortName: rawKey, longName: "", color: "#2563eb" };
     }
 
-    function getOperatorLabel(routeInfo) {
-      if (routeInfo.agencyId) return routeInfo.agencyId;
-      if (routeInfo.id && routeInfo.id.includes("_")) {
-        return routeInfo.id.split("_")[0];
+    function isStbVehicle(routeInfo, info) {
+      const agency = String(routeInfo.agencyId || "").trim().toUpperCase();
+      const routeIdUpper = String(routeInfo.id || "").trim().toUpperCase();
+      const plateUpper = String((info && info.license_plate) || "").trim().toUpperCase();
+
+      if (agency && agency !== "STB") return false;
+
+      if (NON_STB_PREFIXES.some(p => routeIdUpper.startsWith(p + "_") || routeIdUpper === p)) {
+        return false;
       }
-      return "STB";
+
+      if (plateUpper.startsWith("IF-") && NON_STB_PREFIXES.some(p => plateUpper.endsWith("-" + p))) {
+        return false;
+      }
+
+      return true;
     }
 
     function getVehicleModel(info) {
@@ -444,11 +456,9 @@
     }
 
     function populateFilterDropdowns() {
-      const prevOp = operatorFilterEl.value;
       const prevRoute = routeFilterEl.value;
       const prevModel = modelFilterEl.value;
 
-      const operators = new Set();
       const routes = new Map();
       const models = new Set();
 
@@ -457,24 +467,14 @@
         const info = v.vehicle || {};
         const trip = v.trip || {};
         const routeInfo = getRouteInfo(trip.route_id);
-        const op = getOperatorLabel(routeInfo);
-        const model = getVehicleModel(info);
+        if (!isStbVehicle(routeInfo, info)) return;
 
-        operators.add(op);
+        const model = getVehicleModel(info);
         if (routeInfo.shortName && routeInfo.shortName !== "-") {
           routes.set(routeInfo.shortName, routeInfo.shortName);
         }
         if (model) models.add(model);
       });
-
-      operatorFilterEl.innerHTML = `<option value="all">Toți operatorii</option>`;
-      [...operators].sort().forEach((op) => {
-        const opt = document.createElement("option");
-        opt.value = op;
-        opt.textContent = op;
-        operatorFilterEl.appendChild(opt);
-      });
-      if ([...operators].includes(prevOp)) operatorFilterEl.value = prevOp;
 
       routeFilterEl.innerHTML = `<option value="all">All routes</option>`;
       [...routes.keys()].sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).forEach((rName) => {
@@ -510,14 +510,14 @@
       });
     }
 
-    function updateMap() {
+    function updateMap(timeLabel = "") {
       markersLayer.clearLayers();
 
-      const opVal = operatorFilterEl.value;
       const routeVal = routeFilterEl.value;
       const modelVal = modelFilterEl.value;
       const unknownVal = unknownFilterEl.value;
 
+      let totalStb = 0;
       let visibleCount = 0;
 
       allVehicles.forEach((item) => {
@@ -530,18 +530,20 @@
         const lng = Number(pos.longitude);
         if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
+        const routeId = String(trip.route_id ?? "");
+        const routeInfo = getRouteInfo(routeId);
+        if (!isStbVehicle(routeInfo, info)) return;
+
+        totalStb++;
+
         const plate = String(info.license_plate || "").trim();
         const model = getVehicleModel(info);
-        const routeId = String(trip.route_id ?? "");
         const dir = trip.direction_id ?? "-";
-        const routeInfo = getRouteInfo(routeId);
-        const op = getOperatorLabel(routeInfo);
         const headsign = tripsHeadsignMap[String(trip.trip_id || "")] || "";
 
         const hasPlate = Boolean(plate);
         const hasModel = Boolean(model);
 
-        if (opVal !== "all" && op !== opVal) return;
         if (routeVal !== "all" && routeInfo.shortName !== routeVal) return;
         if (modelVal !== "all" && model !== modelVal) return;
 
@@ -556,7 +558,7 @@
         }).addTo(markersLayer);
 
         marker.bindPopup(`
-          <strong>Linia ${routeInfo.shortName}</strong> (${op}) • ${plate || "Unknown plate"}<br>
+          <strong>Linia ${routeInfo.shortName}</strong> (STB) • ${plate || "Unknown plate"}<br>
           ${headsign ? `<span>Spre: ${headsign}</span><br>` : (routeInfo.longName ? `<span>${routeInfo.longName}</span><br>` : "")}
           ${model ? `<small>Model: ${model}</small><br>` : ""}
           <small>Sens: ${dir} • API Route ID: ${routeId}</small><br>
@@ -568,7 +570,8 @@
         });
       });
 
-      statusEl.textContent = `Afișate: ${visibleCount} / ${allVehicles.length} vehicule • ${Object.keys(routesMap).length} rute GTFS`;
+      const suffix = timeLabel ? ` • ${timeLabel}` : "";
+      statusEl.textContent = `Afișate: ${visibleCount} / ${totalStb} vehicule STB${suffix}`;
     }
 
     async function loadVehicles() {
@@ -577,13 +580,14 @@
       const timer = setTimeout(() => controller.abort(), 8000);
 
       try {
-        const res = await fetch(API_URL, { signal: controller.signal });
+        const res = await fetch(API_URL, { signal: controller.signal, cache: "no-store" });
         clearTimeout(timer);
         if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         allVehicles = Array.isArray(data) ? data : [];
         populateFilterDropdowns();
-        updateMap();
+        const nowStr = new Date().toLocaleTimeString("ro-RO");
+        updateMap(nowStr);
       } catch (err) {
         clearTimeout(timer);
         console.warn("Eroare fetch API:", err);
@@ -592,7 +596,7 @@
     }
 
     [operatorFilterEl, routeFilterEl, modelFilterEl, unknownFilterEl].forEach((el) => {
-      el.addEventListener("change", updateMap);
+      el.addEventListener("change", () => updateMap());
     });
 
     refreshButtonEl.addEventListener("click", loadVehicles);
