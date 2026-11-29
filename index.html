@@ -206,10 +206,6 @@
     const SHAPES_URL = "./shapes.txt";
     const BUS_ICON_URL = "./images/markerBus.png";
 
-    const API_ROUTE_MAP = {
-      "76": "PV2_476"
-    };
-
     const map = L.map("map").setView([44.4268, 26.1025], 12);
 
     L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
@@ -405,14 +401,6 @@
       const rawKey = String(routeId ?? "").trim();
       if (!rawKey) {
         return { id: "", agencyId: "", shortName: "-", longName: "", color: "#2563eb" };
-      }
-
-      const mappedTarget = API_ROUTE_MAP[rawKey];
-      if (mappedTarget) {
-        if (routesMap[mappedTarget]) return routesMap[mappedTarget];
-        const byShort = findRouteByShortName(mappedTarget);
-        if (byShort) return byShort;
-        return { id: mappedTarget, agencyId: "", shortName: mappedTarget, longName: "", color: "#2563eb" };
       }
 
       if (routesMap[rawKey]) return routesMap[rawKey];
