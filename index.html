@@ -158,8 +158,8 @@
         </div>
 
         <div class="hud-controls">
-            <input type="text" id="filterInput" placeholder="Linie, traseu sau plăcuță..." />
-            <button id="resetBtn" type="button">Centru</button>
+            <input type="text" id="filterInput" placeholder="Vehicul" />
+            <button id="resetBtn" type="button">Cauta</button>
         </div>
 
         <div class="bus-list" id="busList"></div>
@@ -167,8 +167,8 @@
 
     <script>
         const API_URL = "https://mo-bi.ro/python_api/";
-        const ROUTES_URL = "./gtfs/routes.txt";
-        const TRIPS_URL = "./gtfs/trips.txt";
+        const ROUTES_URL = "./routes.txt";
+        const TRIPS_URL = "./trips.txt";
 
         const map = L.map("map").setView([44.4268, 26.1025], 12);
 
