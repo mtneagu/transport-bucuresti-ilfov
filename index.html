@@ -105,7 +105,7 @@ gap: 8px;
 .hud-controls input,
 .hud-controls button,
 .hud-select {
-border-radius: 9px;
+border-radius: 99px;
 border: 1px solid rgba(255, 255, 255, 0.15);
 font-size: 14px;
 padding: 8px 11px;
@@ -346,6 +346,14 @@ const PCH_476_NUMBERS = new Set([
 "24", "25", "31", "32", "34", "35", "36", "37", "38", "39", "40", "41", "42"
 ]);
 
+const PCH_470_LINE_SHORT = "470";
+const PCH_470_LINE_LONG = "Complex Colosseum - Tudor Arghezi";
+const PCH_470_LINE_COLOR = "#662483";
+
+const PCH_470_NUMBERS = new Set([
+"18", "19"
+]);
+
 const KIND_LABELS = {
 tram: "Tramvai",
 bus: "Autobuz",
@@ -433,8 +441,37 @@ matchesIfPch476String(meta.facility)
 return false;
 }
 
+function matchesIfPch470String(str) {
+const raw = String(str || "").trim().toUpperCase();
+if (!raw) return false;
+
+const dashedMatch = raw.match(/\bIF[\s-]*(\d{1,2})[\s-]*PCH\b/);
+if (dashedMatch && PCH_470_NUMBERS.has(dashedMatch[1])) {
+return true;
+}
+
+const norm = normalizePlate(raw);
+const normMatch = norm.match(/IF(\d{1,2})PCH/);
+if (normMatch && PCH_470_NUMBERS.has(normMatch[1])) {
+return true;
+}
+
+return false;
+}
+
+function hasPch470Plate(plate, meta = null, info = null) {
+if (matchesIfPch470String(plate)) return true;
+if (info && (matchesIfPch470String(info.id) || matchesIfPch470String(info.label))) return true;
+if (meta && (
+matchesIfPch470String(meta.fleet) ||
+matchesIfPch470String(meta.model) ||
+matchesIfPch470String(meta.facility)
+)) return true;
+return false;
+}
+
 function isIfPlate(plate, meta = null, info = null) {
-if (hasPplPlate(plate) || hasPch476Plate(plate, meta, info)) return false;
+if (hasPplPlate(plate) || hasPch476Plate(plate, meta, info) || hasPch470Plate(plate, meta, info)) return false;
 return normalizePlate(plate).startsWith("IF");
 }
 
@@ -691,6 +728,18 @@ return null;
 }
 
 function getRouteInfo(routeId, plate = "", meta = null, info = null) {
+if (hasPch470Plate(plate, meta, info)) {
+const existing = findRouteByShortName(PCH_470_LINE_SHORT);
+return {
+id: existing ? existing.id : PCH_470_LINE_SHORT,
+agencyId: existing ? existing.agencyId : "",
+shortName: PCH_470_LINE_SHORT,
+longName: PCH_470_LINE_LONG,
+type: existing ? existing.type : "",
+color: PCH_470_LINE_COLOR
+};
+}
+
 if (hasPch476Plate(plate, meta, info)) {
 const existing = findRouteByShortName(PCH_476_LINE_SHORT);
 return {
@@ -757,7 +806,7 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ isIf, isPpl, isPch476, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
 if (isIf) {
@@ -773,7 +822,10 @@ if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
-if (isPch476) {
+if (isPch470) {
+lines.push(`<span>Traseu: ${PCH_470_LINE_LONG}</span>`);
+if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
+} else if (isPch476) {
 lines.push(`<span>Traseu: ${PCH_476_LINE_LONG}</span>`);
 if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
 } else if (isPpl) {
@@ -818,6 +870,7 @@ if (facilityRaw !== selectedFacility) return false;
 const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
+const isPch470 = hasPch470Plate(info.license_plate, meta, info);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
@@ -826,7 +879,7 @@ const facility = facilityRaw.toLowerCase();
 const routeId = String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
-const fallbackRouteText = isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "");
+const fallbackRouteText = isPch470 ? PCH_470_LINE_LONG : (isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : ""));
 const headsign = (rawHeadsign || fallbackRouteText).toLowerCase();
 
 const matchesRoute = !isIf && (
@@ -866,6 +919,7 @@ const meta = getVehicleMetaByPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
+const isPch470 = hasPch470Plate(info.license_plate, meta, info);
 const routeId = trip.route_id ?? "-";
 const dir = trip.direction_id ?? "-";
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
@@ -883,6 +937,7 @@ marker.bindPopup(buildPopupHtml({
 isIf,
 isPpl,
 isPch476,
+isPch470,
 routeInfo,
 plate,
 meta,
@@ -899,6 +954,8 @@ const titleParts = [plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
 if (headsign) {
 titleParts.push(`→ ${headsign}`);
+} else if (isPch470) {
+titleParts.push(`→ ${PCH_470_LINE_LONG}`);
 } else if (isPch476) {
 titleParts.push(`→ ${PCH_476_LINE_LONG}`);
 } else if (isPpl) {
