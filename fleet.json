@@ -14544,5 +14544,23 @@
     "model": "Karsan e-ATA 12",
     "kind": "bus",
     "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-18-PCH": {
+    "fleet": "9518",
+    "model": "Karsan e-ATAK",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-19-PCH": {
+    "fleet": "9519",
+    "model": "Karsan e-ATAK",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-27-PCH": {
+    "fleet": "9527",
+    "model": "Karsan e-ATAK",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
   }
 }
