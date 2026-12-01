@@ -14562,5 +14562,1655 @@
     "model": "Karsan e-ATAK",
     "kind": "bus",
     "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-42-PVL": {
+    "fleet": "8046",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-89-STV": {
+    "fleet": "8047",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-46-PVL": {
+    "fleet": "8048",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-94-STV": {
+    "fleet": "8049",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-49-STV": {
+    "fleet": "8050",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-96-STV": {
+    "fleet": "8051",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-80-STV": {
+    "fleet": "8052",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-28-STV": {
+    "fleet": "8053",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-16-STV": {
+    "fleet": "8054",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-95-STV": {
+    "fleet": "8055",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-79-STV": {
+    "fleet": "8056",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-47-PVL": {
+    "fleet": "8057",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-48-PVL": {
+    "fleet": "8058",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-58-PVL": {
+    "fleet": "8059",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-57-PVL": {
+    "fleet": "8060",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-59-PVL": {
+    "fleet": "8061",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-54-PVL": {
+    "fleet": "8062",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-56-PVL": {
+    "fleet": "8063",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-53-PVL": {
+    "fleet": "8064",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-52-PVL": {
+    "fleet": "8065",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-49-PVL": {
+    "fleet": "8066",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-16-POV": {
+    "fleet": "8067",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-14-POV": {
+    "fleet": "8068",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-18-POV": {
+    "fleet": "8069",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-15-POV": {
+    "fleet": "8070",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-04-POV": {
+    "fleet": "8071",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-13-POV": {
+    "fleet": "8072",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-17-POV": {
+    "fleet": "8073",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-12-POV": {
+    "fleet": "8074",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-08-POV": {
+    "fleet": "8075",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-06-POV": {
+    "fleet": "8076",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-24-POV": {
+    "fleet": "8077",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-26-POV": {
+    "fleet": "8078",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-25-POV": {
+    "fleet": "8079",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-28-POV": {
+    "fleet": "8080",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-27-POV": {
+    "fleet": "8081",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-20-POV": {
+    "fleet": "8082",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-22-POV": {
+    "fleet": "8083",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-23-POV": {
+    "fleet": "8084",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-21-POV": {
+    "fleet": "8085",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-19-POV": {
+    "fleet": "8086",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-36-POV": {
+    "fleet": "8122",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-40-POV": {
+    "fleet": "8088",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-41-POV": {
+    "fleet": "8089",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-42-POV": {
+    "fleet": "8090",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-43-POV": {
+    "fleet": "8091",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-44-POV": {
+    "fleet": "8092",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-45-POV": {
+    "fleet": "8093",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-46-POV": {
+    "fleet": "8094",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-47-POV": {
+    "fleet": "8095",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-48-POV": {
+    "fleet": "8096",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-49-POV": {
+    "fleet": "8097",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-51-POV": {
+    "fleet": "8098",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-52-POV": {
+    "fleet": "8099",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-53-POV": {
+    "fleet": "8100",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-54-POV": {
+    "fleet": "8101",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-55-POV": {
+    "fleet": "8102",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-56-POV": {
+    "fleet": "8103",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-57-POV": {
+    "fleet": "8104",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-50-POV": {
+    "fleet": "8105",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-39-POV": {
+    "fleet": "8106",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-60-POV": {
+    "fleet": "8107",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-59-POV": {
+    "fleet": "8108",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-58-POV": {
+    "fleet": "8109",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-61-POV": {
+    "fleet": "8110",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-62-POV": {
+    "fleet": "8146",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-63-POV": {
+    "fleet": "8112",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-64-POV": {
+    "fleet": "8113",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-65-POV": {
+    "fleet": "8114",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-66-POV": {
+    "fleet": "8115",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-31-POV": {
+    "fleet": "8116",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-32-POV": {
+    "fleet": "8117",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-29-POV": {
+    "fleet": "8118",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-30-POV": {
+    "fleet": "8119",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-33-POV": {
+    "fleet": "8120",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-35-POV": {
+    "fleet": "8121",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-37-POV": {
+    "fleet": "8123",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-38-POV": {
+    "fleet": "8124",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-68-POV": {
+    "fleet": "8125",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-70-POV": {
+    "fleet": "8126",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-71-POV": {
+    "fleet": "8127",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-72-POV": {
+    "fleet": "8128",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-73-POV": {
+    "fleet": "8129",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-74-POV": {
+    "fleet": "8130",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-75-POV": {
+    "fleet": "8131",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-76-POV": {
+    "fleet": "8132",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-77-POV": {
+    "fleet": "8133",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-78-POV": {
+    "fleet": "8134",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-79-POV": {
+    "fleet": "8135",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-80-POV": {
+    "fleet": "8136",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-81-POV": {
+    "fleet": "8137",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-82-POV": {
+    "fleet": "8138",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-83-POV": {
+    "fleet": "8139",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-84-POV": {
+    "fleet": "8140",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-71-PVL": {
+    "fleet": "8141",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-60-PVL": {
+    "fleet": "8142",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-65-PVL": {
+    "fleet": "8143",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-68-PVL": {
+    "fleet": "8144",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-67-PVL": {
+    "fleet": "8145",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-64-PVL": {
+    "fleet": "8147",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-63-PVL": {
+    "fleet": "8148",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-66-PVL": {
+    "fleet": "8149",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-61-PVL": {
+    "fleet": "8150",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-69-PVL": {
+    "fleet": "8151",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-92-POV": {
+    "fleet": "8152",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-85-POV": {
+    "fleet": "8153",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-91-POV": {
+    "fleet": "8154",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-87-POV": {
+    "fleet": "8155",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-86-POV": {
+    "fleet": "8156",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-90-POV": {
+    "fleet": "8157",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-89-POV": {
+    "fleet": "8158",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-88-POV": {
+    "fleet": "8159",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-93-POV": {
+    "fleet": "8160",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-72-PVL": {
+    "fleet": "8161",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-73-PVL": {
+    "fleet": "8162",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-74-PVL": {
+    "fleet": "8163",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-75-PVL": {
+    "fleet": "8164",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-76-PVL": {
+    "fleet": "8165",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-77-PVL": {
+    "fleet": "8166",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-78-PVL": {
+    "fleet": "8167",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-79-PVL": {
+    "fleet": "8168",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-81-PVL": {
+    "fleet": "8169",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-82-PVL": {
+    "fleet": "8170",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-83-PVL": {
+    "fleet": "8171",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-84-PVL": {
+    "fleet": "8172",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-86-PVL": {
+    "fleet": "8173",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-87-PVL": {
+    "fleet": "8174",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-89-PVL": {
+    "fleet": "8175",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-10-POV": {
+    "fleet": "8176",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-12-NFD": {
+    "fleet": "8177",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-13-NFD": {
+    "fleet": "8178",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-14-NFD": {
+    "fleet": "8179",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-15-NFD": {
+    "fleet": "8180",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-17-NFD": {
+    "fleet": "8181",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-18-NFD": {
+    "fleet": "8182",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-20-NFD": {
+    "fleet": "8183",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-21-NFD": {
+    "fleet": "8184",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-22-NFD": {
+    "fleet": "8185",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-94-POV": {
+    "fleet": "8186",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-95-POV": {
+    "fleet": "8187",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-96-POV": {
+    "fleet": "8188",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-97-POV": {
+    "fleet": "8189",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-98-POV": {
+    "fleet": "8190",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-23-NFD": {
+    "fleet": "8191",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-24-NFD": {
+    "fleet": "8192",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-25-NFD": {
+    "fleet": "8193",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-26-NFD": {
+    "fleet": "8194",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-28-NFD": {
+    "fleet": "8195",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-29-NFD": {
+    "fleet": "8196",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-30-NFD": {
+    "fleet": "8197",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-31-NFD": {
+    "fleet": "8198",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-32-NFD": {
+    "fleet": "8199",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-34-NFD": {
+    "fleet": "8200",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-35-NFD": {
+    "fleet": "8201",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-36-NFD": {
+    "fleet": "8202",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-37-NFD": {
+    "fleet": "8203",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-38-NFD": {
+    "fleet": "8204",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-39-NFD": {
+    "fleet": "8205",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-40-NFD": {
+    "fleet": "8206",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-41-NFD": {
+    "fleet": "8207",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-42-NFD": {
+    "fleet": "8208",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-43-NFD": {
+    "fleet": "8209",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-44-NFD": {
+    "fleet": "8210",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-67-POV": {
+    "fleet": "8211",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-18-STW": {
+    "fleet": "8212",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-19-STW": {
+    "fleet": "8213",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-26-STW": {
+    "fleet": "8214",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-29-STW": {
+    "fleet": "8215",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-27-STW": {
+    "fleet": "8216",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-53-NFD": {
+    "fleet": "8217",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-20-STW": {
+    "fleet": "8218",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-24-STW": {
+    "fleet": "8219",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-21-STW": {
+    "fleet": "8220",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-25-STW": {
+    "fleet": "8221",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-57-NFD": {
+    "fleet": "8222",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-32-STW": {
+    "fleet": "8223",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-33-STW": {
+    "fleet": "8224",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-31-STW": {
+    "fleet": "8225",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-28-STW": {
+    "fleet": "8226",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-13-STW": {
+    "fleet": "8227",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-17-STW": {
+    "fleet": "8228",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-16-STW": {
+    "fleet": "8229",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-04-STW": {
+    "fleet": "8230",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-30-STW": {
+    "fleet": "8231",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-51-NFD": {
+    "fleet": "8232",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-52-NFD": {
+    "fleet": "8233",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-56-NFD": {
+    "fleet": "8234",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-05-NDF": {
+    "fleet": "8235",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-55-NFD": {
+    "fleet": "8236",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-47-NFD": {
+    "fleet": "8237",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-46-NFD": {
+    "fleet": "8238",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-50-NFD": {
+    "fleet": "8239",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-49-NFD": {
+    "fleet": "8240",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-48-NFD": {
+    "fleet": "8241",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-15-STW": {
+    "fleet": "8242",
+    "model": "VDL Berkhof Ambassador (ex. Qbuzz)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-64-NFD": {
+    "fleet": "8243",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-61-NFD": {
+    "fleet": "8244",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-63-NFD": {
+    "fleet": "8245",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-54-NFD": {
+    "fleet": "8246",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-62-NFD": {
+    "fleet": "8247",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-58-NFD": {
+    "fleet": "8248",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-59-NFD": {
+    "fleet": "8249",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-23-STW": {
+    "fleet": "8250",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-11-POV": {
+    "fleet": "8251",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-63-STW": {
+    "fleet": "8252",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-71-STW": {
+    "fleet": "8253",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-34-STW": {
+    "fleet": "8254",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-37-STW": {
+    "fleet": "8255",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-46-STW": {
+    "fleet": "8256",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-61-STW": {
+    "fleet": "8257",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-10-STW": {
+    "fleet": "8258",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-54-STW": {
+    "fleet": "8259",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-39-STW": {
+    "fleet": "8260",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-56-STW": {
+    "fleet": "8261",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-62-STW": {
+    "fleet": "8262",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-55-STW": {
+    "fleet": "8263",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-43-STW": {
+    "fleet": "8264",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-06-STW": {
+    "fleet": "8265",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-68-STW": {
+    "fleet": "8266",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-72-STW": {
+    "fleet": "8267",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-41-STW": {
+    "fleet": "8268",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-50-STW": {
+    "fleet": "8269",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-42-STW": {
+    "fleet": "8270",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-78-NFD": {
+    "fleet": "8271",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-35-STW": {
+    "fleet": "8272",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-36-STW": {
+    "fleet": "8273",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-48-STW": {
+    "fleet": "8274",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-58-STW": {
+    "fleet": "8275",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-49-STW": {
+    "fleet": "8276",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-44-STW": {
+    "fleet": "8277",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-73-STW": {
+    "fleet": "8278",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-45-STW": {
+    "fleet": "8279",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-47-STW": {
+    "fleet": "8280",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-74-STW": {
+    "fleet": "8281",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-65-STW": {
+    "fleet": "8282",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-53-STW": {
+    "fleet": "8283",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-73-NFD": {
+    "fleet": "8284",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-51-STW": {
+    "fleet": "8285",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-64-STW": {
+    "fleet": "8286",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-57-STW": {
+    "fleet": "8287",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-67-STW": {
+    "fleet": "8288",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-52-STW": {
+    "fleet": "8289",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-67-NFD": {
+    "fleet": "8290",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-71-NFD": {
+    "fleet": "8291",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-66-STW": {
+    "fleet": "8292",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Gelderland)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-66-NFD": {
+    "fleet": "8293",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-65-NFD": {
+    "fleet": "8294",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-14-STW": {
+    "fleet": "8295",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-09-STW": {
+    "fleet": "8296",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-98-NFD": {
+    "fleet": "8297",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-99-NFD": {
+    "fleet": "8298",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-86-NFD": {
+    "fleet": "8299",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-38-STW": {
+    "fleet": "8400",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-01-PVL": {
+    "fleet": "8401",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-87-NFD": {
+    "fleet": "8402",
+    "model": "VDL Berkhof Ambassador (ex. Conexxion)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-70-NFD": {
+    "fleet": "8403",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-83-NFD": {
+    "fleet": "8404",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-75-NFD": {
+    "fleet": "8405",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-79-NFD": {
+    "fleet": "8406",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-69-NFD": {
+    "fleet": "8407",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-68-NFD": {
+    "fleet": "8408",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-76-NFD": {
+    "fleet": "8409",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-74-NFD": {
+    "fleet": "8410",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-82-NFD": {
+    "fleet": "8411",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-80-NFD": {
+    "fleet": "8412",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-84-NFD": {
+    "fleet": "8413",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-85-NFD": {
+    "fleet": "8414",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-96-NFD": {
+    "fleet": "8415",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-91-NFD": {
+    "fleet": "8416",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-93-NFD": {
+    "fleet": "8417",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-97-NFD": {
+    "fleet": "8418",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-92-NFD": {
+    "fleet": "8419",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
+  },
+  "IF-94-NFD": {
+    "fleet": "8420",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-95-NFD": {
+    "fleet": "8421",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV1 Voluntari"
+  },
+  "IF-89-NFD": {
+    "fleet": "8422",
+    "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
+    "kind": "bus",
+    "facility": "STV2 Pantelimon"
   }
 }
