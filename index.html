@@ -392,6 +392,43 @@ bus: "Autobuz",
 trolleybus: "Troleibuz"
 };
 
+const RO_DATETIME_FORMATTER = new Intl.DateTimeFormat("ro-RO", {
+timeZone: "Europe/Bucharest",
+year: "numeric",
+month: "2-digit",
+day: "2-digit",
+hour: "2-digit",
+minute: "2-digit",
+second: "2-digit",
+hour12: false
+});
+
+function formatRomaniaTimestamp(ts) {
+if (ts === null || ts === undefined || ts === "" || ts === "-") {
+return "-";
+}
+
+let dateObj = null;
+
+if (typeof ts === "number" && Number.isFinite(ts)) {
+dateObj = new Date(ts < 1e12 ? ts * 1000 : ts);
+} else {
+const str = String(ts).trim();
+if (/^\d+(\.\d+)?$/.test(str)) {
+const num = Number(str);
+dateObj = new Date(num < 1e12 ? num * 1000 : num);
+} else {
+dateObj = new Date(str);
+}
+}
+
+if (!dateObj || Number.isNaN(dateObj.getTime())) {
+return String(ts);
+}
+
+return RO_DATETIME_FORMATTER.format(dateObj);
+}
+
 const map = L.map("map").setView([44.4268, 26.1025], 12);
 
 L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
@@ -874,7 +911,7 @@ lines.push(`<small>Sens: ${dir}</small>`);
 } else {
 lines.push(`<small>Sens: ${dir} • API Route ID: ${routeId}</small>`);
 }
-lines.push(`<small>Update: ${timestamp || "-"}</small>`);
+lines.push(`<small>Update: ${formatRomaniaTimestamp(timestamp)}</small>`);
 
 return lines.join("<br>");
 }
@@ -957,6 +994,7 @@ const dir = trip.direction_id ?? "-";
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
 const timestamp = pos.timestamp || item.timestamp || "-";
+const formattedTimestamp = formatRomaniaTimestamp(timestamp);
 
 const markerLabel = isIf ? "" : routeInfo.shortName;
 const markerColor = isIf ? IF_MARKER_COLOR : routeInfo.color;
@@ -1002,7 +1040,7 @@ subParts.push(routeInfo.longName || `Sens ${dir}`);
 } else {
 subParts.push(`Sens ${dir}`);
 }
-if (pos.timestamp) subParts.push(pos.timestamp);
+if (formattedTimestamp && formattedTimestamp !== "-") subParts.push(formattedTimestamp);
 
 div.innerHTML = `
 <span class="bus-badge" style="background:${markerColor};">${markerLabel}</span>
