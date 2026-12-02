@@ -386,6 +386,10 @@ const PCH_470_NUMBERS = new Set([
 "18", "19"
 ]);
 
+const PMO_436_LINE_SHORT = "436";
+const PMO_436_LINE_LONG = "M Straulesti - Buftea";
+const PMO_436_LINE_COLOR = "#662483";
+
 const KIND_LABELS = {
 tram: "Tramvai",
 bus: "Autobuz",
@@ -539,8 +543,20 @@ matchesIfPch470String(meta.facility)
 return false;
 }
 
+function hasPmoPlate(plate, meta = null, info = null) {
+const norm = normalizePlate(plate);
+if (norm.includes("PMO")) return true;
+if (info && (normalizePlate(info.id).includes("PMO") || normalizePlate(info.label).includes("PMO"))) return true;
+if (meta && (
+normalizePlate(meta.fleet).includes("PMO") ||
+normalizePlate(meta.model).includes("PMO") ||
+normalizePlate(meta.facility).includes("PMO")
+)) return true;
+return false;
+}
+
 function isIfPlate(plate, meta = null, info = null) {
-if (hasPplPlate(plate) || hasPch476Plate(plate, meta, info) || hasPch470Plate(plate, meta, info)) return false;
+if (hasPplPlate(plate) || hasPch476Plate(plate, meta, info) || hasPch470Plate(plate, meta, info) || hasPmoPlate(plate, meta, info)) return false;
 return normalizePlate(plate).startsWith("IF");
 }
 
@@ -797,6 +813,18 @@ return null;
 }
 
 function getRouteInfo(routeId, plate = "", meta = null, info = null) {
+if (hasPmoPlate(plate, meta, info)) {
+const existing = findRouteByShortName(PMO_436_LINE_SHORT);
+return {
+id: existing ? existing.id : PMO_436_LINE_SHORT,
+agencyId: existing ? existing.agencyId : "",
+shortName: PMO_436_LINE_SHORT,
+longName: PMO_436_LINE_LONG,
+type: existing ? existing.type : "",
+color: PMO_436_LINE_COLOR
+};
+}
+
 if (hasPch470Plate(plate, meta, info)) {
 const existing = findRouteByShortName(PCH_470_LINE_SHORT);
 return {
@@ -875,7 +903,7 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, isPmo, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
 if (isIf) {
@@ -891,7 +919,10 @@ if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
-if (isPch470) {
+if (isPmo) {
+lines.push(`<span>Traseu: ${PMO_436_LINE_LONG}</span>`);
+if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
+} else if (isPch470) {
 lines.push(`<span>Traseu: ${PCH_470_LINE_LONG}</span>`);
 if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
 } else if (isPch476) {
@@ -940,6 +971,7 @@ const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
 const isPch470 = hasPch470Plate(info.license_plate, meta, info);
+const isPmo = hasPmoPlate(info.license_plate, meta, info);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
@@ -948,7 +980,7 @@ const facility = facilityRaw.toLowerCase();
 const routeId = String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
-const fallbackRouteText = isPch470 ? PCH_470_LINE_LONG : (isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : ""));
+const fallbackRouteText = isPmo ? PMO_436_LINE_LONG : (isPch470 ? PCH_470_LINE_LONG : (isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "")));
 const headsign = (rawHeadsign || fallbackRouteText).toLowerCase();
 
 const matchesRoute = !isIf && (
@@ -989,6 +1021,7 @@ const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
 const isPch470 = hasPch470Plate(info.license_plate, meta, info);
+const isPmo = hasPmoPlate(info.license_plate, meta, info);
 const routeId = trip.route_id ?? "-";
 const dir = trip.direction_id ?? "-";
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
@@ -1008,6 +1041,7 @@ isIf,
 isPpl,
 isPch476,
 isPch470,
+isPmo,
 routeInfo,
 plate,
 meta,
@@ -1024,6 +1058,8 @@ const titleParts = [plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
 if (headsign) {
 titleParts.push(`→ ${headsign}`);
+} else if (isPmo) {
+titleParts.push(`→ ${PMO_436_LINE_LONG}`);
 } else if (isPch470) {
 titleParts.push(`→ ${PCH_470_LINE_LONG}`);
 } else if (isPch476) {
