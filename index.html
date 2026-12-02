@@ -9,7 +9,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <style>
-* {
+- {
 box-sizing: border-box;
 }
 
@@ -367,7 +367,7 @@ const UNKNOWN_FACILITY_VALUE = "__NONE__";
 const IF_MARKER_COLOR = "#64748b";
 
 const ROUTE_915_FORCE_PLATES = new Set([
-  "B03677", "B02665", "B02212", "B02249" , "B02244", "B03679", "B02201"
+  "B03677", "B02665", "B02212", "B02249", "B02244", "B03679", "B02201"
 ]);
 
 const PPL_LINE_SHORT = "480";
@@ -1086,7 +1086,7 @@ timestamp
 if (listIds.has(item)) {
 const div = document.createElement("div");
 div.className = "bus-item";
-const titleParts = [plate];
+const titleParts = [meta.model || plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
 if (headsign) {
 titleParts.push(`→ ${headsign}`);
@@ -1102,8 +1102,7 @@ titleParts.push(`→ ${PPL_LINE_LONG}`);
 titleParts.push(`→ ${routeInfo.longName}`);
 }
 
-const subParts = [];
-if (meta.model) subParts.push(meta.model);
+const subParts = [plate];
 if (meta.facility) subParts.push(meta.facility);
 if (!isIf) {
 subParts.push(routeInfo.longName || `Sens ${dir}`);
