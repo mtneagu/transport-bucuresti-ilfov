@@ -162,7 +162,6 @@ html, body {
   flex-direction: column;
   gap: 6px;
   padding-right: 2px;
-  will-change: transform;
 }
 
 .bus-item {
@@ -231,7 +230,6 @@ html, body {
   border: 2px solid #fff;
   border-radius: 999px;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
-  transform: translateZ(0);
 }
 
 .leaflet-popup-content {
@@ -438,12 +436,7 @@ return String(ts);
 return RO_DATETIME_FORMATTER.format(dateObj);
 }
 
-// Optimizare Leaflet: preferCanvas activat
-const map = L.map("map", {
-  preferCanvas: true,
-  updateWhenZooming: false,
-  updateWhenIdle: true
-}).setView([44.4268, 26.1025], 12);
+const map = L.map("map").setView([44.4268, 26.1025], 12);
 
 L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
 attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -456,8 +449,7 @@ let fleetMap = {};
 let fleetByNormPlate = {};
 let allVehicles = [];
 
-// Cache Markere & Cache Iconițe pentru performanță
-const activeMarkers = {}; 
+const activeMarkers = {};
 const iconCache = {};
 const markersLayer = L.layerGroup().addTo(map);
 
@@ -865,7 +857,6 @@ if (byShortDirect) return byShortDirect;
 return { shortName: rawKey, longName: "", type: "", color: "#2563eb" };
 }
 
-// Icon cache optimizat
 function createBusIcon(label, bgColor) {
 const text = String(label ?? "");
 const cacheKey = `${text}_${bgColor}`;
@@ -934,14 +925,13 @@ lines.push(`<small>Update: ${formatRomaniaTimestamp(timestamp)}</small>`);
 return lines.join("<br>");
 }
 
-// Event delegation pe lista din sidebar
 busListEl.addEventListener("click", (e) => {
   const itemEl = e.target.closest(".bus-item");
   if (!itemEl) return;
   const lat = parseFloat(itemEl.dataset.lat);
   const lng = parseFloat(itemEl.dataset.lng);
   const vehicleId = itemEl.dataset.id;
-  
+
   if (Number.isFinite(lat) && Number.isFinite(lng)) {
     if (isMobileView()) setPanelCollapsed(true);
     map.setView([lat, lng], 15);
@@ -1009,7 +999,7 @@ matchesRoute
 });
 
 const hasActiveFilter = Boolean(query) || selectedFacility !== ALL_FACILITIES_VALUE;
-const listItems = hasActiveFilter ? filtered : filtered.slice(0, 150); // Limită afișare DOM listă pentru scroll fin
+const listItems = hasActiveFilter ? filtered : filtered.slice(0, 150);
 const listIds = new Set(listItems);
 
 filtered.forEach((item, index) => {
@@ -1023,7 +1013,7 @@ const lng = Number(pos.longitude);
 if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
-const vehicleId = info.id || plate || `v_${index}`;
+const vehicleId = String(info.id || plate || `v_${index}`);
 currentTurnVehicleIds.add(vehicleId);
 
 const meta = getVehicleMetaByPlate(info.license_plate);
@@ -1048,19 +1038,21 @@ isIf, isPpl, isPch476, isPch470, isPmo, isForced915,
 routeInfo, plate, meta, headsign, dir, routeId, timestamp
 });
 
-// Reutilizare Marker (Recycling în loc de recreare)
 if (activeMarkers[vehicleId]) {
   const m = activeMarkers[vehicleId];
   m.setLatLng([lat, lng]);
   m.setIcon(icon);
-  m.getPopup().setContent(popupContent);
+  if (!markersLayer.hasLayer(m)) {
+    markersLayer.addLayer(m);
+  }
+  m.setPopupContent(popupContent);
 } else {
-  const m = L.marker([lat, lng], { icon }).addTo(markersLayer);
+  const m = L.marker([lat, lng], { icon });
   m.bindPopup(popupContent);
+  m.addTo(markersLayer);
   activeMarkers[vehicleId] = m;
 }
 
-// Generare elemente listă folosind DocumentFragment
 if (listIds.has(item)) {
 const div = document.createElement("div");
 div.className = "bus-item";
@@ -1105,7 +1097,6 @@ fragment.appendChild(div);
 }
 });
 
-// Curățare markere disparute
 for (const id in activeMarkers) {
   if (!currentTurnVehicleIds.has(id)) {
     markersLayer.removeLayer(activeMarkers[id]);
@@ -1113,7 +1104,6 @@ for (const id in activeMarkers) {
   }
 }
 
-// Update DOM o singură dată
 busListEl.innerHTML = "";
 busListEl.appendChild(fragment);
 }
@@ -1138,7 +1128,6 @@ statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
 }
 }
 
-// Debounce la introducerea filtrelor
 let filterDebounceTimer = null;
 function debouncedUpdate() {
   clearTimeout(filterDebounceTimer);
