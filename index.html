@@ -238,6 +238,7 @@ html, body {
   margin: 10px 12px;
 }
 
+/* Footer fixat pe mijloc jos */
 .site-disclaimer {
   position: fixed;
   bottom: 6px;
@@ -256,6 +257,83 @@ html, body {
   backdrop-filter: blur(6px);
   border: 1px solid rgba(255, 255, 255, 0.08);
   pointer-events: none;
+}
+
+/* Stiluri ecran mentenanță */
+.maintenance-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: radial-gradient(circle at top, #1b2432 0%, #12161c 70%);
+  color: #f3f5f8;
+}
+
+.maintenance-card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(18, 22, 28, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(12px);
+}
+
+.maintenance-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #93c5fd;
+  background: rgba(37, 99, 235, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.maintenance-card h1 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.maintenance-card p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #b4becb;
+}
+
+.maintenance-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #a8b2c1;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.maintenance-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #3b82f6;
+  animation: pulseDot 1.6s infinite ease-in-out;
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 0.4; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.15); }
 }
 
 @media (max-width: 768px) {
@@ -323,6 +401,21 @@ html, body {
 </style>
 </head>
 <body>
+
+<div id="maintenanceScreen" class="maintenance-screen" style="display: none;">
+  <div class="maintenance-card">
+    <div class="maintenance-badge">Mentenanță</div>
+    <h1>Vom reveni în cel mai scurt timp!</h1>
+    <p>
+      Efectuez câteva modificări tehnice și optimizări. Sistemul va fi din nou disponibil în scurt timp.
+    </p>
+    <div class="maintenance-status">
+      <span class="maintenance-dot"></span>
+      <span>Actualizări în curs...</span>
+    </div>
+  </div>
+</div>
+
 <div id="map"></div>
 
 <aside class="hud-panel" id="hudPanel">
@@ -350,11 +443,34 @@ Ascunde
 <div class="bus-list" id="busList"></div>
 </aside>
 
-<footer class="site-disclaimer">
+<footer class="site-disclaimer" id="siteDisclaimer">
 Datele sunt furnizate exclusiv de TPBI și sunt proprietatea acesteia. Informațiile pot conține erori sau întârzieri și trebuie utilizate strict în scop informativ.
 </footer>
 
 <script>
+const MAINTENANCE_MODE = true; // Schimbă în false când dorești să reactivezi harta
+
+function checkMaintenance() {
+  const maintenanceEl = document.getElementById("maintenanceScreen");
+  const mapEl = document.getElementById("map");
+  const hudEl = document.getElementById("hudPanel");
+  const footerEl = document.getElementById("siteDisclaimer");
+
+  if (MAINTENANCE_MODE) {
+    if (maintenanceEl) maintenanceEl.style.display = "flex";
+    if (mapEl) mapEl.style.display = "none";
+    if (hudEl) hudEl.style.display = "none";
+    if (footerEl) footerEl.style.display = "none";
+    return true;
+  } else {
+    if (maintenanceEl) maintenanceEl.style.display = "none";
+    if (mapEl) mapEl.style.display = "";
+    if (hudEl) hudEl.style.display = "";
+    if (footerEl) footerEl.style.display = "";
+    return false;
+  }
+}
+
 const API_URL = "https://mo-bi.ro/python_api/";
 const ROUTES_URL = "./routes.txt";
 const TRIPS_URL = "./trips.txt";
@@ -448,9 +564,6 @@ let tripsMap = {};
 let fleetMap = {};
 let fleetByNormPlate = {};
 let allVehicles = [];
-
-const activeMarkers = {};
-const iconCache = {};
 const markersLayer = L.layerGroup().addTo(map);
 
 const hudPanelEl = document.getElementById("hudPanel");
@@ -595,7 +708,10 @@ return KIND_LABELS[key] || raw;
 async function loadFleetData() {
 try {
 const res = await fetch(FLEET_URL, { cache: "no-store" });
-if (!res.ok) return;
+if (!res.ok) {
+console.warn("Nu s-a putut încărca fleet.json:", res.status);
+return;
+}
 const rawData = await res.json();
 if (!rawData || typeof rawData !== "object") return;
 
@@ -625,9 +741,14 @@ function getVehicleMetaByPlate(plate) {
 const rawKey = String(plate || "").trim().toUpperCase();
 if (!rawKey) return { fleet: "", model: "", kind: "", facility: "" };
 
-if (fleetMap[rawKey]) return fleetMap[rawKey];
+if (fleetMap[rawKey]) {
+return fleetMap[rawKey];
+}
+
 const normTarget = normalizePlate(rawKey);
-if (normTarget && fleetByNormPlate[normTarget]) return fleetByNormPlate[normTarget];
+if (normTarget && fleetByNormPlate[normTarget]) {
+return fleetByNormPlate[normTarget];
+}
 
 return { fleet: "", model: "", kind: "", facility: "" };
 }
@@ -639,8 +760,11 @@ let hasUnknownFacility = false;
 
 for (const entry of Object.values(fleetMap)) {
 const fac = String(entry && entry.facility ? entry.facility : "").trim();
-if (fac) facilitySet.add(fac);
-else hasUnknownFacility = true;
+if (fac) {
+facilitySet.add(fac);
+} else {
+hasUnknownFacility = true;
+}
 }
 
 for (const item of allVehicles) {
@@ -648,8 +772,11 @@ const v = item && item.vehicle ? item.vehicle : {};
 const info = v.vehicle || {};
 const meta = getVehicleMetaByPlate(info.license_plate);
 const fac = String(meta && meta.facility ? meta.facility : "").trim();
-if (fac) facilitySet.add(fac);
-else hasUnknownFacility = true;
+if (fac) {
+facilitySet.add(fac);
+} else {
+hasUnknownFacility = true;
+}
 }
 
 const sortedFacilities = Array.from(facilitySet).sort((a, b) =>
@@ -657,6 +784,7 @@ a.localeCompare(b, "ro", { sensitivity: "base" })
 );
 
 facilitySelectEl.innerHTML = "";
+
 const allOpt = document.createElement("option");
 allOpt.value = ALL_FACILITIES_VALUE;
 allOpt.textContent = "Toate depourile / autobazele";
@@ -676,8 +804,12 @@ noneOpt.textContent = "Fără depou / autobază";
 facilitySelectEl.appendChild(noneOpt);
 }
 
-const validValues = new Set(Array.from(facilitySelectEl.options).map((o) => o.value));
-facilitySelectEl.value = validValues.has(previousSelection) ? previousSelection : ALL_FACILITIES_VALUE;
+const validValues = new Set(
+Array.from(facilitySelectEl.options).map((o) => o.value)
+);
+facilitySelectEl.value = validValues.has(previousSelection)
+? previousSelection
+: ALL_FACILITIES_VALUE;
 }
 
 function parseCSV(text) {
@@ -691,18 +823,29 @@ const ch = text[i];
 const next = text[i + 1];
 
 if (inQuotes) {
-if (ch === '"' && next === '"') { cell += '"'; i++; }
-else if (ch === '"') { inQuotes = false; }
-else { cell += ch; }
+if (ch === '"' && next === '"') {
+cell += '"';
+i++;
+} else if (ch === '"') {
+inQuotes = false;
 } else {
-if (ch === '"') { inQuotes = true; }
-else if (ch === ",") { row.push(cell); cell = ""; }
-else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+cell += ch;
+}
+} else {
+if (ch === '"') {
+inQuotes = true;
+} else if (ch === ",") {
+row.push(cell);
+cell = "";
+} else if (ch === "\n" || (ch === "\r" && next === "\n")) {
 if (ch === "\r") i++;
 row.push(cell);
 if (row.some(c => c.trim() !== "")) rows.push(row);
-row = []; cell = "";
-} else { cell += ch; }
+row = [];
+cell = "";
+} else {
+cell += ch;
+}
 }
 }
 if (cell.length > 0 || row.length > 0) {
@@ -769,26 +912,34 @@ async function loadStaticGTFS() {
 try {
 const rRes = await fetch(ROUTES_URL, { cache: "no-store" });
 if (rRes.ok) parseRoutesText(await rRes.text());
-} catch (err) { console.warn(err); }
+} catch (err) {
+console.warn("Eroare la încărcarea routes.txt:", err);
+}
 
 try {
 const tRes = await fetch(TRIPS_URL, { cache: "no-store" });
 if (tRes.ok) parseTripsText(await tRes.text());
-} catch (err) { console.warn(err); }
+} catch (err) {
+console.warn("Eroare la încărcarea trips.txt:", err);
+}
 }
 
 function findRouteByShortName(shortName) {
 const target = String(shortName || "").trim().toLowerCase();
 if (!target) return null;
 for (const info of Object.values(routesMap)) {
-if (String(info.shortName || "").trim().toLowerCase() === target) return info;
+if (String(info.shortName || "").trim().toLowerCase() === target) {
+return info;
+}
 }
 return null;
 }
 
 function getRouteInfo(routeId, plate = "", meta = null, info = null) {
 if (isRoute915ForcedPlate(plate)) {
-if (routesMap["915"]) return routesMap["915"];
+if (routesMap["915"]) {
+return routesMap["915"];
+}
 const existing = findRouteByShortName("915");
 return {
 id: existing ? existing.id : "915",
@@ -849,31 +1000,40 @@ color: PPL_LINE_COLOR
 }
 
 const rawKey = String(routeId ?? "").trim();
-if (!rawKey) return { shortName: "-", longName: "", type: "", color: "#2563eb" };
-if (routesMap[rawKey]) return routesMap[rawKey];
-const byShortDirect = findRouteByShortName(rawKey);
-if (byShortDirect) return byShortDirect;
+if (!rawKey) {
+return { shortName: "-", longName: "", type: "", color: "#2563eb" };
+}
 
-return { shortName: rawKey, longName: "", type: "", color: "#2563eb" };
+if (routesMap[rawKey]) {
+return routesMap[rawKey];
+}
+
+const byShortDirect = findRouteByShortName(rawKey);
+if (byShortDirect) {
+return byShortDirect;
+}
+
+return {
+shortName: rawKey,
+longName: "",
+type: "",
+color: "#2563eb"
+};
 }
 
 function createBusIcon(label, bgColor) {
 const text = String(label ?? "");
-const cacheKey = `${text}_${bgColor}`;
-if (iconCache[cacheKey]) return iconCache[cacheKey];
-
-let icon;
 if (!text) {
 const size = 18;
-icon = L.divIcon({
+return L.divIcon({
 className: "",
 html: `<div class="bus-marker" style="width:${size}px; height:${size}px; background:${bgColor};"></div>`,
 iconSize: [size, size],
 iconAnchor: [size / 2, size / 2]
 });
-} else {
+}
 const width = Math.max(36, text.length * 9 + 14);
-icon = L.divIcon({
+return L.divIcon({
 className: "",
 html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${text}</div>`,
 iconSize: [width, 24],
@@ -881,25 +1041,28 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-iconCache[cacheKey] = icon;
-return icon;
-}
-
 function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, isPmo, isForced915, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
-if (isIf) lines.push(`<strong>${plate}</strong>`);
-else lines.push(`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`);
+if (isIf) {
+lines.push(`<strong>${plate}</strong>`);
+} else {
+lines.push(`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`);
+}
 
 const kindLabel = formatVehicleKind(meta.kind);
+
 if (meta.fleet) lines.push(`<span>Nr. parc: <strong>${meta.fleet}</strong></span>`);
 if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
 if (isForced915) {
-if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
-else if (routeInfo.longName) lines.push(`<span>${routeInfo.longName}</span>`);
+if (headsign) {
+lines.push(`<span>Spre: ${headsign}</span>`);
+} else if (routeInfo.longName) {
+lines.push(`<span>${routeInfo.longName}</span>`);
+}
 } else if (isPmo) {
 lines.push(`<span>Traseu: ${PMO_436_LINE_LONG}</span>`);
 if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
@@ -918,35 +1081,21 @@ lines.push(`<span>Spre: ${headsign}</span>`);
 lines.push(`<span>${routeInfo.longName}</span>`);
 }
 
-if (isIf) lines.push(`<small>Sens: ${dir}</small>`);
-else lines.push(`<small>Sens: ${dir} • API Route ID: ${routeId}</small>`);
+if (isIf) {
+lines.push(`<small>Sens: ${dir}</small>`);
+} else {
+lines.push(`<small>Sens: ${dir} • API Route ID: ${routeId}</small>`);
+}
 lines.push(`<small>Update: ${formatRomaniaTimestamp(timestamp)}</small>`);
 
 return lines.join("<br>");
 }
 
-busListEl.addEventListener("click", (e) => {
-  const itemEl = e.target.closest(".bus-item");
-  if (!itemEl) return;
-  const lat = parseFloat(itemEl.dataset.lat);
-  const lng = parseFloat(itemEl.dataset.lng);
-  const vehicleId = itemEl.dataset.id;
-
-  if (Number.isFinite(lat) && Number.isFinite(lng)) {
-    if (isMobileView()) setPanelCollapsed(true);
-    map.setView([lat, lng], 15);
-    if (activeMarkers[vehicleId]) {
-      activeMarkers[vehicleId].openPopup();
-    }
-  }
-});
-
 function updateMapAndList() {
 const query = filterInputEl.value.trim().toLowerCase();
 const selectedFacility = facilitySelectEl.value || ALL_FACILITIES_VALUE;
-
-const currentTurnVehicleIds = new Set();
-const fragment = document.createDocumentFragment();
+busListEl.innerHTML = "";
+markersLayer.clearLayers();
 
 const filtered = allVehicles.filter((item) => {
 const v = item && item.vehicle ? item.vehicle : {};
@@ -964,6 +1113,10 @@ if (facilityRaw !== selectedFacility) return false;
 
 const isForced915 = isRoute915ForcedPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
+const isPpl = hasPplPlate(info.license_plate);
+const isPch476 = hasPch476Plate(info.license_plate, meta, info);
+const isPch470 = hasPch470Plate(info.license_plate, meta, info);
+const isPmo = hasPmoPlate(info.license_plate, meta, info);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
@@ -971,11 +1124,6 @@ const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = facilityRaw.toLowerCase();
 const routeId = isForced915 ? "915" : String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
-const isPmo = hasPmoPlate(info.license_plate, meta, info);
-const isPch470 = hasPch470Plate(info.license_plate, meta, info);
-const isPch476 = hasPch476Plate(info.license_plate, meta, info);
-const isPpl = hasPplPlate(info.license_plate);
-
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
 const fallbackRouteText = isPmo ? PMO_436_LINE_LONG : (isPch470 ? PCH_470_LINE_LONG : (isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "")));
 const headsign = (rawHeadsign || fallbackRouteText).toLowerCase();
@@ -999,10 +1147,10 @@ matchesRoute
 });
 
 const hasActiveFilter = Boolean(query) || selectedFacility !== ALL_FACILITIES_VALUE;
-const listItems = hasActiveFilter ? filtered : filtered.slice(0, 150);
+const listItems = hasActiveFilter ? filtered : filtered.slice(0, 250);
 const listIds = new Set(listItems);
 
-filtered.forEach((item, index) => {
+filtered.forEach((item) => {
 const v = item && item.vehicle ? item.vehicle : {};
 const pos = v.position || {};
 const info = v.vehicle || {};
@@ -1013,9 +1161,6 @@ const lng = Number(pos.longitude);
 if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
-const vehicleId = String(info.id || plate || `v_${index}`);
-currentTurnVehicleIds.add(vehicleId);
-
 const meta = getVehicleMetaByPlate(info.license_plate);
 const isForced915 = isRoute915ForcedPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
@@ -1032,34 +1177,30 @@ const formattedTimestamp = formatRomaniaTimestamp(timestamp);
 
 const markerLabel = isIf ? "" : routeInfo.shortName;
 const markerColor = isIf ? IF_MARKER_COLOR : routeInfo.color;
-const icon = createBusIcon(markerLabel, markerColor);
-const popupContent = buildPopupHtml({
-isIf, isPpl, isPch476, isPch470, isPmo, isForced915,
-routeInfo, plate, meta, headsign, dir, routeId, timestamp
-});
 
-if (activeMarkers[vehicleId]) {
-  const m = activeMarkers[vehicleId];
-  m.setLatLng([lat, lng]);
-  m.setIcon(icon);
-  if (!markersLayer.hasLayer(m)) {
-    markersLayer.addLayer(m);
-  }
-  m.setPopupContent(popupContent);
-} else {
-  const m = L.marker([lat, lng], { icon });
-  m.bindPopup(popupContent);
-  m.addTo(markersLayer);
-  activeMarkers[vehicleId] = m;
-}
+const marker = L.marker([lat, lng], {
+icon: createBusIcon(markerLabel, markerColor)
+}).addTo(markersLayer);
+
+marker.bindPopup(buildPopupHtml({
+isIf,
+isPpl,
+isPch476,
+isPch470,
+isPmo,
+isForced915,
+routeInfo,
+plate,
+meta,
+headsign,
+dir,
+routeId,
+timestamp
+}));
 
 if (listIds.has(item)) {
 const div = document.createElement("div");
 div.className = "bus-item";
-div.dataset.lat = lat;
-div.dataset.lng = lng;
-div.dataset.id = vehicleId;
-
 const titleParts = [meta.model || plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
 if (headsign) {
@@ -1093,19 +1234,17 @@ div.innerHTML = `
 </div>
 `;
 
-fragment.appendChild(div);
+div.addEventListener("click", () => {
+if (isMobileView()) {
+setPanelCollapsed(true);
 }
+map.setView([lat, lng], 15);
+marker.openPopup();
 });
 
-for (const id in activeMarkers) {
-  if (!currentTurnVehicleIds.has(id)) {
-    markersLayer.removeLayer(activeMarkers[id]);
-    delete activeMarkers[id];
-  }
+busListEl.appendChild(div);
 }
-
-busListEl.innerHTML = "";
-busListEl.appendChild(fragment);
+});
 }
 
 async function loadVehicles() {
@@ -1119,7 +1258,10 @@ if (!res.ok) throw new Error("HTTP " + res.status);
 const data = await res.json();
 allVehicles = Array.isArray(data) ? data : [];
 populateFacilitySelect();
-statusTextEl.textContent = `Live: ${allVehicles.length} vehicule`;
+const totalCount = allVehicles.length;
+const mappedCount = Object.keys(routesMap).length;
+const fleetCount = Object.keys(fleetMap).length;
+statusTextEl.textContent = `Live: ${totalCount} vehicule`;
 updateMapAndList();
 } catch (err) {
 clearTimeout(timer);
@@ -1128,25 +1270,27 @@ statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
 }
 }
 
-let filterDebounceTimer = null;
-function debouncedUpdate() {
-  clearTimeout(filterDebounceTimer);
-  filterDebounceTimer = setTimeout(() => {
-    if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
-      setPanelCollapsed(false);
-    }
-    updateMapAndList();
-  }, 150);
+filterInputEl.addEventListener("input", () => {
+if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+setPanelCollapsed(false);
 }
+updateMapAndList();
+});
 
-filterInputEl.addEventListener("input", debouncedUpdate);
-facilitySelectEl.addEventListener("change", debouncedUpdate);
+facilitySelectEl.addEventListener("change", () => {
+if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+setPanelCollapsed(false);
+}
+updateMapAndList();
+});
 
 resetBtnEl.addEventListener("click", () => {
 map.setView([44.4268, 26.1025], 12);
 });
 
 (async () => {
+if (checkMaintenance()) return;
+
 await Promise.all([loadStaticGTFS(), loadFleetData()]);
 populateFacilitySelect();
 await loadVehicles();
