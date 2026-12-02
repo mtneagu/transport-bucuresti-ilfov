@@ -16212,5 +16212,257 @@
     "model": "VDL Berkhof Ambassador (ex. Syntus Overijssel)",
     "kind": "bus",
     "facility": "STV2 Pantelimon"
+  },
+  "IF-20-PCH": {
+    "fleet": "9520",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "9167": {
+    "fleet": "9521",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-22-PCH": {
+    "fleet": "9522",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-23-PCH": {
+    "fleet": "9523",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-26-PCH": {
+    "fleet": "9526",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-29-PCH": {
+    "fleet": "9529",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-30-PCH": {
+    "fleet": "9530",
+    "model": "Karsan e-ATAK 8",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-44-PCH": {
+    "fleet": "9544",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-45-PCH": {
+    "fleet": "9545",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-46-PCH": {
+    "fleet": "9546",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-47-PCH": {
+    "fleet": "9547",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-48-PCH": {
+    "fleet": "9548",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-49-PCH": {
+    "fleet": "9549",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-50-PCH": {
+    "fleet": "9550",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-51-PCH": {
+    "fleet": "9551",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-52-PCH": {
+    "fleet": "9552",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-53-PCH": {
+    "fleet": "9553",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-54-PCH": {
+    "fleet": "9554",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-55-PCH": {
+    "fleet": "9555",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-56-PCH": {
+    "fleet": "9556",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-57-PCH": {
+    "fleet": "9557",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-58-PCH": {
+    "fleet": "9558",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-59-PCH": {
+    "fleet": "9559",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-60-PCH": {
+    "fleet": "9560",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-61-PCH": {
+    "fleet": "9561",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-62-PCH": {
+    "fleet": "9562",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-64-PCH": {
+    "fleet": "9564",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-65-PCH": {
+    "fleet": "9565",
+    "model": "Karsan e-ATA 10",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF03PMO": {
+    "fleet": "9403",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF08PMO": {
+    "fleet": "9408",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF11PMO": {
+    "fleet": "9411",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF12PMO": {
+    "fleet": "9412",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF14PMO": {
+    "fleet": "9414",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF16PMO": {
+    "fleet": "9416",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF17PMO": {
+    "fleet": "9417",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF18PMO": {
+    "fleet": "9418",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF19PMO": {
+    "fleet": "9419",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF22PMO": {
+    "fleet": "9422",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF23PMO": {
+    "fleet": "9423",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF25PMO": {
+    "fleet": "9425",
+    "model": "Otokar e-Kent C12",
+    "kind": "bus",
+    "facility": "AUTOBAZA CHITILA 321"
+  },
+  "IF-24-POB": {
+    "fleet": "8324",
+    "model": "VDL Citea SLE-129.255",
+    "kind": "bus",
+    "facility": "Regio Serv Transport Buftea"
+  },
+  "IF25POB": {
+    "fleet": "8325",
+    "model": "VDL Citea SLF-120.250",
+    "kind": "bus",
+    "facility": "Regio Serv Transport Buftea"
   }
 }
