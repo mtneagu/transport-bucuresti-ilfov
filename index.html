@@ -366,6 +366,10 @@ const UNKNOWN_FACILITY_VALUE = "__NONE__";
 
 const IF_MARKER_COLOR = "#64748b";
 
+const ROUTE_915_FORCE_PLATES = new Set([
+  "B03677", "B02665", "B02212", "B02244", "B03679", "B02201"
+]);
+
 const PPL_LINE_SHORT = "480";
 const PPL_LINE_LONG = "Pasarela M Berceni - M Nicolae Teclu";
 const PPL_LINE_COLOR = "#662483";
@@ -481,6 +485,10 @@ return String(plate || "")
 .replace(/[^A-Z0-9]/g, "");
 }
 
+function isRoute915ForcedPlate(plate) {
+return ROUTE_915_FORCE_PLATES.has(normalizePlate(plate));
+}
+
 function hasPplPlate(plate) {
 return normalizePlate(plate).includes("PPL");
 }
@@ -556,7 +564,7 @@ return false;
 }
 
 function isIfPlate(plate, meta = null, info = null) {
-if (hasPplPlate(plate) || hasPch476Plate(plate, meta, info) || hasPch470Plate(plate, meta, info) || hasPmoPlate(plate, meta, info)) return false;
+if (isRoute915ForcedPlate(plate) || hasPplPlate(plate) || hasPch476Plate(plate, meta, info) || hasPch470Plate(plate, meta, info) || hasPmoPlate(plate, meta, info)) return false;
 return normalizePlate(plate).startsWith("IF");
 }
 
@@ -813,6 +821,21 @@ return null;
 }
 
 function getRouteInfo(routeId, plate = "", meta = null, info = null) {
+if (isRoute915ForcedPlate(plate)) {
+if (routesMap["915"]) {
+return routesMap["915"];
+}
+const existing = findRouteByShortName("915");
+return {
+id: existing ? existing.id : "915",
+agencyId: existing ? existing.agencyId : "",
+shortName: existing ? existing.shortName : "915",
+longName: existing ? existing.longName : "",
+type: existing ? existing.type : "",
+color: existing ? existing.color : "#2563eb"
+};
+}
+
 if (hasPmoPlate(plate, meta, info)) {
 const existing = findRouteByShortName(PMO_436_LINE_SHORT);
 return {
@@ -903,7 +926,7 @@ iconAnchor: [width / 2, 12]
 });
 }
 
-function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, isPmo, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
+function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, isPmo, isForced915, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
 if (isIf) {
@@ -919,7 +942,13 @@ if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
-if (isPmo) {
+if (isForced915) {
+if (headsign) {
+lines.push(`<span>Spre: ${headsign}</span>`);
+} else if (routeInfo.longName) {
+lines.push(`<span>${routeInfo.longName}</span>`);
+}
+} else if (isPmo) {
 lines.push(`<span>Traseu: ${PMO_436_LINE_LONG}</span>`);
 if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
 } else if (isPch470) {
@@ -967,6 +996,7 @@ if (facilityRaw) return false;
 if (facilityRaw !== selectedFacility) return false;
 }
 
+const isForced915 = isRoute915ForcedPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
@@ -977,7 +1007,7 @@ const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
 const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = facilityRaw.toLowerCase();
-const routeId = String(trip.route_id ?? "");
+const routeId = isForced915 ? "915" : String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
 const fallbackRouteText = isPmo ? PMO_436_LINE_LONG : (isPch470 ? PCH_470_LINE_LONG : (isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "")));
@@ -1017,12 +1047,13 @@ if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
 const meta = getVehicleMetaByPlate(info.license_plate);
+const isForced915 = isRoute915ForcedPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
 const isPpl = hasPplPlate(info.license_plate);
 const isPch476 = hasPch476Plate(info.license_plate, meta, info);
 const isPch470 = hasPch470Plate(info.license_plate, meta, info);
 const isPmo = hasPmoPlate(info.license_plate, meta, info);
-const routeId = trip.route_id ?? "-";
+const routeId = isForced915 ? "915" : (trip.route_id ?? "-");
 const dir = trip.direction_id ?? "-";
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
 const headsign = tripsMap[String(trip.trip_id || "")] || "";
@@ -1042,6 +1073,7 @@ isPpl,
 isPch476,
 isPch470,
 isPmo,
+isForced915,
 routeInfo,
 plate,
 meta,
@@ -1066,6 +1098,8 @@ titleParts.push(`→ ${PCH_470_LINE_LONG}`);
 titleParts.push(`→ ${PCH_476_LINE_LONG}`);
 } else if (isPpl) {
 titleParts.push(`→ ${PPL_LINE_LONG}`);
+} else if (isForced915 && routeInfo.longName) {
+titleParts.push(`→ ${routeInfo.longName}`);
 }
 
 const subParts = [];
