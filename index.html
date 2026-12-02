@@ -9,317 +9,318 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <style>
-- {
-box-sizing: border-box;
+* {
+  box-sizing: border-box;
 }
 
 html, body {
-margin: 0;
-padding: 0;
-width: 100%;
-height: 100%;
-height: 100dvh;
-overflow: hidden;
-font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-background: #12161c;
--webkit-tap-highlight-color: transparent;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #12161c;
+  -webkit-tap-highlight-color: transparent;
 }
 
 #map {
-width: 100%;
-height: 100%;
-z-index: 1;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
 }
 
 .hud-panel {
-position: absolute;
-top: 16px;
-right: 16px;
-width: 350px;
-max-height: calc(100dvh - 32px);
-background: rgba(18, 22, 28, 0.94);
-color: #f3f5f8;
-border: 1px solid rgba(255, 255, 255, 0.12);
-border-radius: 14px;
-padding: 14px;
-box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
-backdrop-filter: blur(10px);
-z-index: 1000;
-display: flex;
-flex-direction: column;
-gap: 10px;
-transition: transform 0.25s ease, max-height 0.25s ease;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 350px;
+  max-height: calc(100dvh - 32px);
+  background: rgba(18, 22, 28, 0.94);
+  color: #f3f5f8;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s ease, max-height 0.25s ease;
 }
 
 .sheet-handle {
-display: none;
-width: 40px;
-height: 4px;
-border-radius: 999px;
-background: rgba(255, 255, 255, 0.25);
-margin: 0 auto 2px;
+  display: none;
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+  margin: 0 auto 2px;
 }
 
 .hud-top-row {
-display: flex;
-align-items: flex-start;
-justify-content: space-between;
-gap: 8px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .hud-header h2 {
-margin: 0;
-font-size: 16px;
-line-height: 1.25;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.25;
 }
 
 .hud-header p {
-margin: 3px 0 0;
-font-size: 12px;
-color: #a8b2c1;
-line-height: 1.3;
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: #a8b2c1;
+  line-height: 1.3;
 }
 
 .toggle-btn {
-display: none;
-background: rgba(255, 255, 255, 0.1);
-color: #f3f5f8;
-border: 1px solid rgba(255, 255, 255, 0.16);
-border-radius: 8px;
-padding: 6px 10px;
-font-size: 12px;
-font-weight: 600;
-cursor: pointer;
-white-space: nowrap;
+  display: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #f3f5f8;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
 }
 
 .toggle-btn:hover {
-background: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.18);
 }
 
 .hud-controls {
-display: flex;
-gap: 8px;
+  display: flex;
+  gap: 8px;
 }
 
 .hud-controls input,
 .hud-controls button,
 .hud-select {
-border-radius: 99px;
-border: 1px solid rgba(255, 255, 255, 0.15);
-font-size: 14px;
-padding: 8px 11px;
-min-height: 38px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 14px;
+  padding: 8px 11px;
+  min-height: 38px;
 }
 
 .hud-controls input {
-flex: 1;
-min-width: 0;
-background: rgba(255, 255, 255, 0.08);
-color: #fff;
-outline: none;
+  flex: 1;
+  min-width: 0;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  outline: none;
 }
 
 .hud-controls input:focus {
-border-color: #3b82f6;
-background: rgba(255, 255, 255, 0.12);
+  border-color: #3b82f6;
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .hud-controls button {
-background: #2563eb;
-color: #fff;
-font-weight: 600;
-cursor: pointer;
-white-space: nowrap;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
 }
 
 .hud-controls button:hover {
-background: #1d4ed8;
+  background: #1d4ed8;
 }
 
 .hud-select {
-width: 100%;
-background: rgba(255, 255, 255, 0.08);
-color: #f3f5f8;
-outline: none;
-cursor: pointer;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f3f5f8;
+  outline: none;
+  cursor: pointer;
 }
 
 .hud-select:focus {
-border-color: #3b82f6;
-background: rgba(255, 255, 255, 0.12);
+  border-color: #3b82f6;
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .hud-select option {
-background: #181d24;
-color: #f3f5f8;
+  background: #181d24;
+  color: #f3f5f8;
 }
 
 .bus-list {
-overflow-y: auto;
--webkit-overflow-scrolling: touch;
-display: flex;
-flex-direction: column;
-gap: 6px;
-padding-right: 2px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 2px;
+  will-change: transform;
 }
 
 .bus-item {
-background: rgba(255, 255, 255, 0.06);
-border: 1px solid rgba(255, 255, 255, 0.08);
-border-radius: 10px;
-padding: 9px 10px;
-min-height: 48px;
-cursor: pointer;
-display: flex;
-align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 9px 10px;
+  min-height: 48px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
 }
 
 .bus-item:hover,
 .bus-item:active {
-background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.14);
 }
 
 .bus-badge {
-background: #2563eb;
-color: #fff;
-font-weight: 700;
-font-size: 12px;
-padding: 4px 7px;
-border-radius: 7px;
-min-width: 38px;
-min-height: 24px;
-display: inline-flex;
-align-items: center;
-justify-content: center;
-text-align: center;
-flex-shrink: 0;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 4px 7px;
+  border-radius: 7px;
+  min-width: 38px;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-shrink: 0;
 }
 
 .bus-meta {
-margin-left: 10px;
-min-width: 0;
-flex: 1;
+  margin-left: 10px;
+  min-width: 0;
+  flex: 1;
 }
 
 .bus-fleet {
-font-size: 13px;
-font-weight: 600;
-white-space: nowrap;
-overflow: hidden;
-text-overflow: ellipsis;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .bus-route {
-font-size: 11px;
-color: #b4becb;
-white-space: nowrap;
-overflow: hidden;
-text-overflow: ellipsis;
-margin-top: 2px;
+  font-size: 11px;
+  color: #b4becb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
 }
 
 .bus-marker {
-display: flex;
-align-items: center;
-justify-content: center;
-background: #2563eb;
-color: #fff;
-font-weight: 800;
-font-size: 11px;
-border: 2px solid #fff;
-border-radius: 999px;
-box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 800;
+  font-size: 11px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  transform: translateZ(0);
 }
 
 .leaflet-popup-content {
-font-size: 13px;
-line-height: 1.45;
-margin: 10px 12px;
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 10px 12px;
 }
 
-/* Footer fixat pe mijloc jos */
 .site-disclaimer {
-position: fixed;
-bottom: 6px;
-left: 50%;
-transform: translateX(-50%);
-z-index: 1000;
-width: calc(100% - 32px);
-max-width: 680px;
-text-align: center;
-font-size: 10px;
-line-height: 1.3;
-color: rgba(243, 245, 248, 0.65);
-background: rgba(18, 22, 28, 0.75);
-padding: 4px 12px;
-border-radius: 8px;
-backdrop-filter: blur(6px);
-border: 1px solid rgba(255, 255, 255, 0.08);
-pointer-events: none;
+  position: fixed;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: calc(100% - 32px);
+  max-width: 680px;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.3;
+  color: rgba(243, 245, 248, 0.65);
+  background: rgba(18, 22, 28, 0.75);
+  padding: 4px 12px;
+  border-radius: 8px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  pointer-events: none;
 }
 
 @media (max-width: 768px) {
-.leaflet-control-zoom {
-margin-top: 12px !important;
-margin-left: 12px !important;
-}
+  .leaflet-control-zoom {
+    margin-top: 12px !important;
+    margin-left: 12px !important;
+  }
 
-.hud-panel {
-top: auto;
-left: 10px;
-right: 10px;
-bottom: calc(28px + env(safe-area-inset-bottom));
-width: auto;
-max-height: 58dvh;
-border-radius: 16px;
-padding: 10px 12px 12px;
-gap: 8px;
-}
+  .hud-panel {
+    top: auto;
+    left: 10px;
+    right: 10px;
+    bottom: calc(28px + env(safe-area-inset-bottom));
+    width: auto;
+    max-height: 58dvh;
+    border-radius: 16px;
+    padding: 10px 12px 12px;
+    gap: 8px;
+  }
 
-.sheet-handle {
-display: block;
-}
+  .sheet-handle {
+    display: block;
+  }
 
-.toggle-btn {
-display: inline-flex;
-align-items: center;
-justify-content: center;
-min-height: 32px;
-}
+  .toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+  }
 
-.hud-controls input,
-.hud-select {
-font-size: 16px;
-}
+  .hud-controls input,
+  .hud-select {
+    font-size: 16px;
+  }
 
-.hud-controls input,
-.hud-controls button,
-.hud-select {
-min-height: 42px;
-}
+  .hud-controls input,
+  .hud-controls button,
+  .hud-select {
+    min-height: 42px;
+  }
 
-.bus-item {
-padding: 10px;
-min-height: 52px;
-}
+  .bus-item {
+    padding: 10px;
+    min-height: 52px;
+  }
 
-.hud-panel.collapsed .hud-controls,
-.hud-panel.collapsed .hud-select,
-.hud-panel.collapsed .bus-list {
-display: none;
-}
+  .hud-panel.collapsed .hud-controls,
+  .hud-panel.collapsed .hud-select,
+  .hud-panel.collapsed .bus-list {
+    display: none;
+  }
 
-.hud-panel.collapsed {
-max-height: none;
-}
+  .hud-panel.collapsed {
+    max-height: none;
+  }
 
-.site-disclaimer {
-bottom: calc(4px + env(safe-area-inset-bottom));
-font-size: 9px;
-padding: 3px 8px;
-width: calc(100% - 20px);
-}
+  .site-disclaimer {
+    bottom: calc(4px + env(safe-area-inset-bottom));
+    font-size: 9px;
+    padding: 3px 8px;
+    width: calc(100% - 20px);
+  }
 }
 </style>
 </head>
@@ -437,7 +438,12 @@ return String(ts);
 return RO_DATETIME_FORMATTER.format(dateObj);
 }
 
-const map = L.map("map").setView([44.4268, 26.1025], 12);
+// Optimizare Leaflet: preferCanvas activat
+const map = L.map("map", {
+  preferCanvas: true,
+  updateWhenZooming: false,
+  updateWhenIdle: true
+}).setView([44.4268, 26.1025], 12);
 
 L.tileLayer("https://a.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
 attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
@@ -449,6 +455,10 @@ let tripsMap = {};
 let fleetMap = {};
 let fleetByNormPlate = {};
 let allVehicles = [];
+
+// Cache Markere & Cache Iconițe pentru performanță
+const activeMarkers = {}; 
+const iconCache = {};
 const markersLayer = L.layerGroup().addTo(map);
 
 const hudPanelEl = document.getElementById("hudPanel");
@@ -593,10 +603,7 @@ return KIND_LABELS[key] || raw;
 async function loadFleetData() {
 try {
 const res = await fetch(FLEET_URL, { cache: "no-store" });
-if (!res.ok) {
-console.warn("Nu s-a putut încărca fleet.json:", res.status);
-return;
-}
+if (!res.ok) return;
 const rawData = await res.json();
 if (!rawData || typeof rawData !== "object") return;
 
@@ -626,14 +633,9 @@ function getVehicleMetaByPlate(plate) {
 const rawKey = String(plate || "").trim().toUpperCase();
 if (!rawKey) return { fleet: "", model: "", kind: "", facility: "" };
 
-if (fleetMap[rawKey]) {
-return fleetMap[rawKey];
-}
-
+if (fleetMap[rawKey]) return fleetMap[rawKey];
 const normTarget = normalizePlate(rawKey);
-if (normTarget && fleetByNormPlate[normTarget]) {
-return fleetByNormPlate[normTarget];
-}
+if (normTarget && fleetByNormPlate[normTarget]) return fleetByNormPlate[normTarget];
 
 return { fleet: "", model: "", kind: "", facility: "" };
 }
@@ -645,11 +647,8 @@ let hasUnknownFacility = false;
 
 for (const entry of Object.values(fleetMap)) {
 const fac = String(entry && entry.facility ? entry.facility : "").trim();
-if (fac) {
-facilitySet.add(fac);
-} else {
-hasUnknownFacility = true;
-}
+if (fac) facilitySet.add(fac);
+else hasUnknownFacility = true;
 }
 
 for (const item of allVehicles) {
@@ -657,11 +656,8 @@ const v = item && item.vehicle ? item.vehicle : {};
 const info = v.vehicle || {};
 const meta = getVehicleMetaByPlate(info.license_plate);
 const fac = String(meta && meta.facility ? meta.facility : "").trim();
-if (fac) {
-facilitySet.add(fac);
-} else {
-hasUnknownFacility = true;
-}
+if (fac) facilitySet.add(fac);
+else hasUnknownFacility = true;
 }
 
 const sortedFacilities = Array.from(facilitySet).sort((a, b) =>
@@ -669,7 +665,6 @@ a.localeCompare(b, "ro", { sensitivity: "base" })
 );
 
 facilitySelectEl.innerHTML = "";
-
 const allOpt = document.createElement("option");
 allOpt.value = ALL_FACILITIES_VALUE;
 allOpt.textContent = "Toate depourile / autobazele";
@@ -689,12 +684,8 @@ noneOpt.textContent = "Fără depou / autobază";
 facilitySelectEl.appendChild(noneOpt);
 }
 
-const validValues = new Set(
-Array.from(facilitySelectEl.options).map((o) => o.value)
-);
-facilitySelectEl.value = validValues.has(previousSelection)
-? previousSelection
-: ALL_FACILITIES_VALUE;
+const validValues = new Set(Array.from(facilitySelectEl.options).map((o) => o.value));
+facilitySelectEl.value = validValues.has(previousSelection) ? previousSelection : ALL_FACILITIES_VALUE;
 }
 
 function parseCSV(text) {
@@ -708,29 +699,18 @@ const ch = text[i];
 const next = text[i + 1];
 
 if (inQuotes) {
-if (ch === '"' && next === '"') {
-cell += '"';
-i++;
-} else if (ch === '"') {
-inQuotes = false;
+if (ch === '"' && next === '"') { cell += '"'; i++; }
+else if (ch === '"') { inQuotes = false; }
+else { cell += ch; }
 } else {
-cell += ch;
-}
-} else {
-if (ch === '"') {
-inQuotes = true;
-} else if (ch === ",") {
-row.push(cell);
-cell = "";
-} else if (ch === "\n" || (ch === "\r" && next === "\n")) {
+if (ch === '"') { inQuotes = true; }
+else if (ch === ",") { row.push(cell); cell = ""; }
+else if (ch === "\n" || (ch === "\r" && next === "\n")) {
 if (ch === "\r") i++;
 row.push(cell);
 if (row.some(c => c.trim() !== "")) rows.push(row);
-row = [];
-cell = "";
-} else {
-cell += ch;
-}
+row = []; cell = "";
+} else { cell += ch; }
 }
 }
 if (cell.length > 0 || row.length > 0) {
@@ -797,34 +777,26 @@ async function loadStaticGTFS() {
 try {
 const rRes = await fetch(ROUTES_URL, { cache: "no-store" });
 if (rRes.ok) parseRoutesText(await rRes.text());
-} catch (err) {
-console.warn("Eroare la încărcarea routes.txt:", err);
-}
+} catch (err) { console.warn(err); }
 
 try {
 const tRes = await fetch(TRIPS_URL, { cache: "no-store" });
 if (tRes.ok) parseTripsText(await tRes.text());
-} catch (err) {
-console.warn("Eroare la încărcarea trips.txt:", err);
-}
+} catch (err) { console.warn(err); }
 }
 
 function findRouteByShortName(shortName) {
 const target = String(shortName || "").trim().toLowerCase();
 if (!target) return null;
 for (const info of Object.values(routesMap)) {
-if (String(info.shortName || "").trim().toLowerCase() === target) {
-return info;
-}
+if (String(info.shortName || "").trim().toLowerCase() === target) return info;
 }
 return null;
 }
 
 function getRouteInfo(routeId, plate = "", meta = null, info = null) {
 if (isRoute915ForcedPlate(plate)) {
-if (routesMap["915"]) {
-return routesMap["915"];
-}
+if (routesMap["915"]) return routesMap["915"];
 const existing = findRouteByShortName("915");
 return {
 id: existing ? existing.id : "915",
@@ -885,40 +857,32 @@ color: PPL_LINE_COLOR
 }
 
 const rawKey = String(routeId ?? "").trim();
-if (!rawKey) {
-return { shortName: "-", longName: "", type: "", color: "#2563eb" };
-}
-
-if (routesMap[rawKey]) {
-return routesMap[rawKey];
-}
-
+if (!rawKey) return { shortName: "-", longName: "", type: "", color: "#2563eb" };
+if (routesMap[rawKey]) return routesMap[rawKey];
 const byShortDirect = findRouteByShortName(rawKey);
-if (byShortDirect) {
-return byShortDirect;
+if (byShortDirect) return byShortDirect;
+
+return { shortName: rawKey, longName: "", type: "", color: "#2563eb" };
 }
 
-return {
-shortName: rawKey,
-longName: "",
-type: "",
-color: "#2563eb"
-};
-}
-
+// Icon cache optimizat
 function createBusIcon(label, bgColor) {
 const text = String(label ?? "");
+const cacheKey = `${text}_${bgColor}`;
+if (iconCache[cacheKey]) return iconCache[cacheKey];
+
+let icon;
 if (!text) {
 const size = 18;
-return L.divIcon({
+icon = L.divIcon({
 className: "",
 html: `<div class="bus-marker" style="width:${size}px; height:${size}px; background:${bgColor};"></div>`,
 iconSize: [size, size],
 iconAnchor: [size / 2, size / 2]
 });
-}
+} else {
 const width = Math.max(36, text.length * 9 + 14);
-return L.divIcon({
+icon = L.divIcon({
 className: "",
 html: `<div class="bus-marker" style="width:${width}px; height:24px; background:${bgColor};">${text}</div>`,
 iconSize: [width, 24],
@@ -926,28 +890,25 @@ iconAnchor: [width / 2, 12]
 });
 }
 
+iconCache[cacheKey] = icon;
+return icon;
+}
+
 function buildPopupHtml({ isIf, isPpl, isPch476, isPch470, isPmo, isForced915, routeInfo, plate, meta, headsign, dir, routeId, timestamp }) {
 const lines = [];
 
-if (isIf) {
-lines.push(`<strong>${plate}</strong>`);
-} else {
-lines.push(`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`);
-}
+if (isIf) lines.push(`<strong>${plate}</strong>`);
+else lines.push(`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`);
 
 const kindLabel = formatVehicleKind(meta.kind);
-
 if (meta.fleet) lines.push(`<span>Nr. parc: <strong>${meta.fleet}</strong></span>`);
 if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
 if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
 if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
 
 if (isForced915) {
-if (headsign) {
-lines.push(`<span>Spre: ${headsign}</span>`);
-} else if (routeInfo.longName) {
-lines.push(`<span>${routeInfo.longName}</span>`);
-}
+if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
+else if (routeInfo.longName) lines.push(`<span>${routeInfo.longName}</span>`);
 } else if (isPmo) {
 lines.push(`<span>Traseu: ${PMO_436_LINE_LONG}</span>`);
 if (headsign) lines.push(`<span>Spre: ${headsign}</span>`);
@@ -966,21 +927,36 @@ lines.push(`<span>Spre: ${headsign}</span>`);
 lines.push(`<span>${routeInfo.longName}</span>`);
 }
 
-if (isIf) {
-lines.push(`<small>Sens: ${dir}</small>`);
-} else {
-lines.push(`<small>Sens: ${dir} • API Route ID: ${routeId}</small>`);
-}
+if (isIf) lines.push(`<small>Sens: ${dir}</small>`);
+else lines.push(`<small>Sens: ${dir} • API Route ID: ${routeId}</small>`);
 lines.push(`<small>Update: ${formatRomaniaTimestamp(timestamp)}</small>`);
 
 return lines.join("<br>");
 }
 
+// Event delegation pe lista din sidebar
+busListEl.addEventListener("click", (e) => {
+  const itemEl = e.target.closest(".bus-item");
+  if (!itemEl) return;
+  const lat = parseFloat(itemEl.dataset.lat);
+  const lng = parseFloat(itemEl.dataset.lng);
+  const vehicleId = itemEl.dataset.id;
+  
+  if (Number.isFinite(lat) && Number.isFinite(lng)) {
+    if (isMobileView()) setPanelCollapsed(true);
+    map.setView([lat, lng], 15);
+    if (activeMarkers[vehicleId]) {
+      activeMarkers[vehicleId].openPopup();
+    }
+  }
+});
+
 function updateMapAndList() {
 const query = filterInputEl.value.trim().toLowerCase();
 const selectedFacility = facilitySelectEl.value || ALL_FACILITIES_VALUE;
-busListEl.innerHTML = "";
-markersLayer.clearLayers();
+
+const currentTurnVehicleIds = new Set();
+const fragment = document.createDocumentFragment();
 
 const filtered = allVehicles.filter((item) => {
 const v = item && item.vehicle ? item.vehicle : {};
@@ -998,10 +974,6 @@ if (facilityRaw !== selectedFacility) return false;
 
 const isForced915 = isRoute915ForcedPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
-const isPpl = hasPplPlate(info.license_plate);
-const isPch476 = hasPch476Plate(info.license_plate, meta, info);
-const isPch470 = hasPch470Plate(info.license_plate, meta, info);
-const isPmo = hasPmoPlate(info.license_plate, meta, info);
 const fleet = meta.fleet.toLowerCase();
 const model = meta.model.toLowerCase();
 const kind = meta.kind.toLowerCase();
@@ -1009,6 +981,11 @@ const kindLabel = formatVehicleKind(meta.kind).toLowerCase();
 const facility = facilityRaw.toLowerCase();
 const routeId = isForced915 ? "915" : String(trip.route_id ?? "");
 const routeInfo = getRouteInfo(routeId, info.license_plate, meta, info);
+const isPmo = hasPmoPlate(info.license_plate, meta, info);
+const isPch470 = hasPch470Plate(info.license_plate, meta, info);
+const isPch476 = hasPch476Plate(info.license_plate, meta, info);
+const isPpl = hasPplPlate(info.license_plate);
+
 const rawHeadsign = String(tripsMap[String(trip.trip_id || "")] || "");
 const fallbackRouteText = isPmo ? PMO_436_LINE_LONG : (isPch470 ? PCH_470_LINE_LONG : (isPch476 ? PCH_476_LINE_LONG : (isPpl ? PPL_LINE_LONG : "")));
 const headsign = (rawHeadsign || fallbackRouteText).toLowerCase();
@@ -1032,10 +1009,10 @@ matchesRoute
 });
 
 const hasActiveFilter = Boolean(query) || selectedFacility !== ALL_FACILITIES_VALUE;
-const listItems = hasActiveFilter ? filtered : filtered.slice(0, 250);
+const listItems = hasActiveFilter ? filtered : filtered.slice(0, 150); // Limită afișare DOM listă pentru scroll fin
 const listIds = new Set(listItems);
 
-filtered.forEach((item) => {
+filtered.forEach((item, index) => {
 const v = item && item.vehicle ? item.vehicle : {};
 const pos = v.position || {};
 const info = v.vehicle || {};
@@ -1046,6 +1023,9 @@ const lng = Number(pos.longitude);
 if (!Number.isFinite(lat) || !Number.isFinite(lng)) return;
 
 const plate = info.license_plate || "Fără plăcuță";
+const vehicleId = info.id || plate || `v_${index}`;
+currentTurnVehicleIds.add(vehicleId);
+
 const meta = getVehicleMetaByPlate(info.license_plate);
 const isForced915 = isRoute915ForcedPlate(info.license_plate);
 const isIf = isIfPlate(info.license_plate, meta, info);
@@ -1062,30 +1042,32 @@ const formattedTimestamp = formatRomaniaTimestamp(timestamp);
 
 const markerLabel = isIf ? "" : routeInfo.shortName;
 const markerColor = isIf ? IF_MARKER_COLOR : routeInfo.color;
+const icon = createBusIcon(markerLabel, markerColor);
+const popupContent = buildPopupHtml({
+isIf, isPpl, isPch476, isPch470, isPmo, isForced915,
+routeInfo, plate, meta, headsign, dir, routeId, timestamp
+});
 
-const marker = L.marker([lat, lng], {
-icon: createBusIcon(markerLabel, markerColor)
-}).addTo(markersLayer);
+// Reutilizare Marker (Recycling în loc de recreare)
+if (activeMarkers[vehicleId]) {
+  const m = activeMarkers[vehicleId];
+  m.setLatLng([lat, lng]);
+  m.setIcon(icon);
+  m.getPopup().setContent(popupContent);
+} else {
+  const m = L.marker([lat, lng], { icon }).addTo(markersLayer);
+  m.bindPopup(popupContent);
+  activeMarkers[vehicleId] = m;
+}
 
-marker.bindPopup(buildPopupHtml({
-isIf,
-isPpl,
-isPch476,
-isPch470,
-isPmo,
-isForced915,
-routeInfo,
-plate,
-meta,
-headsign,
-dir,
-routeId,
-timestamp
-}));
-
+// Generare elemente listă folosind DocumentFragment
 if (listIds.has(item)) {
 const div = document.createElement("div");
 div.className = "bus-item";
+div.dataset.lat = lat;
+div.dataset.lng = lng;
+div.dataset.id = vehicleId;
+
 const titleParts = [meta.model || plate];
 if (meta.fleet) titleParts.push(`#${meta.fleet}`);
 if (headsign) {
@@ -1119,17 +1101,21 @@ div.innerHTML = `
 </div>
 `;
 
-div.addEventListener("click", () => {
-if (isMobileView()) {
-setPanelCollapsed(true);
+fragment.appendChild(div);
 }
-map.setView([lat, lng], 15);
-marker.openPopup();
 });
 
-busListEl.appendChild(div);
+// Curățare markere disparute
+for (const id in activeMarkers) {
+  if (!currentTurnVehicleIds.has(id)) {
+    markersLayer.removeLayer(activeMarkers[id]);
+    delete activeMarkers[id];
+  }
 }
-});
+
+// Update DOM o singură dată
+busListEl.innerHTML = "";
+busListEl.appendChild(fragment);
 }
 
 async function loadVehicles() {
@@ -1143,10 +1129,7 @@ if (!res.ok) throw new Error("HTTP " + res.status);
 const data = await res.json();
 allVehicles = Array.isArray(data) ? data : [];
 populateFacilitySelect();
-const totalCount = allVehicles.length;
-const mappedCount = Object.keys(routesMap).length;
-const fleetCount = Object.keys(fleetMap).length;
-statusTextEl.textContent = `Live: ${totalCount} vehicule`;
+statusTextEl.textContent = `Live: ${allVehicles.length} vehicule`;
 updateMapAndList();
 } catch (err) {
 clearTimeout(timer);
@@ -1155,19 +1138,20 @@ statusTextEl.textContent = "API indisponibil din browser (CORS / rețea)";
 }
 }
 
-filterInputEl.addEventListener("input", () => {
-if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
-setPanelCollapsed(false);
+// Debounce la introducerea filtrelor
+let filterDebounceTimer = null;
+function debouncedUpdate() {
+  clearTimeout(filterDebounceTimer);
+  filterDebounceTimer = setTimeout(() => {
+    if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
+      setPanelCollapsed(false);
+    }
+    updateMapAndList();
+  }, 150);
 }
-updateMapAndList();
-});
 
-facilitySelectEl.addEventListener("change", () => {
-if (isMobileView() && hudPanelEl.classList.contains("collapsed")) {
-setPanelCollapsed(false);
-}
-updateMapAndList();
-});
+filterInputEl.addEventListener("input", debouncedUpdate);
+facilitySelectEl.addEventListener("change", debouncedUpdate);
 
 resetBtnEl.addEventListener("click", () => {
 map.setView([44.4268, 26.1025], 12);
