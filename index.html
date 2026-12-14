@@ -1052,10 +1052,10 @@ lines.push(`<strong>Linia ${routeInfo.shortName}</strong> • ${plate}`);
 
 const kindLabel = formatVehicleKind(meta.kind);
 
-if (meta.fleet) lines.push(`<span>Nr. parc: <strong>${meta.fleet}</strong></span>`);
-if (meta.model) lines.push(`<span>Model: ${meta.model}</span>`);
-if (kindLabel) lines.push(`<span>Tip: ${kindLabel}</span>`);
-if (meta.facility) lines.push(`<span>Autobază / Depou: ${meta.facility}</span>`);
+if (meta.fleet) lines.push(`<span><strong>Nr. parc</strong>: ${meta.fleet}</span>`);
+if (meta.model) lines.push(`<span><strong>Model:</strong> ${meta.model}</span>`);
+if (kindLabel) lines.push(`<span><strong>Tip:</strong> ${kindLabel}</span>`);
+if (meta.facility) lines.push(`<span><strong>Autobază / Depou: </strong>${meta.facility}</span>`);
 
 if (isForced915) {
 if (headsign) {
